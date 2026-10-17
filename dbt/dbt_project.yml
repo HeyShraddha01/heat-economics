@@ -1,0 +1,27 @@
+name: heat
+version: "0.1.0"
+config-version: 2
+profile: heat
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+
+vars:
+  suppress_min_n: 100
+  suppress_max_rse: 0.25
+  caution_rse: 0.15
+
+models:
+  heat:
+    clean:
+      +schema: clean
+      +materialized: table
+    mart:
+      +schema: mart
+      +materialized: table
+
+seeds:
+  heat:
+    +schema: ref

@@ -1,0 +1,41 @@
+version: 2
+models:
+  - name: clean_plfs_person
+    columns:
+      - name: weight
+        data_tests:
+          - not_null
+          - between: {arguments: {min_value: 0, max_value: 1.0e8}}
+      - name: sex
+        data_tests:
+          - accepted_values: {arguments: {values: [1, 2, 3], quote: false}}
+      - name: employed_us
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}
+      - name: in_lf_us
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}
+      - name: status_group
+        data_tests:
+          - accepted_values:
+              arguments: {values: [own_account, employer, unpaid_helper, regular, casual]}
+  - name: clean_weather_cell_daily
+    columns:
+      - name: tmax_c
+        data_tests: [{between: {arguments: {min_value: -40, max_value: 55}}}]
+      - name: tmin_c
+        data_tests: [{between: {arguments: {min_value: -50, max_value: 45}}}]
+      - name: rh_pct
+        data_tests: [{between: {arguments: {min_value: 0, max_value: 100}}}]
+  - name: mart_plfs_estimates
+    columns:
+      - name: estimate
+        data_tests:
+          - not_null
+          - between: {arguments: {min_value: 0, max_value: 1}}
+      - name: basis
+        data_tests:
+          - accepted_values: {arguments: {values: [ps_ss, cws]}}
+      - name: flag
+        data_tests:
+          - accepted_values: {arguments: {values: [ok, caution, suppressed]}}

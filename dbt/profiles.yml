@@ -1,0 +1,18 @@
+heat:
+  target: "{{ env_var('HEAT_TARGET', 'local') }}"
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('HEAT_DUCKDB', 'data/heat.duckdb') }}"
+      schema: main
+      threads: 4
+    sf:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '') }}"
+      role: HEAT_ROLE
+      warehouse: HEAT_WH
+      database: "{{ env_var('HEAT_SF_DATABASE', 'HEAT') }}"
+      schema: PUBLIC
+      threads: 4

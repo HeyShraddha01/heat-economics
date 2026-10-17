@@ -1,0 +1,19 @@
+# data never leaves the machine (PLFS terms of use forbid redistribution)
+data/
+*CPERV1*
+*CHHV1*
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+.user.yml
+*.duckdb
+*.duckdb.wal
+.env
+snowflake/*.p8
+.DS_Store
+.Rhistory
+*.egg-info/

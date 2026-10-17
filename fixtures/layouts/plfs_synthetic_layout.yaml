@@ -1,0 +1,39 @@
+# SYNTHETIC layout for test fixtures. NOT the MoSPI layout: replace with
+# plfs_2025_layout.yaml transcribed from "2. FV_Data_LayoutPLFS_2025.xlsx" once registered.
+# start is 1-based; width in bytes.
+person:
+  fields:
+    - {name: qtr,    start: 1,  width: 1}
+    - {name: visit,  start: 2,  width: 1}
+    - {name: sector, start: 3,  width: 1}   # 1 rural, 2 urban
+    - {name: st,     start: 4,  width: 2}
+    - {name: dist,   start: 6,  width: 2}
+    - {name: sss,    start: 8,  width: 1}
+    - {name: fsu,    start: 9,  width: 5}
+    - {name: hhno,   start: 14, width: 2}
+    - {name: persno, start: 16, width: 2}
+    - {name: sex,    start: 18, width: 1}   # 1 male, 2 female
+    - {name: age,    start: 19, width: 3}
+    - {name: ps,     start: 22, width: 2}   # usual principal activity status
+    - {name: ss,     start: 24, width: 2}   # usual subsidiary activity status (blank = none)
+    - {name: cws,    start: 26, width: 2}   # current weekly status
+    - {name: nic,    start: 28, width: 2, type: str}  # NIC-2008 division, 2 digits
+    - {name: nss,    start: 30, width: 3}
+    - {name: nsc,    start: 33, width: 3}
+    - {name: no_qtr, start: 36, width: 1}
+    - {name: mult,   start: 37, width: 10}
+household:
+  fields:
+    - {name: qtr,    start: 1,  width: 1}
+    - {name: visit,  start: 2,  width: 1}
+    - {name: sector, start: 3,  width: 1}
+    - {name: st,     start: 4,  width: 2}
+    - {name: dist,   start: 6,  width: 2}
+    - {name: sss,    start: 8,  width: 1}
+    - {name: fsu,    start: 9,  width: 5}
+    - {name: hhno,   start: 14, width: 2}
+    - {name: hhsize, start: 16, width: 2}
+    - {name: nss,    start: 18, width: 3}
+    - {name: nsc,    start: 21, width: 3}
+    - {name: no_qtr, start: 24, width: 1}
+    - {name: mult,   start: 25, width: 10}

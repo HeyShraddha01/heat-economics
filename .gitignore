@@ -17,3 +17,4 @@ snowflake/*.p8
 .DS_Store
 .Rhistory
 *.egg-info/
+Data_PLFS/

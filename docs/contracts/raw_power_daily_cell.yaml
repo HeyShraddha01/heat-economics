@@ -1,0 +1,93 @@
+version: 1
+
+table:
+  name: raw.power_daily_cell
+  layer: raw
+  description: >-
+    NASA POWER daily observations by grid cell. Values are retained as received;
+    the raw missing-value sentinel is not converted during loading.
+  key:
+    columns: [cell_id, obs_date]
+    kind: logical
+    enforced: false
+
+missing_values:
+  sentinel: -999
+  meaning: NASA POWER missing observation
+  normalized_in_raw: false
+
+columns:
+  - name: cell_id
+    type: string
+    units: null
+    nullable: true
+    description: Grid-cell identifier.
+    key: true
+
+  - name: obs_date
+    type: date
+    units: calendar_date
+    nullable: true
+    description: Observation date.
+    key: true
+
+  - name: lat
+    type: float64
+    units: degrees_north
+    nullable: true
+    description: Grid-cell latitude.
+    key: false
+
+  - name: lon
+    type: float64
+    units: degrees_east
+    nullable: true
+    description: Grid-cell longitude.
+    key: false
+
+  - name: t2m_max
+    type: float64
+    units: degrees_celsius
+    nullable: true
+    description: Daily maximum air temperature at 2 metres.
+    key: false
+    valid_range:
+      minimum: -40
+      maximum: 55
+      excludes_missing_sentinel: true
+
+  - name: t2m_min
+    type: float64
+    units: degrees_celsius
+    nullable: true
+    description: Daily minimum air temperature at 2 metres.
+    key: false
+    valid_range:
+      minimum: -50
+      maximum: 45
+      excludes_missing_sentinel: true
+
+  - name: rh2m
+    type: float64
+    units: percent
+    nullable: true
+    description: Relative humidity at 2 metres.
+    key: false
+    valid_range:
+      minimum: 0
+      maximum: 100
+      excludes_missing_sentinel: true
+
+  - name: t2mwet
+    type: float64
+    units: degrees_celsius
+    nullable: true
+    description: Wet-bulb temperature at 2 metres.
+    key: false
+
+  - name: t2mdew
+    type: float64
+    units: degrees_celsius
+    nullable: true
+    description: Dew-point temperature at 2 metres.
+    key: false

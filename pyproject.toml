@@ -27,6 +27,7 @@ markers = [
   "dbt: tests that run a dbt build",
   "network: tests that call external APIs",
   "snowflake: tests that need a Snowflake account",
+  "local_data: opt-in validation against external PLFS microdata",
 ]
 addopts = "-m 'not network and not snowflake'"
 

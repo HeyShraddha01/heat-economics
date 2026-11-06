@@ -1,0 +1,179 @@
+version: 1
+
+table:
+  name: raw.plfs_person_2025_csv
+  layer: raw
+  description: Official PLFS 2025 Schedule 10.4 person CSV, preserving source headers and values.
+  source_layout: fixtures/layouts/plfs_2025_layout.yaml
+  source_file: Data_in_CSV/cperv12025.csv
+  primary_key: null
+  enforced: false
+
+csv:
+  encoding: utf-8-sig
+  delimiter: ","
+  header_required: true
+  exact_layout_header_order: true
+  chunked: true
+  default_chunk_size: 100000
+  preserve_all_source_columns: true
+  preserve_values_as_strings: true
+
+columns:
+  required:
+    - qtr
+    - month
+    - visit
+    - sec
+    - st
+    - dc
+    - nss_reg
+    - bstrm
+    - strm
+    - grp
+    - sstrm
+    - sro
+    - mfsu
+    - sss
+    - ssu
+    - srl
+    - nsc
+    - zst
+    - caph
+    - smallh
+    - sex
+    - age
+    - pas
+    - sas
+    - acws
+    - ind_pas
+    - ind_sas
+    - loc_pas
+    - loc_sas
+    - mult
+
+  # Required columns must occur in the header. These must also have nonblank values.
+  non_nullable:
+    - qtr
+    - month
+    - visit
+    - sec
+    - st
+    - dc
+    - nss_reg
+    - bstrm
+    - strm
+    - grp
+    - sstrm
+    - sro
+    - mfsu
+    - sss
+    - ssu
+    - srl
+    - nsc
+    - zst
+    - caph
+    - smallh
+    - sex
+    - age
+    - pas
+    - acws
+    - mult
+
+  nullable_activity:
+    - sas
+    - ind_pas
+    - ind_sas
+    - loc_pas
+    - loc_sas
+
+  default_nullability: nullable
+  blank_policy: preserve_empty_as_empty_string
+  default_storage_type: string
+
+  semantic_fields:
+    st:
+      meaning: State/UT code; preserve as a string with official two-character width.
+      storage_type: string
+      width: 2
+    dc:
+      meaning: District code; preserve as a string with official two-character width.
+      storage_type: string
+      width: 2
+    nss_reg:
+      meaning: NSS-Region code.
+      storage_type: string
+      width: 3
+    nsc:
+      meaning: Number of FSUs surveyed for the sector/state/stratum/group/substratum/second-stage stratum.
+      storage_type: string
+    bstrm:
+      meaning: Basic stratum code; retain independently of district and NSS-Region codes.
+      storage_type: string
+    mult:
+      meaning: Official multiplier, retained in source form and validated as numeric text.
+      storage_type: numeric_string
+      nullable: false
+    qtr:
+      meaning: Official survey quarter.
+      storage_type: string
+      nullable: false
+      allowed_values: [Q1, Q2, Q3, Q4]
+    month:
+      meaning: Official survey month, retained with two-character zero padding.
+      storage_type: string
+      nullable: false
+      allowed_values: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"]
+    sas:
+      meaning: Subsidiary activity status; may be blank in the official file.
+      storage_type: string
+      nullable: true
+    ind_pas:
+      meaning: Five-digit industry code for usual principal activity; may be blank.
+      storage_type: string
+      nullable: true
+    ind_sas:
+      meaning: Five-digit industry code for subsidiary activity; may be blank.
+      storage_type: string
+      nullable: true
+    loc_pas:
+      meaning: Location of usual principal activity; may be blank.
+      storage_type: string
+      nullable: true
+    loc_sas:
+      meaning: Location of subsidiary activity; may be blank.
+      storage_type: string
+      nullable: true
+    pas:
+      meaning: Usual principal activity status.
+      storage_type: string
+      nullable: false
+    acws:
+      meaning: Current weekly status activity.
+      storage_type: string
+      nullable: false
+    sex:
+      meaning: Person sex code, retained as supplied.
+      storage_type: string
+      nullable: false
+    age:
+      meaning: Person age, retained as supplied.
+      storage_type: string
+      nullable: false
+
+  allowed_values:
+    qtr: [Q1, Q2, Q3, Q4]
+    month: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"]
+
+derived_columns:
+  weight:
+    type: float64
+    nullable: false
+    formula: MULT / 100
+    input_column: mult
+    population_calibration: none
+
+privacy:
+  local_data_path_must_be_explicit: true
+  raw_microdata_must_remain_outside_repository: true
+  logs_and_diagnostics_may_contain_aggregate_counts_only: true

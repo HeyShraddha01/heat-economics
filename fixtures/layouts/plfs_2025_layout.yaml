@@ -1,0 +1,1539 @@
+layout_version: PLFS 2025 Schedule 10.4 person first-visit CSV / CPERV1
+source_workbook: FV_Data_LayoutPLFS_2025.xlsx
+source_sheet: CPERV1
+source_csv: Data_in_CSV/cperv12025.csv
+field_count: 153
+position_note: csv_column_ordinal is the one-based CSV field order. fixed_width_byte_start and fixed_width_byte_end are byte
+  positions in the separate fixed-width record layout; they are not CSV positions.
+fields:
+- csv_column_ordinal: 1
+  official_field_name: file_id
+  csv_header: file_id
+  official_name: File Identification
+  block: null
+  item_or_column: null
+  field_length: 5
+  fixed_width_byte_start: 1
+  fixed_width_byte_end: 5
+  remarks: CFVP5
+- csv_column_ordinal: 2
+  official_field_name: sch
+  csv_header: sch
+  official_name: Schdule
+  block: '1'
+  item_or_column: '2'
+  field_length: 3
+  fixed_width_byte_start: 6
+  fixed_width_byte_end: 8
+  remarks: '104'
+- csv_column_ordinal: 3
+  official_field_name: qtr
+  csv_header: qtr
+  official_name: Quarter
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 9
+  fixed_width_byte_end: 10
+  remarks: Q1 to Q4
+- csv_column_ordinal: 4
+  official_field_name: month
+  csv_header: month
+  official_name: Month
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 11
+  fixed_width_byte_end: 12
+  remarks: 01 to 12
+- csv_column_ordinal: 5
+  official_field_name: visit
+  csv_header: visit
+  official_name: Visit
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 13
+  fixed_width_byte_end: 14
+  remarks: V1
+- csv_column_ordinal: 6
+  official_field_name: sec
+  csv_header: sec
+  official_name: Sector
+  block: '1'
+  item_or_column: '3'
+  field_length: 1
+  fixed_width_byte_start: 15
+  fixed_width_byte_end: 15
+  remarks: null
+- csv_column_ordinal: 7
+  official_field_name: st
+  csv_header: st
+  official_name: State/Ut Code
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 16
+  fixed_width_byte_end: 17
+  remarks: null
+- csv_column_ordinal: 8
+  official_field_name: dc
+  csv_header: dc
+  official_name: District Code
+  block: '1'
+  item_or_column: '4'
+  field_length: 2
+  fixed_width_byte_start: 18
+  fixed_width_byte_end: 19
+  remarks: null
+- csv_column_ordinal: 9
+  official_field_name: nss_reg
+  csv_header: nss_reg
+  official_name: NSS-Region
+  block: '1'
+  item_or_column: '4'
+  field_length: 3
+  fixed_width_byte_start: 20
+  fixed_width_byte_end: 22
+  remarks: null
+- csv_column_ordinal: 10
+  official_field_name: bstrm
+  csv_header: bstrm
+  official_name: Basic stratum
+  block: null
+  item_or_column: null
+  field_length: 4
+  fixed_width_byte_start: 23
+  fixed_width_byte_end: 26
+  remarks: null
+- csv_column_ordinal: 11
+  official_field_name: strm
+  csv_header: strm
+  official_name: Stratum
+  block: '1'
+  item_or_column: '5'
+  field_length: 3
+  fixed_width_byte_start: 27
+  fixed_width_byte_end: 29
+  remarks: null
+- csv_column_ordinal: 12
+  official_field_name: grp
+  csv_header: grp
+  official_name: Group
+  block: null
+  item_or_column: null
+  field_length: 1
+  fixed_width_byte_start: 30
+  fixed_width_byte_end: 30
+  remarks: null
+- csv_column_ordinal: 13
+  official_field_name: sstrm
+  csv_header: sstrm
+  official_name: Sub-Stratum
+  block: '1'
+  item_or_column: '6'
+  field_length: 2
+  fixed_width_byte_start: 31
+  fixed_width_byte_end: 32
+  remarks: null
+- csv_column_ordinal: 14
+  official_field_name: sro
+  csv_header: sro
+  official_name: Fod Sub-Region
+  block: '1'
+  item_or_column: '12'
+  field_length: 4
+  fixed_width_byte_start: 33
+  fixed_width_byte_end: 36
+  remarks: null
+- csv_column_ordinal: 15
+  official_field_name: mfsu
+  csv_header: mfsu
+  official_name: FSU
+  block: '1'
+  item_or_column: '1'
+  field_length: 5
+  fixed_width_byte_start: 37
+  fixed_width_byte_end: 41
+  remarks: null
+- csv_column_ordinal: 16
+  official_field_name: sss
+  csv_header: sss
+  official_name: Second Stage Stratum No.
+  block: '1'
+  item_or_column: '14'
+  field_length: 1
+  fixed_width_byte_start: 42
+  fixed_width_byte_end: 42
+  remarks: null
+- csv_column_ordinal: 17
+  official_field_name: ssu
+  csv_header: ssu
+  official_name: Sample Household Number
+  block: '1'
+  item_or_column: '15'
+  field_length: 2
+  fixed_width_byte_start: 43
+  fixed_width_byte_end: 44
+  remarks: null
+- csv_column_ordinal: 18
+  official_field_name: srl
+  csv_header: srl
+  official_name: Person Serial No.
+  block: '4'
+  item_or_column: '1'
+  field_length: 2
+  fixed_width_byte_start: 45
+  fixed_width_byte_end: 46
+  remarks: null
+- csv_column_ordinal: 19
+  official_field_name: rel
+  csv_header: rel
+  official_name: Relationship To Head
+  block: '4'
+  item_or_column: '4'
+  field_length: 1
+  fixed_width_byte_start: 47
+  fixed_width_byte_end: 47
+  remarks: null
+- csv_column_ordinal: 20
+  official_field_name: sex
+  csv_header: sex
+  official_name: Sex
+  block: '4'
+  item_or_column: '5'
+  field_length: 1
+  fixed_width_byte_start: 48
+  fixed_width_byte_end: 48
+  remarks: null
+- csv_column_ordinal: 21
+  official_field_name: age
+  csv_header: age
+  official_name: Age
+  block: '4'
+  item_or_column: '6'
+  field_length: 3
+  fixed_width_byte_start: 49
+  fixed_width_byte_end: 51
+  remarks: null
+- csv_column_ordinal: 22
+  official_field_name: marst
+  csv_header: marst
+  official_name: Marital Status
+  block: '4'
+  item_or_column: '7'
+  field_length: 1
+  fixed_width_byte_start: 52
+  fixed_width_byte_end: 52
+  remarks: null
+- csv_column_ordinal: 23
+  official_field_name: gedu_lvl
+  csv_header: gedu_lvl
+  official_name: General Educaion Level
+  block: '4'
+  item_or_column: '8'
+  field_length: 2
+  fixed_width_byte_start: 53
+  fixed_width_byte_end: 54
+  remarks: null
+- csv_column_ordinal: 24
+  official_field_name: tedu_lvl
+  csv_header: tedu_lvl
+  official_name: Technical Educaion Level
+  block: '4'
+  item_or_column: '9'
+  field_length: 2
+  fixed_width_byte_start: 55
+  fixed_width_byte_end: 56
+  remarks: null
+- csv_column_ordinal: 25
+  official_field_name: grade
+  csv_header: grade
+  official_name: class/grade successfully completed
+  block: '4'
+  item_or_column: '10'
+  field_length: 2
+  fixed_width_byte_start: 57
+  fixed_width_byte_end: 58
+  remarks: null
+- csv_column_ordinal: 26
+  official_field_name: yrsbef1
+  csv_header: yrsbef1
+  official_name: 'year(s) of education completed prior to class I '
+  block: '4'
+  item_or_column: '11'
+  field_length: 1
+  fixed_width_byte_start: 59
+  fixed_width_byte_end: 59
+  remarks: null
+- csv_column_ordinal: 27
+  official_field_name: yrsaft
+  csv_header: yrsaft
+  official_name: year(s) of education completed after the class/grade recorded in column 10
+  block: '4'
+  item_or_column: '12'
+  field_length: 2
+  fixed_width_byte_start: 60
+  fixed_width_byte_end: 61
+  remarks: null
+- csv_column_ordinal: 28
+  official_field_name: iflastyr
+  csv_header: iflastyr
+  official_name: whether the last completed year of education recorded in column 12 was the last year of education attended
+  block: '4'
+  item_or_column: '13'
+  field_length: 1
+  fixed_width_byte_start: 62
+  fixed_width_byte_end: 62
+  remarks: null
+- csv_column_ordinal: 29
+  official_field_name: mnths
+  csv_header: mnths
+  official_name: No. of months attended in the last year of Education
+  block: '4'
+  item_or_column: '14'
+  field_length: 2
+  fixed_width_byte_start: 63
+  fixed_width_byte_end: 64
+  remarks: null
+- csv_column_ordinal: 30
+  official_field_name: curr_att
+  csv_header: curr_att
+  official_name: Status of Current Attendance in Educational Institution
+  block: '4'
+  item_or_column: '15'
+  field_length: 2
+  fixed_width_byte_start: 65
+  fixed_width_byte_end: 66
+  remarks: 'Up to June 2025: 0-29 years, From July 2025: 0-59 years'
+- csv_column_ordinal: 31
+  official_field_name: secondary
+  csv_header: secondary
+  official_name: whether attended secondary education
+  block: '4'
+  item_or_column: '16'
+  field_length: 2
+  fixed_width_byte_start: 67
+  fixed_width_byte_end: 68
+  remarks: null
+- csv_column_ordinal: 32
+  official_field_name: voc
+  csv_header: voc
+  official_name: Whether received any Vocational/Technical Training
+  block: '4'
+  item_or_column: '17'
+  field_length: 1
+  fixed_width_byte_start: 69
+  fixed_width_byte_end: 69
+  remarks: null
+- csv_column_ordinal: 33
+  official_field_name: trg
+  csv_header: trg
+  official_name: whether received or receiving any training or course for entrance in higher education or for employment exams
+    by an institute / training center
+  block: '4'
+  item_or_column: '18'
+  field_length: 1
+  fixed_width_byte_start: 70
+  fixed_width_byte_end: 70
+  remarks: From July 2025
+- csv_column_ordinal: 34
+  official_field_name: trg_com
+  csv_header: trg_com
+  official_name: 'when the training / course mentioned in col 17 or col 18 was completed '
+  block: '4'
+  item_or_column: '19'
+  field_length: 1
+  fixed_width_byte_start: 71
+  fixed_width_byte_end: 71
+  remarks: From July 2025
+- csv_column_ordinal: 35
+  official_field_name: voc_compl
+  csv_header: voc_compl
+  official_name: Whether Training completed during last 365 Days
+  block: '4.1'
+  item_or_column: '3'
+  field_length: 1
+  fixed_width_byte_start: 72
+  fixed_width_byte_end: 72
+  remarks: Up to June 2025
+- csv_column_ordinal: 36
+  official_field_name: voc_fld
+  csv_header: voc_fld
+  official_name: Field Of Training
+  block: '4.1'
+  item_or_column: '4'
+  field_length: 2
+  fixed_width_byte_start: 73
+  fixed_width_byte_end: 74
+  remarks: null
+- csv_column_ordinal: 37
+  official_field_name: voc_dur
+  csv_header: voc_dur
+  official_name: Duration Of Training
+  block: '4.1'
+  item_or_column: '5'
+  field_length: 1
+  fixed_width_byte_start: 75
+  fixed_width_byte_end: 75
+  remarks: null
+- csv_column_ordinal: 38
+  official_field_name: voc_typ
+  csv_header: voc_typ
+  official_name: Type Of Training
+  block: '4.1'
+  item_or_column: '6'
+  field_length: 1
+  fixed_width_byte_start: 76
+  fixed_width_byte_end: 76
+  remarks: null
+- csv_column_ordinal: 39
+  official_field_name: voc_fund
+  csv_header: voc_fund
+  official_name: Source Of Funding The Training
+  block: '4.1'
+  item_or_column: '7'
+  field_length: 1
+  fixed_width_byte_start: 77
+  fixed_width_byte_end: 77
+  remarks: null
+- csv_column_ordinal: 40
+  official_field_name: voc_cert
+  csv_header: voc_cert
+  official_name: nature of the certifying body from which vocational / technical training received
+  block: '4.1'
+  item_or_column: '8'
+  field_length: 1
+  fixed_width_byte_start: 78
+  fixed_width_byte_end: 78
+  remarks: null
+- csv_column_ordinal: 41
+  official_field_name: pas
+  csv_header: pas
+  official_name: Status Code
+  block: '5.1'
+  item_or_column: '3'
+  field_length: 2
+  fixed_width_byte_start: 79
+  fixed_width_byte_end: 80
+  remarks: null
+- csv_column_ordinal: 42
+  official_field_name: ind_pas
+  csv_header: ind_pas
+  official_name: Industry Code (NIC)
+  block: '5.1'
+  item_or_column: '5'
+  field_length: 5
+  fixed_width_byte_start: 81
+  fixed_width_byte_end: 85
+  remarks: null
+- csv_column_ordinal: 43
+  official_field_name: ocu_pas
+  csv_header: ocu_pas
+  official_name: Occupation Code (NCO)
+  block: '5.1'
+  item_or_column: '6'
+  field_length: 3
+  fixed_width_byte_start: 86
+  fixed_width_byte_end: 88
+  remarks: null
+- csv_column_ordinal: 44
+  official_field_name: has_sas
+  csv_header: has_sas
+  official_name: Whether Engaged In Any Work In Subsidiary Capacity
+  block: '5.1'
+  item_or_column: '7'
+  field_length: 1
+  fixed_width_byte_start: 89
+  fixed_width_byte_end: 89
+  remarks: null
+- csv_column_ordinal: 45
+  official_field_name: loc_pas
+  csv_header: loc_pas
+  official_name: (Principal)location Of Workplace Code
+  block: '5.1'
+  item_or_column: '8'
+  field_length: 2
+  fixed_width_byte_start: 90
+  fixed_width_byte_end: 91
+  remarks: null
+- csv_column_ordinal: 46
+  official_field_name: etyp_pas
+  csv_header: etyp_pas
+  official_name: (Principal) Enterprise Type Code
+  block: '5.1'
+  item_or_column: '9'
+  field_length: 2
+  fixed_width_byte_start: 92
+  fixed_width_byte_end: 93
+  remarks: null
+- csv_column_ordinal: 47
+  official_field_name: wrkr_pas
+  csv_header: wrkr_pas
+  official_name: (Principal) No. Of Workers In The Enterprise
+  block: '5.1'
+  item_or_column: '10'
+  field_length: 1
+  fixed_width_byte_start: 94
+  fixed_width_byte_end: 94
+  remarks: null
+- csv_column_ordinal: 48
+  official_field_name: job_pas
+  csv_header: job_pas
+  official_name: (Principal)  Type Of Job Contract
+  block: '5.1'
+  item_or_column: '11'
+  field_length: 1
+  fixed_width_byte_start: 95
+  fixed_width_byte_end: 95
+  remarks: null
+- csv_column_ordinal: 49
+  official_field_name: leave_pas
+  csv_header: leave_pas
+  official_name: (Principal) Eligble Of Paid Leave
+  block: '5.1'
+  item_or_column: '12'
+  field_length: 1
+  fixed_width_byte_start: 96
+  fixed_width_byte_end: 96
+  remarks: null
+- csv_column_ordinal: 50
+  official_field_name: ssec_pas
+  csv_header: ssec_pas
+  official_name: (Principal) Social Security Benefits
+  block: '5.1'
+  item_or_column: '13'
+  field_length: 1
+  fixed_width_byte_start: 97
+  fixed_width_byte_end: 97
+  remarks: null
+- csv_column_ordinal: 51
+  official_field_name: ecoprd_pas
+  csv_header: ecoprd_pas
+  official_name: (Principal) Usage of product of the economic activity
+  block: '5.1'
+  item_or_column: '14'
+  field_length: 1
+  fixed_width_byte_start: 98
+  fixed_width_byte_end: 98
+  remarks: null
+- csv_column_ordinal: 52
+  official_field_name: sas
+  csv_header: sas
+  official_name: Status Code
+  block: '5.2'
+  item_or_column: '3'
+  field_length: 2
+  fixed_width_byte_start: 99
+  fixed_width_byte_end: 100
+  remarks: null
+- csv_column_ordinal: 53
+  official_field_name: ind_sas
+  csv_header: ind_sas
+  official_name: Industry Code (NIC)
+  block: '5.2'
+  item_or_column: '5'
+  field_length: 5
+  fixed_width_byte_start: 101
+  fixed_width_byte_end: 105
+  remarks: null
+- csv_column_ordinal: 54
+  official_field_name: ocu_sas
+  csv_header: ocu_sas
+  official_name: Occupation Code (NCO)
+  block: '5.2'
+  item_or_column: '6'
+  field_length: 3
+  fixed_width_byte_start: 106
+  fixed_width_byte_end: 108
+  remarks: null
+- csv_column_ordinal: 55
+  official_field_name: loc_sas
+  csv_header: loc_sas
+  official_name: (Subsidiary) location Of Workplace Code
+  block: '5.2'
+  item_or_column: '7'
+  field_length: 2
+  fixed_width_byte_start: 109
+  fixed_width_byte_end: 110
+  remarks: null
+- csv_column_ordinal: 56
+  official_field_name: etyp_sas
+  csv_header: etyp_sas
+  official_name: (Subsidiary)  Enterprise Type Code
+  block: '5.2'
+  item_or_column: '8'
+  field_length: 2
+  fixed_width_byte_start: 111
+  fixed_width_byte_end: 112
+  remarks: null
+- csv_column_ordinal: 57
+  official_field_name: wrkr_sas
+  csv_header: wrkr_sas
+  official_name: (Subsidiary)  No. Of Workers In The Enterprise
+  block: '5.2'
+  item_or_column: '9'
+  field_length: 1
+  fixed_width_byte_start: 113
+  fixed_width_byte_end: 113
+  remarks: null
+- csv_column_ordinal: 58
+  official_field_name: job_sas
+  csv_header: job_sas
+  official_name: (Subsidiary)   Type Of Job Contract
+  block: '5.2'
+  item_or_column: '10'
+  field_length: 1
+  fixed_width_byte_start: 114
+  fixed_width_byte_end: 114
+  remarks: null
+- csv_column_ordinal: 59
+  official_field_name: leave_sas
+  csv_header: leave_sas
+  official_name: (Subsidiary)  Eligble Of Paid Leave
+  block: '5.2'
+  item_or_column: '11'
+  field_length: 1
+  fixed_width_byte_start: 115
+  fixed_width_byte_end: 115
+  remarks: null
+- csv_column_ordinal: 60
+  official_field_name: ssec_sas
+  csv_header: ssec_sas
+  official_name: (Subsidiary)  Social Security Benefits
+  block: '5.2'
+  item_or_column: '12'
+  field_length: 1
+  fixed_width_byte_start: 116
+  fixed_width_byte_end: 116
+  remarks: null
+- csv_column_ordinal: 61
+  official_field_name: ecoprd_sas
+  csv_header: ecoprd_sas
+  official_name: (Subsidiary) Usage of product of the economic activity
+  block: '5.2'
+  item_or_column: '13'
+  field_length: 1
+  fixed_width_byte_start: 117
+  fixed_width_byte_end: 117
+  remarks: null
+- csv_column_ordinal: 62
+  official_field_name: wrk_365
+  csv_header: wrk_365
+  official_name: Ever Worked Prior to last 365 days
+  block: '5.3'
+  item_or_column: '5'
+  field_length: 1
+  fixed_width_byte_start: 118
+  fixed_width_byte_end: 118
+  remarks: null
+- csv_column_ordinal: 63
+  official_field_name: dur_pas
+  csv_header: dur_pas
+  official_name: Duration of engagement in the economic activity in usual Principal Activity Status
+  block: '5.3'
+  item_or_column: '6'
+  field_length: 1
+  fixed_width_byte_start: 119
+  fixed_width_byte_end: 119
+  remarks: null
+- csv_column_ordinal: 64
+  official_field_name: dur_sas
+  csv_header: dur_sas
+  official_name: Duration of engagement in the economic activity in Subsidiary Activity Status
+  block: '5.3'
+  item_or_column: '7'
+  field_length: 1
+  fixed_width_byte_start: 120
+  fixed_width_byte_end: 120
+  remarks: null
+- csv_column_ordinal: 65
+  official_field_name: eff_pas
+  csv_header: eff_pas
+  official_name: Efforts undertaken to search work
+  block: '5.3'
+  item_or_column: '8'
+  field_length: 1
+  fixed_width_byte_start: 121
+  fixed_width_byte_end: 121
+  remarks: null
+- csv_column_ordinal: 66
+  official_field_name: dur_unp
+  csv_header: dur_unp
+  official_name: Duration of spell of Unemployment
+  block: '5.3'
+  item_or_column: '9'
+  field_length: 1
+  fixed_width_byte_start: 122
+  fixed_width_byte_end: 122
+  remarks: null
+- csv_column_ordinal: 67
+  official_field_name: evr_wrk
+  csv_header: evr_wrk
+  official_name: 'Whether Ever Worked '
+  block: '5.3'
+  item_or_column: '10'
+  field_length: 1
+  fixed_width_byte_start: 123
+  fixed_width_byte_end: 123
+  remarks: null
+- csv_column_ordinal: 68
+  official_field_name: rea_nw
+  csv_header: rea_nw
+  official_name: ' Reason for not working in last 365 days'
+  block: '5.3'
+  item_or_column: '11'
+  field_length: 2
+  fixed_width_byte_start: 124
+  fixed_width_byte_end: 125
+  remarks: null
+- csv_column_ordinal: 69
+  official_field_name: rea
+  csv_header: rea
+  official_name: 'Main reason for being in Principal activity status (91 to 97) '
+  block: '5.3'
+  item_or_column: '12'
+  field_length: 1
+  fixed_width_byte_start: 126
+  fixed_width_byte_end: 126
+  remarks: null
+- csv_column_ordinal: 70
+  official_field_name: das17
+  csv_header: das17
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.1
+  field_length: 2
+  fixed_width_byte_start: 127
+  fixed_width_byte_end: 128
+  remarks: null
+- csv_column_ordinal: 71
+  official_field_name: ind17
+  csv_header: ind17
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.1
+  field_length: 2
+  fixed_width_byte_start: 129
+  fixed_width_byte_end: 130
+  remarks: null
+- csv_column_ordinal: 72
+  official_field_name: hr17
+  csv_header: hr17
+  official_name: hours actuallly worked for activity 1 on 7 th day
+  block: '6'
+  item_or_column: 6/3.1
+  field_length: 2
+  fixed_width_byte_start: 131
+  fixed_width_byte_end: 132
+  remarks: null
+- csv_column_ordinal: 73
+  official_field_name: ern17
+  csv_header: ern17
+  official_name: wage earning for activity 1 on 7 th day
+  block: '6'
+  item_or_column: 9/3.1
+  field_length: 5
+  fixed_width_byte_start: 133
+  fixed_width_byte_end: 137
+  remarks: null
+- csv_column_ordinal: 74
+  official_field_name: das27
+  csv_header: das27
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.1
+  field_length: 2
+  fixed_width_byte_start: 138
+  fixed_width_byte_end: 139
+  remarks: null
+- csv_column_ordinal: 75
+  official_field_name: ind27
+  csv_header: ind27
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.1
+  field_length: 2
+  fixed_width_byte_start: 140
+  fixed_width_byte_end: 141
+  remarks: null
+- csv_column_ordinal: 76
+  official_field_name: hr27
+  csv_header: hr27
+  official_name: hours actuallly worked for activity 2 on 7 th day
+  block: '6'
+  item_or_column: 6/3.1
+  field_length: 2
+  fixed_width_byte_start: 142
+  fixed_width_byte_end: 143
+  remarks: null
+- csv_column_ordinal: 77
+  official_field_name: ern27
+  csv_header: ern27
+  official_name: wage earning for activity 2 on 7 th day
+  block: '6'
+  item_or_column: 9/3.1
+  field_length: 5
+  fixed_width_byte_start: 144
+  fixed_width_byte_end: 148
+  remarks: null
+- csv_column_ordinal: 78
+  official_field_name: hr7
+  csv_header: hr7
+  official_name: total hours actually worked on 7th day
+  block: '6'
+  item_or_column: 7/3.1
+  field_length: 2
+  fixed_width_byte_start: 149
+  fixed_width_byte_end: 150
+  remarks: null
+- csv_column_ordinal: 79
+  official_field_name: ahr7
+  csv_header: ahr7
+  official_name: hours available for aditional worked on 7th day
+  block: '6'
+  item_or_column: 8/3.1
+  field_length: 2
+  fixed_width_byte_start: 151
+  fixed_width_byte_end: 152
+  remarks: null
+- csv_column_ordinal: 80
+  official_field_name: das16
+  csv_header: das16
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.2
+  field_length: 2
+  fixed_width_byte_start: 153
+  fixed_width_byte_end: 154
+  remarks: null
+- csv_column_ordinal: 81
+  official_field_name: ind16
+  csv_header: ind16
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.2
+  field_length: 2
+  fixed_width_byte_start: 155
+  fixed_width_byte_end: 156
+  remarks: null
+- csv_column_ordinal: 82
+  official_field_name: hr16
+  csv_header: hr16
+  official_name: hours actuallly worked for activity 1 on 6 th day
+  block: '6'
+  item_or_column: 6/3.2
+  field_length: 2
+  fixed_width_byte_start: 157
+  fixed_width_byte_end: 158
+  remarks: null
+- csv_column_ordinal: 83
+  official_field_name: ern16
+  csv_header: ern16
+  official_name: wage earning for activity 1 on 7 th day
+  block: '6'
+  item_or_column: 9/3.2
+  field_length: 5
+  fixed_width_byte_start: 159
+  fixed_width_byte_end: 163
+  remarks: null
+- csv_column_ordinal: 84
+  official_field_name: das26
+  csv_header: das26
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.2
+  field_length: 2
+  fixed_width_byte_start: 164
+  fixed_width_byte_end: 165
+  remarks: null
+- csv_column_ordinal: 85
+  official_field_name: ind26
+  csv_header: ind26
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.2
+  field_length: 2
+  fixed_width_byte_start: 166
+  fixed_width_byte_end: 167
+  remarks: null
+- csv_column_ordinal: 86
+  official_field_name: hr26
+  csv_header: hr26
+  official_name: hours actuallly worked for activity 2 on 6 th day
+  block: '6'
+  item_or_column: 6/3.2
+  field_length: 2
+  fixed_width_byte_start: 168
+  fixed_width_byte_end: 169
+  remarks: null
+- csv_column_ordinal: 87
+  official_field_name: ern26
+  csv_header: ern26
+  official_name: wage earning for activity 2 on 6 th day
+  block: '6'
+  item_or_column: 9/3.2
+  field_length: 5
+  fixed_width_byte_start: 170
+  fixed_width_byte_end: 174
+  remarks: null
+- csv_column_ordinal: 88
+  official_field_name: hr6
+  csv_header: hr6
+  official_name: total hours actually worked on 6th day
+  block: '6'
+  item_or_column: 7/3.2
+  field_length: 2
+  fixed_width_byte_start: 175
+  fixed_width_byte_end: 176
+  remarks: null
+- csv_column_ordinal: 89
+  official_field_name: ahr6
+  csv_header: ahr6
+  official_name: hours available for aditional worked on 6th day
+  block: '6'
+  item_or_column: 8/3.2
+  field_length: 2
+  fixed_width_byte_start: 177
+  fixed_width_byte_end: 178
+  remarks: null
+- csv_column_ordinal: 90
+  official_field_name: das15
+  csv_header: das15
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.3
+  field_length: 2
+  fixed_width_byte_start: 179
+  fixed_width_byte_end: 180
+  remarks: null
+- csv_column_ordinal: 91
+  official_field_name: ind15
+  csv_header: ind15
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.3
+  field_length: 2
+  fixed_width_byte_start: 181
+  fixed_width_byte_end: 182
+  remarks: null
+- csv_column_ordinal: 92
+  official_field_name: hr15
+  csv_header: hr15
+  official_name: hours actuallly worked for activity 1 on5 th day
+  block: '6'
+  item_or_column: 6/3.3
+  field_length: 2
+  fixed_width_byte_start: 183
+  fixed_width_byte_end: 184
+  remarks: null
+- csv_column_ordinal: 93
+  official_field_name: ern15
+  csv_header: ern15
+  official_name: wage earning for activity 1 on 5 th day
+  block: '6'
+  item_or_column: 9/3.3
+  field_length: 5
+  fixed_width_byte_start: 185
+  fixed_width_byte_end: 189
+  remarks: null
+- csv_column_ordinal: 94
+  official_field_name: das25
+  csv_header: das25
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.3
+  field_length: 2
+  fixed_width_byte_start: 190
+  fixed_width_byte_end: 191
+  remarks: null
+- csv_column_ordinal: 95
+  official_field_name: ind25
+  csv_header: ind25
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.3
+  field_length: 2
+  fixed_width_byte_start: 192
+  fixed_width_byte_end: 193
+  remarks: null
+- csv_column_ordinal: 96
+  official_field_name: hr25
+  csv_header: hr25
+  official_name: hours actuallly worked for activity 2 on 5 th day
+  block: '6'
+  item_or_column: 6/3.3
+  field_length: 2
+  fixed_width_byte_start: 194
+  fixed_width_byte_end: 195
+  remarks: null
+- csv_column_ordinal: 97
+  official_field_name: ern25
+  csv_header: ern25
+  official_name: wage earning for activity 2 on 5 th day
+  block: '6'
+  item_or_column: 9/3.3
+  field_length: 5
+  fixed_width_byte_start: 196
+  fixed_width_byte_end: 200
+  remarks: null
+- csv_column_ordinal: 98
+  official_field_name: hr5
+  csv_header: hr5
+  official_name: total hours actually worked on 5th day
+  block: '6'
+  item_or_column: 7/3.3
+  field_length: 2
+  fixed_width_byte_start: 201
+  fixed_width_byte_end: 202
+  remarks: null
+- csv_column_ordinal: 99
+  official_field_name: ahr5
+  csv_header: ahr5
+  official_name: hours available for aditional worked on 5th day
+  block: '6'
+  item_or_column: 8/3.3
+  field_length: 2
+  fixed_width_byte_start: 203
+  fixed_width_byte_end: 204
+  remarks: null
+- csv_column_ordinal: 100
+  official_field_name: das14
+  csv_header: das14
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.4
+  field_length: 2
+  fixed_width_byte_start: 205
+  fixed_width_byte_end: 206
+  remarks: null
+- csv_column_ordinal: 101
+  official_field_name: ind14
+  csv_header: ind14
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.4
+  field_length: 2
+  fixed_width_byte_start: 207
+  fixed_width_byte_end: 208
+  remarks: null
+- csv_column_ordinal: 102
+  official_field_name: hr14
+  csv_header: hr14
+  official_name: hours actuallly worked for activity 1 on 4th day
+  block: '6'
+  item_or_column: 6/3.4
+  field_length: 2
+  fixed_width_byte_start: 209
+  fixed_width_byte_end: 210
+  remarks: null
+- csv_column_ordinal: 103
+  official_field_name: ern14
+  csv_header: ern14
+  official_name: wage earning for activity 1 on 4th day
+  block: '6'
+  item_or_column: 9/3.4
+  field_length: 5
+  fixed_width_byte_start: 211
+  fixed_width_byte_end: 215
+  remarks: null
+- csv_column_ordinal: 104
+  official_field_name: das24
+  csv_header: das24
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.4
+  field_length: 2
+  fixed_width_byte_start: 216
+  fixed_width_byte_end: 217
+  remarks: null
+- csv_column_ordinal: 105
+  official_field_name: ind24
+  csv_header: ind24
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.4
+  field_length: 2
+  fixed_width_byte_start: 218
+  fixed_width_byte_end: 219
+  remarks: null
+- csv_column_ordinal: 106
+  official_field_name: hr24
+  csv_header: hr24
+  official_name: hours actuallly worked for activity 2 on 4th day
+  block: '6'
+  item_or_column: 6/3.4
+  field_length: 2
+  fixed_width_byte_start: 220
+  fixed_width_byte_end: 221
+  remarks: null
+- csv_column_ordinal: 107
+  official_field_name: ern24
+  csv_header: ern24
+  official_name: wage earning for activity 2 on 4th day
+  block: '6'
+  item_or_column: 9/3.4
+  field_length: 5
+  fixed_width_byte_start: 222
+  fixed_width_byte_end: 226
+  remarks: null
+- csv_column_ordinal: 108
+  official_field_name: hr4
+  csv_header: hr4
+  official_name: total hours actually worked on 4th day
+  block: '6'
+  item_or_column: 7/3.4
+  field_length: 2
+  fixed_width_byte_start: 227
+  fixed_width_byte_end: 228
+  remarks: null
+- csv_column_ordinal: 109
+  official_field_name: ahr4
+  csv_header: ahr4
+  official_name: hours available for aditional worked on 4th day
+  block: '6'
+  item_or_column: 8/3.4
+  field_length: 2
+  fixed_width_byte_start: 229
+  fixed_width_byte_end: 230
+  remarks: null
+- csv_column_ordinal: 110
+  official_field_name: das13
+  csv_header: das13
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.5
+  field_length: 2
+  fixed_width_byte_start: 231
+  fixed_width_byte_end: 232
+  remarks: null
+- csv_column_ordinal: 111
+  official_field_name: ind13
+  csv_header: ind13
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.5
+  field_length: 2
+  fixed_width_byte_start: 233
+  fixed_width_byte_end: 234
+  remarks: null
+- csv_column_ordinal: 112
+  official_field_name: hr13
+  csv_header: hr13
+  official_name: hours actuallly worked for activity 1 on 3rd day
+  block: '6'
+  item_or_column: 6/3.5
+  field_length: 2
+  fixed_width_byte_start: 235
+  fixed_width_byte_end: 236
+  remarks: null
+- csv_column_ordinal: 113
+  official_field_name: ern13
+  csv_header: ern13
+  official_name: wage earning for activity 1 on 3rd day
+  block: '6'
+  item_or_column: 9/3.5
+  field_length: 5
+  fixed_width_byte_start: 237
+  fixed_width_byte_end: 241
+  remarks: null
+- csv_column_ordinal: 114
+  official_field_name: das23
+  csv_header: das23
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.5
+  field_length: 2
+  fixed_width_byte_start: 242
+  fixed_width_byte_end: 243
+  remarks: null
+- csv_column_ordinal: 115
+  official_field_name: ind23
+  csv_header: ind23
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.5
+  field_length: 2
+  fixed_width_byte_start: 244
+  fixed_width_byte_end: 245
+  remarks: null
+- csv_column_ordinal: 116
+  official_field_name: hr23
+  csv_header: hr23
+  official_name: hours actuallly worked for activity 2 on 3rd day
+  block: '6'
+  item_or_column: 6/3.5
+  field_length: 2
+  fixed_width_byte_start: 246
+  fixed_width_byte_end: 247
+  remarks: null
+- csv_column_ordinal: 117
+  official_field_name: ern23
+  csv_header: ern23
+  official_name: wage earning for activity 2 on 3 rd day
+  block: '6'
+  item_or_column: 9/3.5
+  field_length: 5
+  fixed_width_byte_start: 248
+  fixed_width_byte_end: 252
+  remarks: null
+- csv_column_ordinal: 118
+  official_field_name: hr3
+  csv_header: hr3
+  official_name: total hours actually worked on 3rd day
+  block: '6'
+  item_or_column: 7/3.5
+  field_length: 2
+  fixed_width_byte_start: 253
+  fixed_width_byte_end: 254
+  remarks: null
+- csv_column_ordinal: 119
+  official_field_name: ahr3
+  csv_header: ahr3
+  official_name: hours available for aditional worked on 3rd day
+  block: '6'
+  item_or_column: 8/3.5
+  field_length: 2
+  fixed_width_byte_start: 255
+  fixed_width_byte_end: 256
+  remarks: null
+- csv_column_ordinal: 120
+  official_field_name: das12
+  csv_header: das12
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.6
+  field_length: 2
+  fixed_width_byte_start: 257
+  fixed_width_byte_end: 258
+  remarks: null
+- csv_column_ordinal: 121
+  official_field_name: ind12
+  csv_header: ind12
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.6
+  field_length: 2
+  fixed_width_byte_start: 259
+  fixed_width_byte_end: 260
+  remarks: null
+- csv_column_ordinal: 122
+  official_field_name: hr12
+  csv_header: hr12
+  official_name: hours actuallly worked for activity 1 on 2nd day
+  block: '6'
+  item_or_column: 6/3.6
+  field_length: 2
+  fixed_width_byte_start: 261
+  fixed_width_byte_end: 262
+  remarks: null
+- csv_column_ordinal: 123
+  official_field_name: ern12
+  csv_header: ern12
+  official_name: wage earning for activity 1 on 2nd day
+  block: '6'
+  item_or_column: 9/3.6
+  field_length: 5
+  fixed_width_byte_start: 263
+  fixed_width_byte_end: 267
+  remarks: null
+- csv_column_ordinal: 124
+  official_field_name: das22
+  csv_header: das22
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.6
+  field_length: 2
+  fixed_width_byte_start: 268
+  fixed_width_byte_end: 269
+  remarks: null
+- csv_column_ordinal: 125
+  official_field_name: ind22
+  csv_header: ind22
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.6
+  field_length: 2
+  fixed_width_byte_start: 270
+  fixed_width_byte_end: 271
+  remarks: null
+- csv_column_ordinal: 126
+  official_field_name: hr22
+  csv_header: hr22
+  official_name: hours actuallly worked for activity 2 on 2nd day
+  block: '6'
+  item_or_column: 6/3.6
+  field_length: 2
+  fixed_width_byte_start: 272
+  fixed_width_byte_end: 273
+  remarks: null
+- csv_column_ordinal: 127
+  official_field_name: ern22
+  csv_header: ern22
+  official_name: wage earning for activity 2 on 2nd day
+  block: '6'
+  item_or_column: 9/3.6
+  field_length: 5
+  fixed_width_byte_start: 274
+  fixed_width_byte_end: 278
+  remarks: null
+- csv_column_ordinal: 128
+  official_field_name: hr2
+  csv_header: hr2
+  official_name: total hours actually worked on 2nd day
+  block: '6'
+  item_or_column: 7/3.6
+  field_length: 2
+  fixed_width_byte_start: 279
+  fixed_width_byte_end: 280
+  remarks: null
+- csv_column_ordinal: 129
+  official_field_name: ahr2
+  csv_header: ahr2
+  official_name: hours available for aditional worked on 2nd day
+  block: '6'
+  item_or_column: 8/3.6
+  field_length: 2
+  fixed_width_byte_start: 281
+  fixed_width_byte_end: 282
+  remarks: null
+- csv_column_ordinal: 130
+  official_field_name: das11
+  csv_header: das11
+  official_name: Status Code for activity 1
+  block: '6'
+  item_or_column: 4/3.7
+  field_length: 2
+  fixed_width_byte_start: 283
+  fixed_width_byte_end: 284
+  remarks: null
+- csv_column_ordinal: 131
+  official_field_name: ind11
+  csv_header: ind11
+  official_name: Industry Code (NIC) for activity 1
+  block: '6'
+  item_or_column: 5/3.7
+  field_length: 2
+  fixed_width_byte_start: 285
+  fixed_width_byte_end: 286
+  remarks: null
+- csv_column_ordinal: 132
+  official_field_name: hr11
+  csv_header: hr11
+  official_name: hours actuallly worked for activity 1 on 1st day
+  block: '6'
+  item_or_column: 6/3.7
+  field_length: 2
+  fixed_width_byte_start: 287
+  fixed_width_byte_end: 288
+  remarks: null
+- csv_column_ordinal: 133
+  official_field_name: ern11
+  csv_header: ern11
+  official_name: wage earning for activity 1 on 1st day
+  block: '6'
+  item_or_column: 9/3.7
+  field_length: 5
+  fixed_width_byte_start: 289
+  fixed_width_byte_end: 293
+  remarks: null
+- csv_column_ordinal: 134
+  official_field_name: das21
+  csv_header: das21
+  official_name: Status Code for activity 2
+  block: '6'
+  item_or_column: 4/3.7
+  field_length: 2
+  fixed_width_byte_start: 294
+  fixed_width_byte_end: 295
+  remarks: null
+- csv_column_ordinal: 135
+  official_field_name: ind21
+  csv_header: ind21
+  official_name: Industry Code (NIC) for activity 2
+  block: '6'
+  item_or_column: 5/3.7
+  field_length: 2
+  fixed_width_byte_start: 296
+  fixed_width_byte_end: 297
+  remarks: null
+- csv_column_ordinal: 136
+  official_field_name: hr21
+  csv_header: hr21
+  official_name: hours actuallly worked for activity 2 on 1st day
+  block: '6'
+  item_or_column: 6/3.7
+  field_length: 2
+  fixed_width_byte_start: 298
+  fixed_width_byte_end: 299
+  remarks: null
+- csv_column_ordinal: 137
+  official_field_name: ern21
+  csv_header: ern21
+  official_name: wage earning for activity 2 on 1st day
+  block: '6'
+  item_or_column: 9/3.7
+  field_length: 5
+  fixed_width_byte_start: 300
+  fixed_width_byte_end: 304
+  remarks: null
+- csv_column_ordinal: 138
+  official_field_name: hr1
+  csv_header: hr1
+  official_name: total hours actually worked on 1st day
+  block: '6'
+  item_or_column: 7/3.7
+  field_length: 2
+  fixed_width_byte_start: 305
+  fixed_width_byte_end: 306
+  remarks: null
+- csv_column_ordinal: 139
+  official_field_name: ahr1
+  csv_header: ahr1
+  official_name: hours available for aditional worked on 1st day
+  block: '6'
+  item_or_column: 8/3.7
+  field_length: 2
+  fixed_width_byte_start: 307
+  fixed_width_byte_end: 308
+  remarks: null
+- csv_column_ordinal: 140
+  official_field_name: tothrs_wrk
+  csv_header: tothrs_wrk
+  official_name: total hours actually worked during the week
+  block: '6'
+  item_or_column: 4 (7)
+  field_length: 3
+  fixed_width_byte_start: 309
+  fixed_width_byte_end: 311
+  remarks: null
+- csv_column_ordinal: 141
+  official_field_name: totadl_wrk
+  csv_header: totadl_wrk
+  official_name: total hours available for additional work
+  block: '6'
+  item_or_column: 4 (8)
+  field_length: 3
+  fixed_width_byte_start: 312
+  fixed_width_byte_end: 314
+  remarks: null
+- csv_column_ordinal: 142
+  official_field_name: acws
+  csv_header: acws
+  official_name: Current Weekly Status (CWS)
+  block: '6'
+  item_or_column: '5'
+  field_length: 2
+  fixed_width_byte_start: 315
+  fixed_width_byte_end: 316
+  remarks: null
+- csv_column_ordinal: 143
+  official_field_name: aind_cws
+  csv_header: aind_cws
+  official_name: Industry Code (CWS)
+  block: '6'
+  item_or_column: '6'
+  field_length: 2
+  fixed_width_byte_start: 317
+  fixed_width_byte_end: 318
+  remarks: null
+- csv_column_ordinal: 144
+  official_field_name: ocu_cws
+  csv_header: ocu_cws
+  official_name: Occupation Code (CWS)
+  block: '6'
+  item_or_column: '7'
+  field_length: 3
+  fixed_width_byte_start: 319
+  fixed_width_byte_end: 321
+  remarks: null
+- csv_column_ordinal: 145
+  official_field_name: ern_reg
+  csv_header: ern_reg
+  official_name: Earnings For Regular Salaried/Wage Activity
+  block: '6'
+  item_or_column: '9'
+  field_length: 8
+  fixed_width_byte_start: 322
+  fixed_width_byte_end: 329
+  remarks: null
+- csv_column_ordinal: 146
+  official_field_name: ern_self
+  csv_header: ern_self
+  official_name: Earnings For Self Employed
+  block: '6'
+  item_or_column: '10'
+  field_length: 8
+  fixed_width_byte_start: 330
+  fixed_width_byte_end: 337
+  remarks: null
+- csv_column_ordinal: 147
+  official_field_name: nsc
+  csv_header: nsc
+  official_name: Ns count (# of FSUs surveyed) for sector x stratum x group x substratum
+  block: null
+  item_or_column: null
+  field_length: 3
+  fixed_width_byte_start: 338
+  fixed_width_byte_end: 340
+  remarks: null
+- csv_column_ordinal: 148
+  official_field_name: mult
+  csv_header: mult
+  official_name: Multiplier
+  block: null
+  item_or_column: null
+  field_length: 10
+  fixed_width_byte_start: 341
+  fixed_width_byte_end: 350
+  remarks: null
+- csv_column_ordinal: 149
+  official_field_name: totalsd
+  csv_header: totalsd
+  official_name: Total Sub-Division
+  block: null
+  item_or_column: null
+  field_length: 3
+  fixed_width_byte_start: 351
+  fixed_width_byte_end: 353
+  remarks: null
+- csv_column_ordinal: 150
+  official_field_name: zst
+  csv_header: zst
+  official_name: Stratum size
+  block: null
+  item_or_column: null
+  field_length: 10
+  fixed_width_byte_start: 354
+  fixed_width_byte_end: 363
+  remarks: null
+- csv_column_ordinal: 151
+  official_field_name: caph
+  csv_header: caph
+  official_name: Number of listed households
+  block: null
+  item_or_column: null
+  field_length: 4
+  fixed_width_byte_start: 364
+  fixed_width_byte_end: 367
+  remarks: null
+- csv_column_ordinal: 152
+  official_field_name: smallh
+  csv_header: smallh
+  official_name: Number of selected households
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 368
+  fixed_width_byte_end: 369
+  remarks: null
+- csv_column_ordinal: 153
+  official_field_name: panel
+  csv_header: panel
+  official_name: Panel code
+  block: null
+  item_or_column: null
+  field_length: 2
+  fixed_width_byte_start: 370
+  fixed_width_byte_end: 371
+  remarks: 05' generated

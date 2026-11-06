@@ -5,5 +5,7 @@ sources:
     tables:
       - name: plfs_person
         description: PLFS person records as parsed from the fixed-width file (no derived columns).
+      - name: plfs_person_2025_csv
+        description: Official PLFS 2025 person CSV fields as strings plus derived final weight MULT/100.
       - name: power_daily_cell
         description: NASA POWER daily values per grid cell; -999 = missing.

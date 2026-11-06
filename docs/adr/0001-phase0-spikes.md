@@ -13,3 +13,9 @@ Status: open. Fill in each row as spikes run; the decision column drives the fal
 | S6 Population weights sum to 1 per district; national pop within 2% | | |
 | S7 SPCS available on trial to host the React + API container | 2026-10-17 research: SPCS not supported on trial accounts (Snowflake tutorial prerequisites, GA blog). Public endpoints require Snowflake-user login and cannot auto-suspend. | NO-GO for SPCS. Snowflake App Runtime (Next.js) also not on trial: deploy when a paid account exists; public static snapshot meanwhile (plan §7b) |
 | S8 NOAA India stations with TMAX (trial day 1) | | |
+
+## PLFS 2025 CSV ingestion decision (W4)
+
+The official CPERV1 person CSV is handled by a separate chunked reader in `ingest/plfs_csv.py`; the existing fixed-width parser and synthetic `raw.plfs_person` source remain separate. The workbook's 153 ordered CPERV1 field definitions are preserved in `fixtures/layouts/plfs_2025_layout.yaml`. CSV ordinals describe header order; workbook byte positions describe fixed-width records only. `docs/contracts/plfs_2025_person_csv.yaml` is consumed by the reader and its tests. Source identifiers remain strings, `nss_reg` and `nsc` remain distinct, activity fields declared nullable may be blank, and `MULT` is checked before deriving `MULT / 100`. The raw source table is `raw.plfs_person_2025_csv`. Local processing requires an explicitly supplied external path; microdata and its record contents are excluded from repository files and diagnostics. The household candidate key is not joined in this ingestion task.
+
+**W4b benchmark follow-up:** reproduce the published female LFPR age 15+ benchmark of 40.0% with acceptance tolerance ±0.5 percentage points and a cited official base, or explicitly record PLFS benchmark validation as pending. Do not reuse prior validation claims as new evidence without reproducing them from this CSV pipeline.

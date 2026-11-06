@@ -84,7 +84,7 @@ Write one subsection per source using the table below. For each, give coverage, 
 
 | Source | Used for | Resolution | Access / licence | Known issues |
 |---|---|---|---|---|
-| PLFS unit-level, calendar 2025 (MoSPI) | Women's participation, status, industry, earnings | Person; district stratum from 2025 | Free registration on microdata.gov.in; no redistribution | Fixed-width files; the weight divisor for 2025 needs verifying; about 1,470 persons per district per year |
+| PLFS unit-level, calendar 2025 (MoSPI) | Women's participation, status, industry, earnings | Person; district stratum from 2025 | Free registration on microdata.gov.in; no redistribution | Official README final weight is `MULT / 100`; about 1,470 persons per district per year |
 | PLFS reports and monthly bulletins | Benchmarks for validation | State / national | Public | Usual vs weekly status; design break in 2025 |
 | Time Use Survey 2024 | Unpaid care minutes | State | Published tables (unit data unconfirmed) | 289 vs 88 min is ages 6+; 305 is ages 15–59. Don't mix them |
 | MGNREGA MIS / data.gov.in | Women's share of person-days | District × year (month unconfirmed) | Open | Own district codes; monthly by-gender data may not exist |
@@ -120,8 +120,8 @@ Write a "definition traps" box covering:
 
 ### 5.2 Survey estimation (Module B)
 - **Final weight:**
-  - MULT / (NO_QTR × 100) when NSS = NSC, else MULT / (NO_QTR × 200).
-  - Validate it by checking that the weighted person total is about 1.45 bn.
+  - Apply the official PLFS README convention: `MULT / 100`.
+  - Do not rescale weights to match an external population projection; validate labour estimates against official published benchmarks.
 - **Status classification:**
   - Usual status: employed if the principal status is 11–51, or the principal status is 81–99 and the subsidiary status is 11–51. Labour force = employed + principal status 81.
   - Weekly status: employed if codes 11–72; labour force if 11–82.

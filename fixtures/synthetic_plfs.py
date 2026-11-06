@@ -68,7 +68,7 @@ class Config:
     psus_urban: int = 6
     hh_per_psu: int = 8
     psu_effect: float = 0.08
-    split_subsample_share: float = 0.3  # strata where NSS != NSC (exercises the /200 branch)
+    split_subsample_share: float = 0.3  # varies retained survey-design fields in fixtures
 
 
 def planted_lfpr(cfg: Config, rng: np.random.Generator) -> pd.DataFrame:
@@ -159,9 +159,8 @@ def generate(seed: int = 1, cfg: Config | None = None):
         p = pd.DataFrame(recs, columns=PERSON_COLS)
         # Every sampled person in the stratum represents population / n. Real MULT is an
         # integer, so round (relative error ~1e-6).
-        divisor = np.where(p["nss"] == p["nsc"], 100, 200)
         p["no_qtr"] = 1
-        p["mult"] = np.round(row.population / len(p) * divisor).astype(int)
+        p["mult"] = np.round(row.population / len(p) * 100).astype(int)
         persons.append(p)
         h = pd.DataFrame(hh_recs, columns=HH_COLS)
         h["no_qtr"] = 1

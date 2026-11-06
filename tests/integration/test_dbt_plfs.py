@@ -32,10 +32,11 @@ def test_weighted_population_matches_planted(con, truth):
 
 def test_sql_flags_match_python(con, py_persons):
     sql = con.execute(
-        "select psu, hhno, persno, weight, employed_us, in_lf_us, employed_cws, in_lf_cws,"
+        "select psu, hhno, persno, mult, weight, employed_us, in_lf_us, employed_cws, in_lf_cws,"
         " status_group from clean.clean_plfs_person order by psu, hhno, persno"
     ).df()
     py = py_persons.sort_values(["fsu", "hhno", "persno"]).reset_index(drop=True)
+    np.testing.assert_allclose(sql["weight"], sql["mult"] / 100.0)
     np.testing.assert_allclose(sql["weight"], py["weight"])
     for col in ["employed_us", "in_lf_us", "employed_cws", "in_lf_cws"]:
         assert (sql[col].to_numpy() == py[col].astype(int).to_numpy()).all(), col

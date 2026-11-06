@@ -51,18 +51,9 @@ def parse_fwf(path: str | Path, layout: dict) -> pd.DataFrame:
     return df
 
 
-def final_weight(mult, nss, nsc, no_qtr=1):
-    """Person/household weight following the PLFS README convention.
-
-    weight = MULT / (NO_QTR * 100) when NSS == NSC, else MULT / (NO_QTR * 200).
-    The 2025 divisor is unverified; check the weighted population total (~1.45 bn).
-    """
-    mult = np.asarray(mult, dtype=float)
-    no_qtr = np.asarray(no_qtr, dtype=float)
-    if np.any(no_qtr <= 0):
-        raise ValueError("no_qtr must be positive")
-    divisor = np.where(np.asarray(nss) == np.asarray(nsc), 100.0, 200.0)
-    return mult / (no_qtr * divisor)
+def final_weight(mult):
+    """Return the PLFS final weight using the README convention: MULT / 100."""
+    return np.asarray(mult, dtype=float) / 100.0
 
 
 def classify_usual_status(ps, ss):
@@ -99,7 +90,7 @@ def work_status_group(ps, ss):
 def prepare_persons(df: pd.DataFrame) -> pd.DataFrame:
     """Add weight and classification columns to a parsed person file."""
     out = df.copy()
-    out["weight"] = final_weight(out["mult"], out["nss"], out["nsc"], out["no_qtr"])
+    out["weight"] = final_weight(out["mult"])
     out["employed_us"], out["in_lf_us"] = classify_usual_status(out["ps"], out["ss"])
     out["employed_cws"], out["in_lf_cws"] = classify_cws(out["cws"])
     out["status_group"] = work_status_group(out["ps"], out["ss"])

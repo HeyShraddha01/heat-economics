@@ -120,7 +120,7 @@ def load_plfs_person_csv(
             "select count(*) from information_schema.tables "
             "where table_schema = 'raw' and table_name = ?",
             [PLFS_2025_CSV_TABLE],
-        ).fetchone()[0]
+        ).fetchall()[0][0]
         if existing:
             raise FileExistsError(f"Refusing to replace existing raw.{PLFS_2025_CSV_TABLE} table")
         try:

@@ -1,0 +1,60 @@
+version: 1
+
+table:
+  name: raw.cea_power_supply_monthly
+  layer: raw
+  description: >-
+    Source-faithful extraction of monthly CEA Power Supply Position PDFs. Values are net
+    source values; month and FYTD bases remain separate. State/entity labels are not joined
+    to other geography systems.
+  key:
+    columns: [report_type, period_month, time_basis, source_geography_label]
+    kind: logical
+    enforced: false
+
+geography:
+  source_region_codes:
+    Northern Region: NR
+    Western Region: WR
+    Southern Region: SR
+    Eastern Region: ER
+    North-Eastern Region: NER
+  note: Region codes are standardised from explicit report headings only; source labels remain.
+
+columns:
+  report_type: {type: string, allowed: [energy, peak]}
+  period_month: {type: date, units: first_day_of_month}
+  time_basis: {type: string, allowed: [month, fytd]}
+  source_geography_label: {type: string, nullable: false}
+  source_region_label: {type: string, nullable: true}
+  source_region_code: {type: string, nullable: true, allowed: [NR, WR, SR, ER, NER]}
+  geography_scope: {type: string, allowed: [source_entity, region, all_india]}
+  energy_requirement_mu_net: {type: float64, units: MU, nullable: true}
+  energy_supplied_mu_net: {type: float64, units: MU, nullable: true}
+  energy_not_supplied_mu_net: {type: float64, units: MU, nullable: true}
+  energy_not_supplied_pct: {type: float64, units: percent, nullable: true}
+  peak_demand_mw_net: {type: float64, units: MW, nullable: true}
+  peak_met_mw_net: {type: float64, units: MW, nullable: true}
+  demand_not_met_mw_net: {type: float64, units: MW, nullable: true}
+  demand_not_met_pct: {type: float64, units: percent, nullable: true}
+  source_header_json: {type: string, nullable: false}
+  source_values_json: {type: string, nullable: false}
+  source_file: {type: string, nullable: false}
+  source_sha256: {type: string, nullable: false}
+  source_page: {type: integer, nullable: false}
+  source_table: {type: integer, nullable: false}
+  source_group: {type: integer, nullable: false}
+  extraction_method: {type: string, nullable: false}
+
+provenance:
+  raw_files_preserved: true
+  source_manifest: data/raw/cea/source_metadata.json
+  extraction_manifest: data/raw/cea/extraction_validation_manifest.json
+  source_value_and_header_capture: true
+
+known_source_issue:
+  file: Power_Supply_Position_Peak_2021-04.pdf
+  status: wrong_report_type
+  note: >-
+    The filename indicates Peak, but the document contains an Energy report. It is excluded
+    from extracted records; no substitute or relabelled record is fabricated.

@@ -2,6 +2,8 @@
 
 *Thesis / long-form report outline. Each section says what to write, the facts already established, and what is still pending. Items marked **[PENDING]** need results from the real-data run. Items marked **[VERIFY]** come from secondary sources and must be checked against the primary document (see `docs/claims_register.csv`) before publication.*
 
+> **Current scope note (2026-11-24):** this is a research outline, not a report of completed findings. For the current local implementation, follow `docs/research/implementation_matrix.md`. The chosen 33-state index is provisional; Snowflake, public deployment, and the policy brief remain later work. The current specification retains CEA state shortfall as a provisional adaptive-capacity proxy, both labour indicators, and the fixed `Tmin ≥ 25°C` sensitivity count; see `docs/research/decision_log.md`.
+
 Author: [AUTHOR] · Draft outline: 17 October 2026
 
 ---
@@ -87,8 +89,8 @@ Write one subsection per source using the table below. For each, give coverage, 
 | PLFS unit-level, calendar 2025 (MoSPI) | Women's participation, status, industry, earnings | Person; district stratum from 2025 | Free registration on microdata.gov.in; no redistribution | Official README final weight is `MULT / 100`; about 1,470 persons per district per year |
 | PLFS reports and monthly bulletins | Benchmarks for validation | State / national | Public | Usual vs weekly status; design break in 2025 |
 | Time Use Survey 2024 | Unpaid care minutes | State | Published tables (unit data unconfirmed) | 289 vs 88 min is ages 6+; 305 is ages 15–59. Don't mix them |
-| MGNREGA MIS / data.gov.in | Women's share of person-days | District × year (month unconfirmed) | Open | Own district codes; monthly by-gender data may not exist |
-| NASA POWER daily API | Tmax, Tmin, RH, wet bulb, dew point | 0.5° × 0.625° grid, daily | Free, no authentication | Regional endpoint: 1 parameter per call, ≤ 10° × 10°; −999 = missing; no heat-index parameter |
+| MGNREGA, data.gov.in “District-wise MGNREGA Data at a Glance” | District-month FY 2025–26; women's programme persondays and other administrative measures | District × month; cumulative FYTD values | Acquired/consolidated; partial coverage: 30 states/UTs, 555 districts, not nationwide | NREGA `state_code + district_code`; never join by name. Undated snapshots, cumulative figures, four flags and interpretation limits documented in `docs/MGNREGA_FY2025_26_guide.md`. Do not assign an index dimension or combine denominators with PLFS without approval. NASA POWER has daily date coverage through March 2026; no district join has been performed. |
+| NASA POWER daily API | Tmax, Tmin, RH, wet bulb, dew point | 0.5° × 0.625° grid, daily | Acquired 2010–2025 plus January–March 2026; five parameters, 11 tiles | Regional endpoint: 1 parameter per call, ≤ 10° × 10°; −999 = missing; no heat-index parameter. Original files and hashes are under `data/raw/nasa_power/`; cell-day consolidation is in `data/power_analytics.duckdb`. Long-run thesis trend scope remains 2010–2025. |
 | IMD gridded (imdlib) | Cross-check of temperatures | 1° temperature, 0.25° rain | Open | Coarse (about 110 km) |
 | NOAA GHCN-D (Snowflake Marketplace) | Station cross-check | Stations | Free tier, about 3-month lag | India TMAX coverage unknown |
 | Grid-India daily PSP reports | State maximum demand, energy met | State × day (PDF) | Public; may need an Indian network | Evening-peak demand possibly only at regional level |
@@ -139,8 +141,8 @@ Write a "definition traps" box covering:
 - **Heat index:**
   - NWS Rothfusz regression with its low- and high-humidity adjustments, computed from Tmax and RH.
   - A heat day is a day with HI ≥ 41 °C (NWS "danger").
-- **Warm nights:** Tmin above the cell's 1991–2020 90th percentile for the calendar window, with a ≥ 25 °C absolute variant as a sensitivity check.
-- **Trends:** OLS slope per year, 2010–2025.
+- **Warm nights (current project measure):** count nights with `Tmin ≥ 25°C` as a fixed sensitivity threshold. It is not a 1991–2020 local-percentile index; that would require an IMD baseline not currently present.
+- **Trend methods:** an OLS slope helper exists; current state climate marts and dashboard series cover 2015–2025. A 2010–2025 trend result is not claimed by the current dashboard.
 
 ### 5.4 Heat and grid demand (Module A)
 - **Threshold model:**
@@ -152,15 +154,12 @@ Write a "definition traps" box covering:
 - Output: the states/regions where night demand responds most to heat.
 
 ### 5.5 The heat-exposure index
-- **Exposure (E):** (heat days + warm nights, 2015–2025 mean) × share of women workers in outdoor/informal work.
-- **Sensitivity (S):** share of women workers who are unpaid helpers; MGNREGA women's person-days per woman aged 15+; unpaid care minutes (state level).
-- **Adaptive capacity (AC, inverted):**
-  - CEA energy-shortage % and peak deficit.
-  - Cooling/electricity proxies (source to be confirmed, e.g. NFHS).
+- **Exposure (E, current specification):** the equal-weight normalized 2015–2025 heat-day and 25°C warm-night measures, multiplied by women’s outdoor-work share.
+- **Sensitivity (S, current specification):** normalized unpaid-helper share among employed women. MGNREGA remains descriptive and is not an index input; TUS unit-level care estimates are not currently available for the index.
+- **Adaptive capacity (AC, current provisional proxy):** one minus normalized CEA state energy shortfall. This is an assumed grid-adequacy proxy, not a direct measure of household cooling access. The local CEA file’s exact provenance, units, and actual-versus-anticipated basis remain unconfirmed.
 - **Normalisation:** winsorise at p2/p98, then min-max scale to 0–1.
-- **Aggregation:**
-  - Equal weights within each dimension.
-  - Across dimensions, a geometric mean of E, S and (1 − AC), floored at 0.01.
+- **Aggregation:** the current provisional score is the cube root of E × S × (1 − AC), floored at 0.01 after aggregation. Components use p2/p98 winsorization and min-max scaling; the UI withholds the score/rank pending review.
+- **Input periods:** climate 2015–2025, PLFS 2025, and CEA state shortfall 2020–2023; these are not a matched-year panel.
 - **Geography fallback rule** and its documentation (§3).
 
 ### 5.6 Robustness of the index
@@ -190,8 +189,8 @@ Write each as **Decision → Options considered → Choice → Rationale → Tra
 | Normalisation | Min-max; z-score; ranks | **Winsorised min-max** | Readable 0–100 scale for planners | Sensitive to outliers (handled by winsorising) |
 | Dashboard framework | Streamlit-in-Snowflake; React/JS | **React/JS (Next.js)** | Full design control, better charts and interaction, closer to production practice | More engineering than Streamlit |
 | In-Snowflake hosting | Snowpark Container Services; Snowflake App Runtime; external hosting | **App Runtime (when a paid account exists) + public static snapshot** | App Runtime runs Next.js as an APPLICATION SERVICE with no containers to manage, using caller's rights and injected OAuth. Neither SPCS nor App Runtime is available on trial accounts, and both need a Snowflake login, so the public audience gets a static export | A paid account is needed for the live app; app node uptime is billed (suspend after demos) |
-| Charts and maps | ECharts; Recharts; Vega-Lite; Observable Plot; MapLibre; deck.gl; Leaflet | **Vega-Lite (react-vega) + MapLibre GL** | Declarative, testable chart specs; vector maps with no key needed | Less bespoke animation |
-| Map form | Geographic choropleth; tile grid | **Tile grid for the overview, choropleth for districts** | Small states stay visible and clickable at national scale | Not geographically exact (labelled on screen) |
+| Charts and maps | SVG/React charts; Vega-Lite; Observable Plot; MapLibre; deck.gl; Leaflet | **Project SVG/React charts + MapLibre GL** | Keeps the implemented chart components light and uses vector geography without a map key | Chart components are project-maintained |
+| Map form | Geographic choropleth; tile grid | **State/UT choropleth for the overview** | Preserves the supplied geography and makes state selection direct | NWIC-derived boundaries are not verified as OVSF/1M/7; redistribution terms and overlay validation remain open |
 | Testing | Ad hoc checks; layered tests | **pytest + dbt tests + synthetic fixture with planted truth + parity + Vitest/Playwright** | Proves estimators recover known values before real data arrives | Fixture maintenance |
 
 Also write a short "what we didn't use and why" paragraph:
@@ -205,6 +204,8 @@ Also write a short "what we didn't use and why" paragraph:
 ## 7. Testing and validation
 
 ### 7.1 Software verification (does the code do what we intended?)
+
+The following describes the planned verification framework. Items marked as parity, adapter, or smoke-test targets are not claims that those test systems are implemented or that Snowflake has been built.
 - **Unit tests:**
   - Heat index against NWS chart values (±1.5 °F); all branches.
   - Weight formula, both branches.
@@ -265,7 +266,7 @@ For each finding write: the number, its uncertainty, its basis (ps+ss or CWS) an
 
 ## 9. Discussion
 
-- **Interpretation:** compound exposure that national heat metrics miss, with care burden and power reliability as adaptive constraints.
+- **Interpretation:** describe co-occurring heat exposure and women’s work indicators alongside the provisional grid-adequacy proxy; do not claim household cooling access or causal effects.
 - **Policy levers** (conditional on findings):
   - Heat-adjusted MGNREGA work hours and on-time pay.
   - Targeting of cool roofs.

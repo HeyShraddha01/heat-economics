@@ -188,13 +188,18 @@ def _validate_csv_header(path: Path, expected_headers: list[str]) -> None:
         )
 
 
-def _require_external_file(path: Path) -> None:
+def _require_approved_source_path(path: Path) -> None:
     resolved = path.resolve()
     try:
         resolved.relative_to(REPO_ROOT)
     except ValueError:
         return
-    raise PLFSCsvValidationError("PLFS microdata must remain outside the repository")
+    try:
+        resolved.relative_to(REPO_ROOT / "data" / "raw" / "plfs")
+    except ValueError:
+        raise PLFSCsvValidationError(
+            "PLFS microdata inside the repository must be under data/raw/plfs"
+        ) from None
 
 
 def iter_plfs_person_csv(
@@ -206,13 +211,14 @@ def iter_plfs_person_csv(
 ) -> Iterator[pd.DataFrame]:
     """Yield validated person CSV chunks with source columns stored as strings.
 
-    The CSV path is mandatory and must resolve outside the repository. No records
-    are printed or included in exceptions.
+    The CSV path is mandatory and must resolve outside the repository or under the
+    prescribed gitignored ``data/raw/plfs`` directory. No records are printed or
+    included in exceptions.
     """
     if chunksize <= 0:
         raise ValueError("chunksize must be a positive integer")
     csv_path = Path(path).expanduser()
-    _require_external_file(csv_path)
+    _require_approved_source_path(csv_path)
     if not csv_path.is_file():
         raise FileNotFoundError("PLFS person CSV was not found at the supplied external path")
 

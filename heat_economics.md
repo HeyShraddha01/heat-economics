@@ -2,6 +2,8 @@
 
 Oct 17, 2026 · @Shreya G K
 
+> **Current implementation note (2026-11-24):** this file records the original project concept and planned work. Current indicator choices, implementation status, and open validation items are maintained in [`docs/research/decision_log.md`](docs/research/decision_log.md) and [`docs/research/implementation_matrix.md`](docs/research/implementation_matrix.md).
+
 ## 1. Intro
 
 - **Project:** "Where heat meets women's work" – a state/district index of women workers exposed to heat in India, built in Snowflake
@@ -40,7 +42,7 @@ Oct 17, 2026 · @Shreya G K
   - PLFS unit-level microdata (MoSPI portal): quarterly Apr–Jun to Oct–Dec 2025; 1,696,741 person records and 401,928 household records; district code included; free registration
   - PLFS annual report 2025 and monthly bulletins (September 2026 bulletin released 15 October)
   - Time Use Survey 2024 (MoSPI): paid vs unpaid minutes by gender
-  - MGNREGA person-days by month, state, district, block, 2014-15 to 2025-26 (via Dataful listing; check terms against official portal)
+  - MGNREGA district-month administrative data, FY 2025-26 (April 2025–March 2026), consolidated from data.gov.in, “District-wise MGNREGA Data at a Glance”. Acquired and consolidated for 30 states/UTs and 555 districts; not nationwide. Andhra Pradesh is excluded because its available file is FY 2019-20; Chhattisgarh is unavailable; Madhya Pradesh and Uttar Pradesh were not downloaded. See `docs/MGNREGA_FY2025_26_guide.md` and `docs/README_data_notes.md` for coverage, processing and limitations.
 - **Open Indian data – heat and power**
   - Grid-India daily power supply position reports: PDFs with state maximum demand, evening-peak demand
   - CEA state-level energy requirement/availability API (open attribution licence)
@@ -55,8 +57,10 @@ Oct 17, 2026 · @Shreya G K
 - **Caveats**
   - Figures come from search results, not primary pages opened – verify before publishing
   - Definition traps: usual status vs current weekly status; time-use figures differ by age base (305 vs 289 minutes)
-  - PLFS district codes likely need a crosswalk to MGNREGA/boundary district codes
+  - PLFS, MGNREGA and boundary district identifiers differ. MGNREGA uses NREGA codes; use `state_code + district_code`, never district names, and do not match to PLFS or LGD without a separately validated and documented crosswalk.
   - Microdata terms of use: do not redistribute raw files
+  - The acquired MGNREGA FY 2025-26 consolidation has partial coverage (30 states/UTs, 555 districts), cumulative-value and undated-snapshot limitations. It is not an all-India series; details are in the dataset guide.
+  - MGNREGA FY 2025-26 spans April 2025–March 2026. NASA POWER now covers through March 2026 for the complete FY date window; that climate series has not been geographically joined to MGNREGA districts.
 
 ## 3. Methodologies
 
@@ -79,11 +83,11 @@ Oct 17, 2026 · @Shreya G K
   - Compare participation measures side by side: usual status vs current weekly status
   - Distress test: unpaid-helper and agriculture shares vs earnings; evaluate both "distress" and "not distress" claims
   - Time use: paid vs unpaid minutes by gender
-  - MGNREGA: women's share of person-days by month; seasonality vs heat
+  - MGNREGA: women's share of programme person-days by month; seasonality vs heat. These measure participation in this programme, not total women's employment. Do not combine their denominators with PLFS. MGNREGA does not measure workplace heat exposure; do not assume all programme work is outdoor or equally heat-exposed. Initial climate comparisons are descriptive, not causal.
 - **Integration: heat-exposure index for women workers**
-  - Exposure = heat days and warm nights × share of women in outdoor/informal work
-  - Sensitivity = unpaid-helper share, MGNREGA dependence, unpaid care burden
-  - Adaptive capacity = power reliability and cooling proxies (source to be confirmed)
+  - Current exposure = normalized heat-day/warm-night climate × outdoor-work share; the user-selected formula remains provisional and its composite output is withheld from the dashboard.
+  - Current sensitivity = unpaid-helper share. MGNREGA person-days remain descriptive programme-participation evidence and are excluded from the composite; TUS published tables are context only, not an index input.
+  - Current adaptive-capacity assumption = inverse normalized CEA state energy shortfall as a grid-adequacy proxy; it is not household cooling access and local source provenance remains open.
   - Normalise, rank, test weight sensitivity
   - Geography: district only if PLFS sample size is adequate; otherwise state or NSS region
 - **Validation**

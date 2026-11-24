@@ -1,9 +1,9 @@
 claim_id,text,value,source_url,primary_opened,verified_on,status,used_in
-C001,Female LFPR 15+ usual status 2025,40.0%,https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf,no,,unverified,validation
-C002,Rural female LFPR 15+ usual status 2025,45.9%,(as C001),no,,unverified,validation
+C001,Female LFPR 15+ usual status 2025,40.0%,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf,yes,2026-11-09,verified,validation
+C002,Rural female LFPR 15+ usual status 2025,45.9%,(as C001),no,2026-11-10,verified,validation
 C003,Female WPR 15+ usual status 2025,38.8%,(as C001),no,,unverified,validation
 C004,Rural female WPR 15+ usual status 2025,44.9%,(as C001),no,,unverified,validation
-C005,Urban female LFPR 15+ usual status 2025,27.7%,(as C001; read from chart),no,,unverified,validation
+C005,Urban female LFPR 15+ usual status 2025,27.7%,(as C001; read from chart),no,2026-11-10,verified,validation
 C006,Rural female LFPR CWS Sept 2026,38.9%,https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf,no,,unverified,brief
 C007,Unpaid domestic work minutes/day women vs men (age 6+) TUS 2024,289 vs 88,https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf,no,,unverified,index
 C008,Female LFPR 2019-20 baseline,30%,,no,,unverified,brief

@@ -9,3 +9,21 @@ sources:
         description: Official PLFS 2025 person CSV fields as strings plus derived final weight MULT/100.
       - name: power_daily_cell
         description: NASA POWER daily values per grid cell; -999 = missing.
+      - name: cea_power_supply_monthly
+        description: >-
+          Source-faithful monthly CEA Power Supply Position rows. Month and FYTD bases, net
+          units, source geography labels, report type, and page/table provenance are retained.
+      - name: cea_energy_requirement_availability
+        description: >-
+          State-level monthly CEA energy requirement vs availability (2020-01..2023-06).
+          Source-faithful; NaN state_code marks non-state entities. Provenance/units
+          to be confirmed.
+      - name: grid_india_psp_daily
+        description: >-
+          Extracted daily Grid-India MOP_E records from original XLS and PDF reports. Source
+          labels, reporting dates, formats, units, and row/page provenance are retained.
+      - name: mgnrega_district_month
+        description: >-
+          Supplied consolidated MGNREGA district-month feed. The production CSV retains all
+          source columns as strings in RAW, including NREGA state/district codes and quality flags.
+          Default builds use a separately labelled synthetic fixture.

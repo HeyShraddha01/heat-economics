@@ -5,7 +5,8 @@ table:
   layer: raw
   description: >-
     NASA POWER daily observations by grid cell. Values are retained as received;
-    the raw missing-value sentinel is not converted during loading.
+    the raw missing-value sentinel is not converted during loading. Parameter-specific
+    tile responses are consolidated to this wide cell-day schema after overlap equality checks.
   key:
     columns: [cell_id, obs_date]
     kind: logical
@@ -43,6 +44,15 @@ columns:
     units: degrees_east
     nullable: true
     description: Grid-cell longitude.
+    key: false
+
+  - name: source_tile_ids
+    type: string
+    units: null
+    nullable: false
+    description: >-
+      Sorted, pipe-delimited NASA POWER tile directory IDs that supplied the cell-day row.
+      Identical overlaps are collapsed without averaging; source tile provenance is retained.
     key: false
 
   - name: t2m_max

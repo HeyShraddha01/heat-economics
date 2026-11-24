@@ -1,5 +1,5 @@
 # data never leaves the machine (PLFS terms of use forbid redistribution)
-data/
+/data/
 *CPERV1*
 *CHHV1*
 .venv/
@@ -18,3 +18,21 @@ snowflake/*.p8
 .Rhistory
 *.egg-info/
 Data_PLFS/
+web/node_modules/
+web/.next/
+web/out/
+web/.turbo/
+web/.env*
+*.log
+web/public/data/snapshot.illustrative.json
+# NWIC metadata says "Other (Open)" but the archive has no detailed reuse terms.
+web/public/data/india_states.json
+# Local audit output helper and machine-specific IDE workspace; neither is a project deliverable.
+/terminal_audit.py
+/tools/*.code-workspace
+# Next.js incremental TypeScript cache.
+/web/tsconfig.tsbuildinfo
+# Snowflake work is explicitly deferred to a later project phase.
+/snowflake/README.md
+/snowflake/bootstrap.sql
+/snowflake/null.md

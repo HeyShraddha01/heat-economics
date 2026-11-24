@@ -1,5 +1,7 @@
 # One-shot build prompt: "Where Heat Meets Women's Work"
 
+> **Historical build prompt — not the current project plan.** It predates the user-approved indicator decisions and local-only submission scope. Follow the current `docs/research/decision_log.md`, `docs/research/implementation_matrix.md`, and `docs/research/remaining_work.md` for current decisions; Snowflake work remains deferred.
+
 > Paste everything below the line into an agentic coding assistant (e.g. Claude Code) opened at the repository root. It is written for one lead agent that delegates to subagents where the tool supports them; without subagents, run the workstreams in the same order yourself.
 
 ---

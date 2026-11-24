@@ -116,3 +116,24 @@ def test_heat_index_macro_matches_python(con):
         "select count(*) from clean.clean_weather_cell_daily where tmax_c is null"
     ).fetchone()[0]
     assert nulls == 5
+
+
+def test_mgnrega_monthly_women_series_preserves_negative_differences_and_flags(con):
+    rows = con.execute(
+        "select state_code, district_code, month_num, fytd_persondays, "
+        "persondays_in_month, women_persondays_in_month, women_share_of_month_persondays, "
+        "flag_fytd_decrease_vs_prev_month, flag_single_snapshot, flag_pct_payments_invalid, "
+        "flag_district_name_normalized, coverage_note "
+        "from mart.mart_mgnrega_women_share_month order by month_num"
+    ).fetchall()
+
+    assert len(rows) == 3
+    assert all(row[0] == "99" and row[1] == "9901" for row in rows)
+    assert [row[2] for row in rows] == [1, 2, 3]
+    assert [row[3] for row in rows] == [100.0, 90.0, 120.0]
+    assert [row[4] for row in rows] == [100.0, -10.0, 30.0]
+    assert [row[5] for row in rows] == [60.0, -5.0, 20.0]
+    np.testing.assert_allclose([row[6] for row in rows], [0.6, 0.5, 2 / 3])
+    assert rows[1][7:10] == (True, True, True)
+    assert rows[2][10] is True
+    assert all("not nationwide" in row[11] for row in rows)

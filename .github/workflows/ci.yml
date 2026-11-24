@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v3
-      - run: uv venv --python 3.11 && uv pip install -e ".[dbt,dev]"
+      - run: uv venv --python 3.11 && uv pip install -e ".[dbt,dev,ingest]"
       - run: .venv/bin/ruff check .
       - run: make build
       - run: make transpile-check

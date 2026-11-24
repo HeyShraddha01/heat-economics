@@ -11,7 +11,7 @@ POWER_SOURCE_DIR ?= data/raw/nasa_power
 
 setup:
 	uv venv --python 3.11
-	uv pip install -e ".[dbt,dev]"
+	uv pip install -e ".[dbt,dev,ingest]"
 
 fixture:
 	$(PY) -m tools.load_fixtures --db $(HEAT_DUCKDB)

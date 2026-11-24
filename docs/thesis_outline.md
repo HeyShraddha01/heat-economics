@@ -222,7 +222,7 @@ The following describes the planned verification framework. Items marked as pari
   - A Playwright smoke test opens every view.
 
 ### 7.2 Concept validation (is the idea sound?)
-- **Reproduce official benchmarks** (±0.5 pp): female LFPR 40.0%, WPR 38.8%, rural LFPR 45.9%, rural WPR 44.9% **[VERIFY]**.
+- **Published-rate validation:** female LFPR is reproduced at 40.016962% vs 40.0%; rural LFPR at 45.879% vs 45.9%; and urban LFPR at 27.671% vs 27.7% (E002, verified within rounding). Female and rural WPR values (38.8% and 44.9%; C003/C004) remain unverified in the claims register. The separate design-based RSE comparison against MoSPI Appendix B remains open.
 - **Weather:** POWER vs IMD at state-day level, r ≥ 0.90 and |bias| ≤ 2 °C; warm-night trend signs agree in ≥ 30 of 36 states/UTs.
 - **Power:** Grid-India monthly energy within ±2% of CEA.
 - **External validity:**

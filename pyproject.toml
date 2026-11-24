@@ -11,7 +11,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-ingest = ["requests>=2.32", "requests-cache>=1.2", "tenacity>=9.0", "pdfplumber>=0.11", "pandera>=0.20", "rapidfuzz>=3.9"]
+ingest = ["requests>=2.32", "requests-cache>=1.2", "tenacity>=9.0", "pdfplumber>=0.11", "pandera>=0.20", "rapidfuzz>=3.9", "xlrd>=2.0.1"]
 geo = ["geopandas>=1.0", "rasterio>=1.4", "exactextract>=0.2"]
 dbt = ["dbt-core>=1.8", "dbt-duckdb>=1.8", "sqlglot>=25"]
 sf = ["dbt-snowflake>=1.8", "snowflake-connector-python>=3.12", "snowflake-snowpark-python>=1.20"]
@@ -27,6 +27,7 @@ markers = [
   "dbt: tests that run a dbt build",
   "network: tests that call external APIs",
   "snowflake: tests that need a Snowflake account",
+  "local_data: opt-in validation against external PLFS microdata",
 ]
 addopts = "-m 'not network and not snowflake'"
 

@@ -1,0 +1,57 @@
+version: 2
+
+seeds:
+  - name: benchmarks_official
+    description: Published PLFS 2025 benchmarks used to validate aggregate estimates; no microdata.
+    columns:
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - unique
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: reference_period
+        data_tests:
+          - not_null
+      - name: status_basis
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["usual status (ps+ss)"]
+      - name: benchmark_value
+        data_tests:
+          - not_null
+      - name: acceptance_tolerance_pp
+        data_tests:
+          - not_null
+      - name: source_url
+        data_tests:
+          - not_null
+  - name: tus_2024_published
+    description: >-
+      Extracted MoSPI Time Use Survey 2024 state/UT published tables 6.1 (per participant)
+      and 7.1 (per person), both age 6+; original activity labels and page provenance retained.
+    columns:
+      - name: state_source_label
+        data_tests:
+          - not_null
+      - name: activity_source_label
+        data_tests:
+          - not_null
+      - name: measure_basis
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [per_participant, per_person]
+      - name: age_base
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["6 years and above"]
+      - name: source_file
+        data_tests:
+          - not_null
+      - name: source_page
+        data_tests:
+          - not_null

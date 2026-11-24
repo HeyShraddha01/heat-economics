@@ -33,16 +33,27 @@ def ratio_estimate(
     strata: str = "stratum",
     psu: str = "psu",
     weight: str = "weight",
+    n_column: str | None = None,
 ) -> pd.DataFrame:
     """Estimate sum(w*num)/sum(w*den) for each domain in `by`.
 
     `num` and `den` are numeric columns (typically 0/1 indicators, with num <= den).
+
+    The variance uses the with-replacement ratio-MSE form
+    ``sum_h n_h/(n_h-1) * sum_i (z_hi - zbar_h)^2 / X^2`` over first-stage units
+    (PSUs), which matches the official PLFS SRSWR design. `n_h` is the number of
+    surveyed PSUs in each design cell: by default it is counted from `psu`, but for
+    the official design it is taken from `n_column` (the NSC field, constant within a
+    design cell) so void/casualty FSUs are handled as MoSPI documents.
     """
     w = df[weight].to_numpy(float)
     y = df[num].to_numpy(float)
     x = df[den].to_numpy(float)
     psu_key = df[[strata, psu]].drop_duplicates()
-    n_h = psu_key.groupby(strata)[psu].transform("size").to_numpy()
+    if n_column is None:
+        n_h = psu_key.groupby(strata)[psu].transform("size").to_numpy()
+    else:
+        n_h = psu_key[strata].map(df.groupby(strata)[n_column].max()).to_numpy(float)
     psu_index = pd.MultiIndex.from_frame(psu_key)
 
     rows = []

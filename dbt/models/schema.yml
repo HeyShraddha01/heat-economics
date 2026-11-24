@@ -21,12 +21,24 @@ models:
               arguments: {values: [own_account, employer, unpaid_helper, regular, casual]}
   - name: clean_weather_cell_daily
     columns:
+      - name: source_tile_ids
+        data_tests: [not_null]
       - name: tmax_c
         data_tests: [{between: {arguments: {min_value: -40, max_value: 55}}}]
       - name: tmin_c
         data_tests: [{between: {arguments: {min_value: -50, max_value: 45}}}]
       - name: rh_pct
         data_tests: [{between: {arguments: {min_value: 0, max_value: 100}}}]
+  - name: clean_cea_energy_requirement_availability
+    description: State-level CEA energy requirement vs availability with standardised state code and derived shortfall.
+    columns:
+      - name: period_month
+        data_tests: [not_null]
+      - name: entity_type
+        data_tests:
+          - accepted_values: {arguments: {values: [state, non_state]}}
+      - name: shortfall_pct
+        data_tests: [{between: {arguments: {min_value: -100, max_value: 100}}}]
   - name: mart_plfs_estimates
     columns:
       - name: estimate
@@ -39,3 +51,92 @@ models:
       - name: flag
         data_tests:
           - accepted_values: {arguments: {values: [ok, caution, suppressed]}}
+  - name: clean_mgnrega_district_month
+    description: Typed MGNREGA district-month values with cumulative and derived monthly measures.
+    columns:
+      - name: state_code
+        data_tests: [not_null]
+      - name: district_code
+        data_tests: [not_null]
+      - name: fin_year
+        data_tests: [not_null]
+      - name: month_num
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], quote: false}}
+      - name: persondays_in_month_derived
+        data_tests: [not_null]
+      - name: women_persondays_in_month_derived
+        data_tests: [not_null]
+      - name: flag_fytd_decrease_vs_prev_month
+        data_tests: [not_null]
+      - name: flag_single_snapshot
+        data_tests: [not_null]
+      - name: flag_pct_payments_invalid
+        data_tests: [not_null]
+      - name: flag_district_name_normalized
+        data_tests: [not_null]
+  - name: mart_mgnrega_women_share_month
+    description: >-
+      Descriptive women’s share of MGNREGA programme persondays by district and month.
+      Partial coverage is explicitly attached to every row; this mart is not an index input.
+    columns:
+      - name: state_code
+        data_tests: [not_null]
+      - name: district_code
+        data_tests: [not_null]
+      - name: month_num
+        data_tests: [not_null]
+      - name: women_persondays_in_month
+        data_tests: [not_null]
+      - name: coverage_note
+        data_tests: [not_null]
+  - name: clean_plfs_person_2025
+    description: >-
+      Official PLFS 2025 person CSV classified and typed, with the design keys
+      (var_stratum, psu, nsc) required for the official SRSWR variance.
+    columns:
+      - name: weight
+        data_tests:
+          - not_null
+          - between: {arguments: {min_value: 0, max_value: 1.0e8}}
+      - name: sex
+        data_tests:
+          - accepted_values: {arguments: {values: [1, 2, 3], quote: false}}
+      - name: employed_us
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}
+      - name: in_lf_us
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}
+      - name: status_group
+        data_tests:
+          - accepted_values:
+              arguments: {values: [own_account, employer, unpaid_helper, regular, casual]}
+      - name: var_stratum
+        data_tests: [not_null]
+      - name: psu
+        data_tests: [not_null]
+      - name: nsc
+        data_tests: [not_null]
+  - name: mart_plfs_estimates_2025
+    description: >-
+      Official-design survey-weighted ratio estimates at district / NSS-region / state /
+      national level, with the SRSWR variance (NSC finite-population correction).
+    columns:
+      - name: estimate
+        data_tests:
+          - not_null
+          - between: {arguments: {min_value: 0, max_value: 1}}
+      - name: basis
+        data_tests:
+          - accepted_values: {arguments: {values: [ps_ss, cws]}}
+      - name: flag
+        data_tests:
+          - accepted_values: {arguments: {values: [ok, caution, suppressed]}}
+      - name: geo_level
+        data_tests:
+          - accepted_values: {arguments: {values: [district, nss_region, state, national]}}
+      - name: district_design_valid
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}

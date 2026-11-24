@@ -3,6 +3,7 @@ with src as (
     select
         cell_id,
         obs_date,
+        source_tile_ids,
         case when t2m_max = -999 then null else t2m_max end as tmax_c,
         case when t2m_min = -999 then null else t2m_min end as tmin_c,
         case when rh2m = -999 then null else rh2m end as rh_pct

@@ -1,0 +1,44 @@
+version: 1
+
+table:
+  name: tus_2024_published
+  layer: seed
+  description: >-
+    Published TUS 2024 State/UT Statements 6.1 and 7.1, age six years and above. The
+    per-participant and per-person definitions are stored independently. This is not
+    unit-level microdata and contains no district estimates.
+  key:
+    columns: [source_table, state_source_label, activity_source_label]
+    kind: logical
+    enforced: false
+
+columns:
+  reference_year: {type: integer, allowed: [2024]}
+  age_base: {type: string, allowed: ["6 years and above"]}
+  measure_basis: {type: string, allowed: [per_participant, per_person]}
+  state_source_label: {type: string, nullable: false}
+  activity_source_label: {type: string, nullable: false}
+  unit: {type: string, allowed: [minutes per day]}
+  rural_male: {type: float64, units: minutes_per_day, nullable: true}
+  rural_female: {type: float64, units: minutes_per_day, nullable: true}
+  rural_person: {type: float64, units: minutes_per_day, nullable: true}
+  urban_male: {type: float64, units: minutes_per_day, nullable: true}
+  urban_female: {type: float64, units: minutes_per_day, nullable: true}
+  urban_person: {type: float64, units: minutes_per_day, nullable: true}
+  rural_urban_male: {type: float64, units: minutes_per_day, nullable: true}
+  rural_urban_female: {type: float64, units: minutes_per_day, nullable: true}
+  rural_urban_person: {type: float64, units: minutes_per_day, nullable: true}
+  source_file: {type: string, nullable: false}
+  source_sha256: {type: string, nullable: false}
+  source_page: {type: integer, nullable: false}
+  source_table: {type: string, allowed: ["Statement 6.1", "Statement 7.1"]}
+  source_table_row: {type: integer, nullable: false}
+  source_header_json: {type: string, nullable: false}
+  source_values_json: {type: string, nullable: false}
+  extraction_method: {type: string, nullable: false}
+
+provenance:
+  raw_report_preserved: true
+  output: dbt/seeds/tus_2024_published.csv
+  source_inventory: data/raw/time_use_survey/source_metadata.json
+  microdata_present: false

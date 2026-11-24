@@ -1,0 +1,2288 @@
+{
+  "meta": {
+    "version": 2,
+    "generated_on": "2026-11-24",
+    "illustrative": false,
+    "note": "Provisional real-data component measures: Exposure=climate x outdoor-share; Sensitivity=unpaid-helper share; vulnerability uses 1 - adaptive capacity. Adaptive capacity is derived from CEA energy-shortfall (provisional proxy, not cooling access). Heat days are an upper-bound proxy because daily Tmax is paired with daily-mean humidity; warm nights use a 25 degC sensitivity threshold. Composite scores and ranks are withheld from the public snapshot pending calculation review. Results are descriptive, state-level co-occurrence, not causal effects."
+  },
+  "states": [
+    {
+      "code": "20",
+      "name": "Jharkhand",
+      "exposure": 0.374169,
+      "sensitivity": 1.0,
+      "adaptive_capacity": 0.0,
+      "reliability": "reliable",
+      "lfpr": 0.43707,
+      "outdoor_share": 0.80609,
+      "unpaid_helper_share": 0.510239,
+      "max_annual_tmax_c": 31.67,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 137,
+          "warm_nights": 58
+        },
+        {
+          "year": 2016,
+          "heat_days": 132,
+          "warm_nights": 92
+        },
+        {
+          "year": 2017,
+          "heat_days": 139,
+          "warm_nights": 82
+        },
+        {
+          "year": 2018,
+          "heat_days": 140,
+          "warm_nights": 71
+        },
+        {
+          "year": 2019,
+          "heat_days": 156,
+          "warm_nights": 96
+        },
+        {
+          "year": 2020,
+          "heat_days": 129,
+          "warm_nights": 57
+        },
+        {
+          "year": 2021,
+          "heat_days": 110,
+          "warm_nights": 30
+        },
+        {
+          "year": 2022,
+          "heat_days": 160,
+          "warm_nights": 73
+        },
+        {
+          "year": 2023,
+          "heat_days": 133,
+          "warm_nights": 85
+        },
+        {
+          "year": 2024,
+          "heat_days": 144,
+          "warm_nights": 106
+        },
+        {
+          "year": 2025,
+          "heat_days": 118,
+          "warm_nights": 52
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "name": "Rajasthan",
+      "exposure": 0.495113,
+      "sensitivity": 0.807638,
+      "adaptive_capacity": 0.575591,
+      "reliability": "reliable",
+      "lfpr": 0.522862,
+      "outdoor_share": 0.838949,
+      "unpaid_helper_share": 0.419671,
+      "max_annual_tmax_c": 33.8,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 165,
+          "warm_nights": 97
+        },
+        {
+          "year": 2016,
+          "heat_days": 158,
+          "warm_nights": 106
+        },
+        {
+          "year": 2017,
+          "heat_days": 171,
+          "warm_nights": 112
+        },
+        {
+          "year": 2018,
+          "heat_days": 149,
+          "warm_nights": 103
+        },
+        {
+          "year": 2019,
+          "heat_days": 155,
+          "warm_nights": 129
+        },
+        {
+          "year": 2020,
+          "heat_days": 168,
+          "warm_nights": 121
+        },
+        {
+          "year": 2021,
+          "heat_days": 157,
+          "warm_nights": 120
+        },
+        {
+          "year": 2022,
+          "heat_days": 172,
+          "warm_nights": 115
+        },
+        {
+          "year": 2023,
+          "heat_days": 157,
+          "warm_nights": 91
+        },
+        {
+          "year": 2024,
+          "heat_days": 165,
+          "warm_nights": 126
+        },
+        {
+          "year": 2025,
+          "heat_days": 158,
+          "warm_nights": 102
+        }
+      ]
+    },
+    {
+      "code": "10",
+      "name": "Bihar",
+      "exposure": 0.511619,
+      "sensitivity": 0.601243,
+      "adaptive_capacity": 0.664008,
+      "reliability": "reliable",
+      "lfpr": 0.247894,
+      "outdoor_share": 0.741552,
+      "unpaid_helper_share": 0.324066,
+      "max_annual_tmax_c": 32.99,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 179,
+          "warm_nights": 133
+        },
+        {
+          "year": 2016,
+          "heat_days": 177,
+          "warm_nights": 166
+        },
+        {
+          "year": 2017,
+          "heat_days": 200,
+          "warm_nights": 160
+        },
+        {
+          "year": 2018,
+          "heat_days": 187,
+          "warm_nights": 132
+        },
+        {
+          "year": 2019,
+          "heat_days": 170,
+          "warm_nights": 147
+        },
+        {
+          "year": 2020,
+          "heat_days": 179,
+          "warm_nights": 133
+        },
+        {
+          "year": 2021,
+          "heat_days": 165,
+          "warm_nights": 138
+        },
+        {
+          "year": 2022,
+          "heat_days": 197,
+          "warm_nights": 144
+        },
+        {
+          "year": 2023,
+          "heat_days": 163,
+          "warm_nights": 147
+        },
+        {
+          "year": 2024,
+          "heat_days": 180,
+          "warm_nights": 152
+        },
+        {
+          "year": 2025,
+          "heat_days": 176,
+          "warm_nights": 136
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "name": "Uttar Pradesh",
+      "exposure": 0.507333,
+      "sensitivity": 0.483388,
+      "adaptive_capacity": 0.701786,
+      "reliability": "reliable",
+      "lfpr": 0.324028,
+      "outdoor_share": 0.771474,
+      "unpaid_helper_share": 0.269474,
+      "max_annual_tmax_c": 33.39,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 182,
+          "warm_nights": 122
+        },
+        {
+          "year": 2016,
+          "heat_days": 176,
+          "warm_nights": 144
+        },
+        {
+          "year": 2017,
+          "heat_days": 193,
+          "warm_nights": 145
+        },
+        {
+          "year": 2018,
+          "heat_days": 167,
+          "warm_nights": 132
+        },
+        {
+          "year": 2019,
+          "heat_days": 162,
+          "warm_nights": 145
+        },
+        {
+          "year": 2020,
+          "heat_days": 177,
+          "warm_nights": 128
+        },
+        {
+          "year": 2021,
+          "heat_days": 160,
+          "warm_nights": 125
+        },
+        {
+          "year": 2022,
+          "heat_days": 186,
+          "warm_nights": 147
+        },
+        {
+          "year": 2023,
+          "heat_days": 159,
+          "warm_nights": 117
+        },
+        {
+          "year": 2024,
+          "heat_days": 167,
+          "warm_nights": 148
+        },
+        {
+          "year": 2025,
+          "heat_days": 168,
+          "warm_nights": 135
+        }
+      ]
+    },
+    {
+      "code": "23",
+      "name": "Madhya Pradesh",
+      "exposure": 0.311404,
+      "sensitivity": 0.827571,
+      "adaptive_capacity": 0.865803,
+      "reliability": "reliable",
+      "lfpr": 0.461348,
+      "outdoor_share": 0.792004,
+      "unpaid_helper_share": 0.428905,
+      "max_annual_tmax_c": 33.42,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 120,
+          "warm_nights": 55
+        },
+        {
+          "year": 2016,
+          "heat_days": 95,
+          "warm_nights": 78
+        },
+        {
+          "year": 2017,
+          "heat_days": 133,
+          "warm_nights": 68
+        },
+        {
+          "year": 2018,
+          "heat_days": 95,
+          "warm_nights": 72
+        },
+        {
+          "year": 2019,
+          "heat_days": 112,
+          "warm_nights": 77
+        },
+        {
+          "year": 2020,
+          "heat_days": 140,
+          "warm_nights": 71
+        },
+        {
+          "year": 2021,
+          "heat_days": 102,
+          "warm_nights": 61
+        },
+        {
+          "year": 2022,
+          "heat_days": 104,
+          "warm_nights": 84
+        },
+        {
+          "year": 2023,
+          "heat_days": 105,
+          "warm_nights": 55
+        },
+        {
+          "year": 2024,
+          "heat_days": 123,
+          "warm_nights": 82
+        },
+        {
+          "year": 2025,
+          "heat_days": 94,
+          "warm_nights": 48
+        }
+      ]
+    },
+    {
+      "code": "24",
+      "name": "Gujarat",
+      "exposure": 0.400287,
+      "sensitivity": 0.425866,
+      "adaptive_capacity": 0.829383,
+      "reliability": "reliable",
+      "lfpr": 0.462381,
+      "outdoor_share": 0.619658,
+      "unpaid_helper_share": 0.242829,
+      "max_annual_tmax_c": 34.85,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 205,
+          "warm_nights": 110
+        },
+        {
+          "year": 2016,
+          "heat_days": 178,
+          "warm_nights": 112
+        },
+        {
+          "year": 2017,
+          "heat_days": 179,
+          "warm_nights": 91
+        },
+        {
+          "year": 2018,
+          "heat_days": 180,
+          "warm_nights": 104
+        },
+        {
+          "year": 2019,
+          "heat_days": 161,
+          "warm_nights": 123
+        },
+        {
+          "year": 2020,
+          "heat_days": 180,
+          "warm_nights": 156
+        },
+        {
+          "year": 2021,
+          "heat_days": 195,
+          "warm_nights": 136
+        },
+        {
+          "year": 2022,
+          "heat_days": 157,
+          "warm_nights": 118
+        },
+        {
+          "year": 2023,
+          "heat_days": 178,
+          "warm_nights": 110
+        },
+        {
+          "year": 2024,
+          "heat_days": 185,
+          "warm_nights": 142
+        },
+        {
+          "year": 2025,
+          "heat_days": 160,
+          "warm_nights": 112
+        }
+      ]
+    },
+    {
+      "code": "28",
+      "name": "Andhra Pradesh",
+      "exposure": 0.393117,
+      "sensitivity": 0.369421,
+      "adaptive_capacity": 0.839111,
+      "reliability": "reliable",
+      "lfpr": 0.447554,
+      "outdoor_share": 0.615418,
+      "unpaid_helper_share": 0.216683,
+      "max_annual_tmax_c": 33.28,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 203,
+          "warm_nights": 101
+        },
+        {
+          "year": 2016,
+          "heat_days": 190,
+          "warm_nights": 80
+        },
+        {
+          "year": 2017,
+          "heat_days": 163,
+          "warm_nights": 87
+        },
+        {
+          "year": 2018,
+          "heat_days": 217,
+          "warm_nights": 96
+        },
+        {
+          "year": 2019,
+          "heat_days": 188,
+          "warm_nights": 112
+        },
+        {
+          "year": 2020,
+          "heat_days": 152,
+          "warm_nights": 91
+        },
+        {
+          "year": 2021,
+          "heat_days": 182,
+          "warm_nights": 88
+        },
+        {
+          "year": 2022,
+          "heat_days": 154,
+          "warm_nights": 92
+        },
+        {
+          "year": 2023,
+          "heat_days": 223,
+          "warm_nights": 111
+        },
+        {
+          "year": 2024,
+          "heat_days": 215,
+          "warm_nights": 125
+        },
+        {
+          "year": 2025,
+          "heat_days": 189,
+          "warm_nights": 98
+        }
+      ]
+    },
+    {
+      "code": "18",
+      "name": "Assam",
+      "exposure": 0.333953,
+      "sensitivity": 0.224677,
+      "adaptive_capacity": 0.727491,
+      "reliability": "reliable",
+      "lfpr": 0.427519,
+      "outdoor_share": 0.692408,
+      "unpaid_helper_share": 0.149636,
+      "max_annual_tmax_c": 29.81,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 139,
+          "warm_nights": 60
+        },
+        {
+          "year": 2016,
+          "heat_days": 158,
+          "warm_nights": 80
+        },
+        {
+          "year": 2017,
+          "heat_days": 147,
+          "warm_nights": 74
+        },
+        {
+          "year": 2018,
+          "heat_days": 131,
+          "warm_nights": 84
+        },
+        {
+          "year": 2019,
+          "heat_days": 143,
+          "warm_nights": 82
+        },
+        {
+          "year": 2020,
+          "heat_days": 125,
+          "warm_nights": 64
+        },
+        {
+          "year": 2021,
+          "heat_days": 154,
+          "warm_nights": 59
+        },
+        {
+          "year": 2022,
+          "heat_days": 136,
+          "warm_nights": 47
+        },
+        {
+          "year": 2023,
+          "heat_days": 152,
+          "warm_nights": 86
+        },
+        {
+          "year": 2024,
+          "heat_days": 156,
+          "warm_nights": 103
+        },
+        {
+          "year": 2025,
+          "heat_days": 133,
+          "warm_nights": 67
+        }
+      ]
+    },
+    {
+      "code": "13",
+      "name": "Nagaland",
+      "exposure": 0.050723,
+      "sensitivity": 0.581594,
+      "adaptive_capacity": 0.340436,
+      "reliability": "reliable",
+      "lfpr": 0.644703,
+      "outdoor_share": 0.723069,
+      "unpaid_helper_share": 0.314965,
+      "max_annual_tmax_c": 27.11,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 16,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 18,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 17,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 17,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 36,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 19,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 41,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 24,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 41,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 50,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 25,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "22",
+      "name": "Chhattisgarh",
+      "exposure": 0.28647,
+      "sensitivity": 0.998224,
+      "adaptive_capacity": 0.946325,
+      "reliability": "reliable",
+      "lfpr": 0.598467,
+      "outdoor_share": 0.785669,
+      "unpaid_helper_share": 0.507953,
+      "max_annual_tmax_c": 32.29,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 102,
+          "warm_nights": 57
+        },
+        {
+          "year": 2016,
+          "heat_days": 105,
+          "warm_nights": 86
+        },
+        {
+          "year": 2017,
+          "heat_days": 105,
+          "warm_nights": 70
+        },
+        {
+          "year": 2018,
+          "heat_days": 101,
+          "warm_nights": 64
+        },
+        {
+          "year": 2019,
+          "heat_days": 114,
+          "warm_nights": 72
+        },
+        {
+          "year": 2020,
+          "heat_days": 113,
+          "warm_nights": 26
+        },
+        {
+          "year": 2021,
+          "heat_days": 89,
+          "warm_nights": 38
+        },
+        {
+          "year": 2022,
+          "heat_days": 114,
+          "warm_nights": 73
+        },
+        {
+          "year": 2023,
+          "heat_days": 101,
+          "warm_nights": 57
+        },
+        {
+          "year": 2024,
+          "heat_days": 123,
+          "warm_nights": 73
+        },
+        {
+          "year": 2025,
+          "heat_days": 86,
+          "warm_nights": 51
+        }
+      ]
+    },
+    {
+      "code": "27",
+      "name": "Maharashtra",
+      "exposure": 0.200672,
+      "sensitivity": 0.572199,
+      "adaptive_capacity": 0.868182,
+      "reliability": "reliable",
+      "lfpr": 0.399179,
+      "outdoor_share": 0.609185,
+      "unpaid_helper_share": 0.310613,
+      "max_annual_tmax_c": 33.28,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 127,
+          "warm_nights": 42
+        },
+        {
+          "year": 2016,
+          "heat_days": 100,
+          "warm_nights": 53
+        },
+        {
+          "year": 2017,
+          "heat_days": 105,
+          "warm_nights": 37
+        },
+        {
+          "year": 2018,
+          "heat_days": 108,
+          "warm_nights": 44
+        },
+        {
+          "year": 2019,
+          "heat_days": 102,
+          "warm_nights": 48
+        },
+        {
+          "year": 2020,
+          "heat_days": 97,
+          "warm_nights": 44
+        },
+        {
+          "year": 2021,
+          "heat_days": 87,
+          "warm_nights": 38
+        },
+        {
+          "year": 2022,
+          "heat_days": 100,
+          "warm_nights": 56
+        },
+        {
+          "year": 2023,
+          "heat_days": 92,
+          "warm_nights": 48
+        },
+        {
+          "year": 2024,
+          "heat_days": 105,
+          "warm_nights": 63
+        },
+        {
+          "year": 2025,
+          "heat_days": 85,
+          "warm_nights": 26
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "name": "Haryana",
+      "exposure": 0.301943,
+      "sensitivity": 0.163205,
+      "adaptive_capacity": 0.839612,
+      "reliability": "reliable",
+      "lfpr": 0.237912,
+      "outdoor_share": 0.503644,
+      "unpaid_helper_share": 0.121161,
+      "max_annual_tmax_c": 33.62,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 153,
+          "warm_nights": 106
+        },
+        {
+          "year": 2016,
+          "heat_days": 165,
+          "warm_nights": 127
+        },
+        {
+          "year": 2017,
+          "heat_days": 161,
+          "warm_nights": 130
+        },
+        {
+          "year": 2018,
+          "heat_days": 147,
+          "warm_nights": 121
+        },
+        {
+          "year": 2019,
+          "heat_days": 167,
+          "warm_nights": 128
+        },
+        {
+          "year": 2020,
+          "heat_days": 161,
+          "warm_nights": 110
+        },
+        {
+          "year": 2021,
+          "heat_days": 146,
+          "warm_nights": 106
+        },
+        {
+          "year": 2022,
+          "heat_days": 177,
+          "warm_nights": 139
+        },
+        {
+          "year": 2023,
+          "heat_days": 157,
+          "warm_nights": 105
+        },
+        {
+          "year": 2024,
+          "heat_days": 163,
+          "warm_nights": 130
+        },
+        {
+          "year": 2025,
+          "heat_days": 159,
+          "warm_nights": 113
+        }
+      ]
+    },
+    {
+      "code": "15",
+      "name": "Mizoram",
+      "exposure": 0.051019,
+      "sensitivity": 0.764808,
+      "adaptive_capacity": 0.808926,
+      "reliability": "reliable",
+      "lfpr": 0.379773,
+      "outdoor_share": 0.500221,
+      "unpaid_helper_share": 0.399832,
+      "max_annual_tmax_c": 28.63,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 21,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 38,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 18,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 22,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 66,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 26,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 39,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 48,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 60,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 70,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 34,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "21",
+      "name": "Odisha",
+      "exposure": 0.404768,
+      "sensitivity": 0.74498,
+      "adaptive_capacity": 0.979626,
+      "reliability": "reliable",
+      "lfpr": 0.473279,
+      "outdoor_share": 0.733275,
+      "unpaid_helper_share": 0.390647,
+      "max_annual_tmax_c": 31.83,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 128,
+          "warm_nights": 102
+        },
+        {
+          "year": 2016,
+          "heat_days": 148,
+          "warm_nights": 111
+        },
+        {
+          "year": 2017,
+          "heat_days": 140,
+          "warm_nights": 116
+        },
+        {
+          "year": 2018,
+          "heat_days": 136,
+          "warm_nights": 93
+        },
+        {
+          "year": 2019,
+          "heat_days": 158,
+          "warm_nights": 111
+        },
+        {
+          "year": 2020,
+          "heat_days": 153,
+          "warm_nights": 111
+        },
+        {
+          "year": 2021,
+          "heat_days": 144,
+          "warm_nights": 97
+        },
+        {
+          "year": 2022,
+          "heat_days": 143,
+          "warm_nights": 111
+        },
+        {
+          "year": 2023,
+          "heat_days": 148,
+          "warm_nights": 108
+        },
+        {
+          "year": 2024,
+          "heat_days": 173,
+          "warm_nights": 153
+        },
+        {
+          "year": 2025,
+          "heat_days": 138,
+          "warm_nights": 110
+        }
+      ]
+    },
+    {
+      "code": "29",
+      "name": "Karnataka",
+      "exposure": 0.108826,
+      "sensitivity": 0.440417,
+      "adaptive_capacity": 0.881606,
+      "reliability": "reliable",
+      "lfpr": 0.397508,
+      "outdoor_share": 0.550166,
+      "unpaid_helper_share": 0.24957,
+      "max_annual_tmax_c": 32.31,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 61,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 92,
+          "warm_nights": 8
+        },
+        {
+          "year": 2017,
+          "heat_days": 79,
+          "warm_nights": 2
+        },
+        {
+          "year": 2018,
+          "heat_days": 73,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 98,
+          "warm_nights": 6
+        },
+        {
+          "year": 2020,
+          "heat_days": 80,
+          "warm_nights": 6
+        },
+        {
+          "year": 2021,
+          "heat_days": 55,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 70,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 81,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 83,
+          "warm_nights": 8
+        },
+        {
+          "year": 2025,
+          "heat_days": 66,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "36",
+      "name": "Telangana",
+      "exposure": 0.246724,
+      "sensitivity": 0.496768,
+      "adaptive_capacity": 0.968908,
+      "reliability": "reliable",
+      "lfpr": 0.463597,
+      "outdoor_share": 0.568405,
+      "unpaid_helper_share": 0.275672,
+      "max_annual_tmax_c": 34.26,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 191,
+          "warm_nights": 53
+        },
+        {
+          "year": 2016,
+          "heat_days": 141,
+          "warm_nights": 58
+        },
+        {
+          "year": 2017,
+          "heat_days": 129,
+          "warm_nights": 55
+        },
+        {
+          "year": 2018,
+          "heat_days": 155,
+          "warm_nights": 53
+        },
+        {
+          "year": 2019,
+          "heat_days": 158,
+          "warm_nights": 75
+        },
+        {
+          "year": 2020,
+          "heat_days": 113,
+          "warm_nights": 55
+        },
+        {
+          "year": 2021,
+          "heat_days": 98,
+          "warm_nights": 50
+        },
+        {
+          "year": 2022,
+          "heat_days": 107,
+          "warm_nights": 69
+        },
+        {
+          "year": 2023,
+          "heat_days": 122,
+          "warm_nights": 58
+        },
+        {
+          "year": 2024,
+          "heat_days": 139,
+          "warm_nights": 65
+        },
+        {
+          "year": 2025,
+          "heat_days": 124,
+          "warm_nights": 40
+        }
+      ]
+    },
+    {
+      "code": "33",
+      "name": "Tamil Nadu",
+      "exposure": 0.308568,
+      "sensitivity": 0.198494,
+      "adaptive_capacity": 0.941124,
+      "reliability": "reliable",
+      "lfpr": 0.472793,
+      "outdoor_share": 0.514756,
+      "unpaid_helper_share": 0.137507,
+      "max_annual_tmax_c": 33.47,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 216,
+          "warm_nights": 39
+        },
+        {
+          "year": 2016,
+          "heat_days": 248,
+          "warm_nights": 64
+        },
+        {
+          "year": 2017,
+          "heat_days": 192,
+          "warm_nights": 77
+        },
+        {
+          "year": 2018,
+          "heat_days": 215,
+          "warm_nights": 62
+        },
+        {
+          "year": 2019,
+          "heat_days": 214,
+          "warm_nights": 95
+        },
+        {
+          "year": 2020,
+          "heat_days": 185,
+          "warm_nights": 71
+        },
+        {
+          "year": 2021,
+          "heat_days": 179,
+          "warm_nights": 43
+        },
+        {
+          "year": 2022,
+          "heat_days": 175,
+          "warm_nights": 26
+        },
+        {
+          "year": 2023,
+          "heat_days": 222,
+          "warm_nights": 64
+        },
+        {
+          "year": 2024,
+          "heat_days": 231,
+          "warm_nights": 69
+        },
+        {
+          "year": 2025,
+          "heat_days": 221,
+          "warm_nights": 63
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "name": "Uttarakhand",
+      "exposure": 0.01522,
+      "sensitivity": 0.607318,
+      "adaptive_capacity": 0.66993,
+      "reliability": "reliable",
+      "lfpr": 0.377924,
+      "outdoor_share": 0.606186,
+      "unpaid_helper_share": 0.32688,
+      "max_annual_tmax_c": 27.36,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 4,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 7,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 4,
+          "warm_nights": 2
+        },
+        {
+          "year": 2018,
+          "heat_days": 13,
+          "warm_nights": 1
+        },
+        {
+          "year": 2019,
+          "heat_days": 14,
+          "warm_nights": 2
+        },
+        {
+          "year": 2020,
+          "heat_days": 5,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 9,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 8,
+          "warm_nights": 4
+        },
+        {
+          "year": 2023,
+          "heat_days": 6,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 17,
+          "warm_nights": 11
+        },
+        {
+          "year": 2025,
+          "heat_days": 9,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "17",
+      "name": "Meghalaya",
+      "exposure": 0.022356,
+      "sensitivity": 0.186478,
+      "adaptive_capacity": 0.288455,
+      "reliability": "reliable",
+      "lfpr": 0.642575,
+      "outdoor_share": 0.672783,
+      "unpaid_helper_share": 0.131942,
+      "max_annual_tmax_c": 26.64,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 4,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 9,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 6,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 8,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 18,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 8,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 9,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 12,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 26,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 28,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 16,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "19",
+      "name": "West Bengal",
+      "exposure": 0.391003,
+      "sensitivity": 0.306357,
+      "adaptive_capacity": 0.976337,
+      "reliability": "reliable",
+      "lfpr": 0.3795,
+      "outdoor_share": 0.532043,
+      "unpaid_helper_share": 0.187471,
+      "max_annual_tmax_c": 31.74,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 189,
+          "warm_nights": 145
+        },
+        {
+          "year": 2016,
+          "heat_days": 194,
+          "warm_nights": 165
+        },
+        {
+          "year": 2017,
+          "heat_days": 186,
+          "warm_nights": 170
+        },
+        {
+          "year": 2018,
+          "heat_days": 192,
+          "warm_nights": 136
+        },
+        {
+          "year": 2019,
+          "heat_days": 189,
+          "warm_nights": 145
+        },
+        {
+          "year": 2020,
+          "heat_days": 194,
+          "warm_nights": 149
+        },
+        {
+          "year": 2021,
+          "heat_days": 181,
+          "warm_nights": 153
+        },
+        {
+          "year": 2022,
+          "heat_days": 195,
+          "warm_nights": 161
+        },
+        {
+          "year": 2023,
+          "heat_days": 185,
+          "warm_nights": 163
+        },
+        {
+          "year": 2024,
+          "heat_days": 195,
+          "warm_nights": 166
+        },
+        {
+          "year": 2025,
+          "heat_days": 193,
+          "warm_nights": 152
+        }
+      ]
+    },
+    {
+      "code": "25",
+      "name": "The Dadra And Nagar Haveli And Daman And Diu",
+      "exposure": 0.174562,
+      "sensitivity": 0.353677,
+      "adaptive_capacity": 0.967102,
+      "reliability": "reliable",
+      "lfpr": 0.383229,
+      "outdoor_share": 0.356892,
+      "unpaid_helper_share": 0.20939,
+      "max_annual_tmax_c": 33.91,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 163,
+          "warm_nights": 82
+        },
+        {
+          "year": 2016,
+          "heat_days": 122,
+          "warm_nights": 71
+        },
+        {
+          "year": 2017,
+          "heat_days": 129,
+          "warm_nights": 77
+        },
+        {
+          "year": 2018,
+          "heat_days": 146,
+          "warm_nights": 70
+        },
+        {
+          "year": 2019,
+          "heat_days": 119,
+          "warm_nights": 98
+        },
+        {
+          "year": 2020,
+          "heat_days": 137,
+          "warm_nights": 125
+        },
+        {
+          "year": 2021,
+          "heat_days": 135,
+          "warm_nights": 98
+        },
+        {
+          "year": 2022,
+          "heat_days": 124,
+          "warm_nights": 97
+        },
+        {
+          "year": 2023,
+          "heat_days": 127,
+          "warm_nights": 102
+        },
+        {
+          "year": 2024,
+          "heat_days": 149,
+          "warm_nights": 121
+        },
+        {
+          "year": 2025,
+          "heat_days": 111,
+          "warm_nights": 86
+        }
+      ]
+    },
+    {
+      "code": "32",
+      "name": "Kerala",
+      "exposure": 0.126815,
+      "sensitivity": 0.120717,
+      "adaptive_capacity": 0.899757,
+      "reliability": "reliable",
+      "lfpr": 0.412317,
+      "outdoor_share": 0.382608,
+      "unpaid_helper_share": 0.10148,
+      "max_annual_tmax_c": 30.33,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 52,
+          "warm_nights": 67
+        },
+        {
+          "year": 2016,
+          "heat_days": 99,
+          "warm_nights": 90
+        },
+        {
+          "year": 2017,
+          "heat_days": 71,
+          "warm_nights": 69
+        },
+        {
+          "year": 2018,
+          "heat_days": 71,
+          "warm_nights": 77
+        },
+        {
+          "year": 2019,
+          "heat_days": 111,
+          "warm_nights": 109
+        },
+        {
+          "year": 2020,
+          "heat_days": 90,
+          "warm_nights": 93
+        },
+        {
+          "year": 2021,
+          "heat_days": 55,
+          "warm_nights": 56
+        },
+        {
+          "year": 2022,
+          "heat_days": 52,
+          "warm_nights": 50
+        },
+        {
+          "year": 2023,
+          "heat_days": 74,
+          "warm_nights": 80
+        },
+        {
+          "year": 2024,
+          "heat_days": 96,
+          "warm_nights": 105
+        },
+        {
+          "year": 2025,
+          "heat_days": 82,
+          "warm_nights": 115
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "name": "Punjab",
+      "exposure": 0.230478,
+      "sensitivity": 0.056386,
+      "adaptive_capacity": 0.904026,
+      "reliability": "reliable",
+      "lfpr": 0.302028,
+      "outdoor_share": 0.40415,
+      "unpaid_helper_share": 0.071681,
+      "max_annual_tmax_c": 33.27,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 147,
+          "warm_nights": 110
+        },
+        {
+          "year": 2016,
+          "heat_days": 166,
+          "warm_nights": 126
+        },
+        {
+          "year": 2017,
+          "heat_days": 151,
+          "warm_nights": 123
+        },
+        {
+          "year": 2018,
+          "heat_days": 138,
+          "warm_nights": 129
+        },
+        {
+          "year": 2019,
+          "heat_days": 156,
+          "warm_nights": 107
+        },
+        {
+          "year": 2020,
+          "heat_days": 148,
+          "warm_nights": 101
+        },
+        {
+          "year": 2021,
+          "heat_days": 155,
+          "warm_nights": 106
+        },
+        {
+          "year": 2022,
+          "heat_days": 160,
+          "warm_nights": 116
+        },
+        {
+          "year": 2023,
+          "heat_days": 130,
+          "warm_nights": 95
+        },
+        {
+          "year": 2024,
+          "heat_days": 159,
+          "warm_nights": 127
+        },
+        {
+          "year": 2025,
+          "heat_days": 159,
+          "warm_nights": 113
+        }
+      ]
+    },
+    {
+      "code": "30",
+      "name": "Goa",
+      "exposure": 0.064562,
+      "sensitivity": 0.120773,
+      "adaptive_capacity": 0.927433,
+      "reliability": "caution",
+      "lfpr": 0.27355,
+      "outdoor_share": 0.123979,
+      "unpaid_helper_share": 0.101506,
+      "max_annual_tmax_c": 30.68,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 50,
+          "warm_nights": 258
+        },
+        {
+          "year": 2016,
+          "heat_days": 76,
+          "warm_nights": 189
+        },
+        {
+          "year": 2017,
+          "heat_days": 63,
+          "warm_nights": 219
+        },
+        {
+          "year": 2018,
+          "heat_days": 51,
+          "warm_nights": 194
+        },
+        {
+          "year": 2019,
+          "heat_days": 54,
+          "warm_nights": 227
+        },
+        {
+          "year": 2020,
+          "heat_days": 65,
+          "warm_nights": 222
+        },
+        {
+          "year": 2021,
+          "heat_days": 57,
+          "warm_nights": 249
+        },
+        {
+          "year": 2022,
+          "heat_days": 53,
+          "warm_nights": 213
+        },
+        {
+          "year": 2023,
+          "heat_days": 54,
+          "warm_nights": 243
+        },
+        {
+          "year": 2024,
+          "heat_days": 75,
+          "warm_nights": 255
+        },
+        {
+          "year": 2025,
+          "heat_days": 70,
+          "warm_nights": 212
+        }
+      ]
+    },
+    {
+      "code": "31",
+      "name": "Lakshadweep",
+      "exposure": 0.028006,
+      "sensitivity": 0.097408,
+      "adaptive_capacity": 0.939396,
+      "reliability": "caution",
+      "lfpr": 0.219103,
+      "outdoor_share": 0.056012,
+      "unpaid_helper_share": 0.090683,
+      "max_annual_tmax_c": 29.11,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2016,
+          "heat_days": 0,
+          "warm_nights": 366
+        },
+        {
+          "year": 2017,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2018,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2019,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2020,
+          "heat_days": 0,
+          "warm_nights": 366
+        },
+        {
+          "year": 2021,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2022,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2023,
+          "heat_days": 0,
+          "warm_nights": 365
+        },
+        {
+          "year": 2024,
+          "heat_days": 0,
+          "warm_nights": 366
+        },
+        {
+          "year": 2025,
+          "heat_days": 0,
+          "warm_nights": 365
+        }
+      ]
+    },
+    {
+      "code": "14",
+      "name": "Manipur",
+      "exposure": 0.006527,
+      "sensitivity": 0.31981,
+      "adaptive_capacity": 0.94945,
+      "reliability": "reliable",
+      "lfpr": 0.526424,
+      "outdoor_share": 0.257134,
+      "unpaid_helper_share": 0.193703,
+      "max_annual_tmax_c": 27.77,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 12,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 2,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 1,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 1,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 20,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 7,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 19,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 1,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 21,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 21,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 5,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "name": "Himachal Pradesh",
+      "exposure": 0.000364,
+      "sensitivity": 0.778835,
+      "adaptive_capacity": 0.779008,
+      "reliability": "reliable",
+      "lfpr": 0.64736,
+      "outdoor_share": 0.78976,
+      "unpaid_helper_share": 0.406329,
+      "max_annual_tmax_c": 25.67,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 2,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 0,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "name": "Delhi",
+      "exposure": 0.03428,
+      "sensitivity": 0.000952,
+      "adaptive_capacity": 0.958467,
+      "reliability": "caution",
+      "lfpr": 0.131469,
+      "outdoor_share": 0.056355,
+      "unpaid_helper_share": 0.046003,
+      "max_annual_tmax_c": 33.73,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 153,
+          "warm_nights": 112
+        },
+        {
+          "year": 2016,
+          "heat_days": 164,
+          "warm_nights": 130
+        },
+        {
+          "year": 2017,
+          "heat_days": 157,
+          "warm_nights": 135
+        },
+        {
+          "year": 2018,
+          "heat_days": 148,
+          "warm_nights": 115
+        },
+        {
+          "year": 2019,
+          "heat_days": 171,
+          "warm_nights": 133
+        },
+        {
+          "year": 2020,
+          "heat_days": 165,
+          "warm_nights": 120
+        },
+        {
+          "year": 2021,
+          "heat_days": 148,
+          "warm_nights": 109
+        },
+        {
+          "year": 2022,
+          "heat_days": 182,
+          "warm_nights": 147
+        },
+        {
+          "year": 2023,
+          "heat_days": 157,
+          "warm_nights": 106
+        },
+        {
+          "year": 2024,
+          "heat_days": 166,
+          "warm_nights": 136
+        },
+        {
+          "year": 2025,
+          "heat_days": 158,
+          "warm_nights": 111
+        }
+      ]
+    },
+    {
+      "code": "34",
+      "name": "Puducherry",
+      "exposure": 0.142304,
+      "sensitivity": 0.0,
+      "adaptive_capacity": 0.959026,
+      "reliability": "caution",
+      "lfpr": 0.32651,
+      "outdoor_share": 0.17287,
+      "unpaid_helper_share": 0.044778,
+      "max_annual_tmax_c": 31.08,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 147,
+          "warm_nights": 275
+        },
+        {
+          "year": 2016,
+          "heat_days": 155,
+          "warm_nights": 271
+        },
+        {
+          "year": 2017,
+          "heat_days": 143,
+          "warm_nights": 268
+        },
+        {
+          "year": 2018,
+          "heat_days": 160,
+          "warm_nights": 257
+        },
+        {
+          "year": 2019,
+          "heat_days": 154,
+          "warm_nights": 296
+        },
+        {
+          "year": 2020,
+          "heat_days": 128,
+          "warm_nights": 289
+        },
+        {
+          "year": 2021,
+          "heat_days": 132,
+          "warm_nights": 270
+        },
+        {
+          "year": 2022,
+          "heat_days": 127,
+          "warm_nights": 256
+        },
+        {
+          "year": 2023,
+          "heat_days": 164,
+          "warm_nights": 277
+        },
+        {
+          "year": 2024,
+          "heat_days": 168,
+          "warm_nights": 300
+        },
+        {
+          "year": 2025,
+          "heat_days": 151,
+          "warm_nights": 268
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Chandigarh",
+      "exposure": 0.002915,
+      "sensitivity": 0.020866,
+      "adaptive_capacity": 0.990146,
+      "reliability": "caution",
+      "lfpr": 0.355962,
+      "outdoor_share": 0.0084,
+      "unpaid_helper_share": 0.055228,
+      "max_annual_tmax_c": 31.37,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 86,
+          "warm_nights": 73
+        },
+        {
+          "year": 2016,
+          "heat_days": 117,
+          "warm_nights": 79
+        },
+        {
+          "year": 2017,
+          "heat_days": 98,
+          "warm_nights": 80
+        },
+        {
+          "year": 2018,
+          "heat_days": 80,
+          "warm_nights": 64
+        },
+        {
+          "year": 2019,
+          "heat_days": 99,
+          "warm_nights": 70
+        },
+        {
+          "year": 2020,
+          "heat_days": 109,
+          "warm_nights": 60
+        },
+        {
+          "year": 2021,
+          "heat_days": 86,
+          "warm_nights": 47
+        },
+        {
+          "year": 2022,
+          "heat_days": 92,
+          "warm_nights": 67
+        },
+        {
+          "year": 2023,
+          "heat_days": 73,
+          "warm_nights": 41
+        },
+        {
+          "year": 2024,
+          "heat_days": 110,
+          "warm_nights": 95
+        },
+        {
+          "year": 2025,
+          "heat_days": 86,
+          "warm_nights": 55
+        }
+      ]
+    },
+    {
+      "code": "11",
+      "name": "Sikkim",
+      "exposure": 0.0,
+      "sensitivity": 0.396841,
+      "adaptive_capacity": 0.948844,
+      "reliability": "reliable",
+      "lfpr": 0.667457,
+      "outdoor_share": 0.498053,
+      "unpaid_helper_share": 0.229385,
+      "max_annual_tmax_c": 18.81,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 0,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "12",
+      "name": "Arunachal Pradesh",
+      "exposure": 0.0,
+      "sensitivity": 0.553618,
+      "adaptive_capacity": 0.594844,
+      "reliability": "reliable",
+      "lfpr": 0.616677,
+      "outdoor_share": 0.720646,
+      "unpaid_helper_share": 0.302006,
+      "max_annual_tmax_c": 22.28,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 0,
+          "warm_nights": 0
+        }
+      ]
+    },
+    {
+      "code": "16",
+      "name": "Tripura",
+      "exposure": 0.430945,
+      "sensitivity": 0.419379,
+      "adaptive_capacity": 1.0,
+      "reliability": "reliable",
+      "lfpr": 0.463407,
+      "outdoor_share": 0.694794,
+      "unpaid_helper_share": 0.239824,
+      "max_annual_tmax_c": 30.42,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 149,
+          "warm_nights": 93
+        },
+        {
+          "year": 2016,
+          "heat_days": 190,
+          "warm_nights": 109
+        },
+        {
+          "year": 2017,
+          "heat_days": 154,
+          "warm_nights": 119
+        },
+        {
+          "year": 2018,
+          "heat_days": 166,
+          "warm_nights": 105
+        },
+        {
+          "year": 2019,
+          "heat_days": 173,
+          "warm_nights": 116
+        },
+        {
+          "year": 2020,
+          "heat_days": 164,
+          "warm_nights": 123
+        },
+        {
+          "year": 2021,
+          "heat_days": 184,
+          "warm_nights": 108
+        },
+        {
+          "year": 2022,
+          "heat_days": 180,
+          "warm_nights": 80
+        },
+        {
+          "year": 2023,
+          "heat_days": 186,
+          "warm_nights": 111
+        },
+        {
+          "year": 2024,
+          "heat_days": 179,
+          "warm_nights": 130
+        },
+        {
+          "year": 2025,
+          "heat_days": 190,
+          "warm_nights": 113
+        }
+      ]
+    }
+  ],
+  "claims": []
+}

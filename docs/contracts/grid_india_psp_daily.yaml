@@ -1,0 +1,62 @@
+version: 1
+
+table:
+  name: raw.grid_india_psp_daily
+  layer: raw
+  description: >-
+    Daily Grid-India MOP_E extraction from acquired XLS workbooks and readable PDF samples.
+    Report observation date and date of reporting are separate. Source entity labels are
+    retained and no district or state crosswalk is applied.
+  key:
+    columns: [obs_date, source_file, source_sheet, source_row, source_page, entity_source_label]
+    kind: source_record
+    enforced: false
+
+columns:
+  obs_date: {type: date, units: observation_date}
+  date_of_reporting: {type: date, units: report_date}
+  region_source_label: {type: string, nullable: true}
+  entity_source_label: {type: string, nullable: false}
+  geography_scope: {type: string, allowed: [region, national, source_entity]}
+  evening_peak_demand_met_mw: {type: float64, units: MW, nullable: true}
+  peak_shortage_mw: {type: float64, units: MW, nullable: true}
+  energy_met_mu: {type: float64, units: MU, nullable: true}
+  energy_shortage_mu: {type: float64, units: MU, nullable: true}
+  max_demand_met_day_mw: {type: float64, units: MW, nullable: true}
+  time_of_max_demand_met: {type: string, nullable: true}
+  state_shortage_during_max_demand_mw: {type: float64, units: MW, nullable: true}
+  state_drawal_schedule_mu: {type: float64, units: MU, nullable: true}
+  state_od_ud_mu: {type: float64, units: MU, nullable: true}
+  state_max_od_mw: {type: float64, units: MW, nullable: true}
+  source_headers_json: {type: string, nullable: false}
+  source_values_json: {type: string, nullable: false}
+  source_file: {type: string, nullable: false}
+  source_format: {type: string, allowed: [XLS, PDF]}
+  source_sha256: {type: string, nullable: false}
+  source_sheet: {type: string, nullable: false}
+  source_row: {type: integer, nullable: false}
+  source_page: {type: integer, nullable: true}
+  reported_for_previous_day: {type: boolean, nullable: false}
+  reporting_date_evidence: {type: string, nullable: false}
+  extraction_method: {type: string, nullable: false}
+  source_observation_date_text: {type: string, nullable: false}
+
+standardised_fields:
+  - canonical: evening_peak_demand_met_mw
+    source: MOP_E regional summary label beginning "Demand Met during Evening Peak Hrs"
+    note: Exact time is retained in source_headers_json; report hour is not assumed uniform.
+  - canonical: max_demand_met_day_mw
+    source: MOP_E state table "Max.Demand Met during the day (MW)"
+  - canonical: state_shortage_during_max_demand_mw
+    source: MOP_E state table "Shortage during maximum Demand (MW)"
+  - canonical: energy_met_mu
+    source: MOP_E "Energy Met (MU)"
+  - canonical: energy_shortage_mu
+    source: MOP_E "Energy Shortage (MU)"
+
+provenance:
+  raw_files_preserved: true
+  source_manifest: data/raw/grid_india/source_metadata.json
+  extraction_manifest: data/raw/grid_india/extraction_validation_manifest.json
+  pdf_xls_parity: data/raw/grid_india/pdf_xls_parity.csv
+  cea_monthly_reconciliation: data/raw/grid_india/cea_monthly_reconciliation.csv

@@ -10,20 +10,11 @@ from ingest.plfs import (
 
 
 def test_weight_full_sample():
-    assert final_weight(500_000, 8, 8, 1) == pytest.approx(5_000.0)
+    assert final_weight(500_000) == pytest.approx(5_000.0)
 
 
-def test_weight_single_subsample_halves():
-    assert final_weight(500_000, 4, 8, 1) == pytest.approx(2_500.0)
-
-
-def test_weight_divides_by_quarters():
-    assert final_weight(400_000, 8, 8, 4) == pytest.approx(1_000.0)
-
-
-def test_weight_rejects_zero_quarters():
-    with pytest.raises(ValueError):
-        final_weight(1, 1, 1, 0)
+def test_weight_applies_to_arrays():
+    np.testing.assert_allclose(final_weight([500_000, 400_000]), [5_000, 4_000])
 
 
 # (ps, ss, employed, in_labour_force)

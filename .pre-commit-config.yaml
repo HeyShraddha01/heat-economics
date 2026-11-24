@@ -10,6 +10,8 @@ repos:
     hooks:
       - id: check-added-large-files
         args: [--maxkb=2000]
+        # The simplified ODbL ADM2 boundary is an intentional map asset; attribution is in its notice.
+        exclude: ^web/public/data/india_districts\.json$
   - repo: https://github.com/Yelp/detect-secrets
     rev: v1.5.0
     hooks:

@@ -59,6 +59,7 @@ Coverage check: these states total about 89.7 crore persondays for April-Septemb
 **Open it** (Python, `pip install duckdb`; or the DuckDB CLI):
 ```python
 import duckdb
+
 con = duckdb.connect("mgnrega_fy2025_26.duckdb", read_only=True)
 con.sql("select * from district_month limit 5").show()
 ```

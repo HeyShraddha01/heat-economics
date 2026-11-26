@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policy Brief — Where Heat Meets Women's Work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4; margin: 12mm 14mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #ece7de;
+      color: #17191c;
+      font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.46;
+      font-variant-numeric: tabular-nums;
+    }
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 14px auto;
+      padding: 13mm 15mm;
+      background: #fffdf9;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+    @media print {
+      body { background: #fffdf9; }
+      .sheet { width: auto; min-height: auto; margin: 0; padding: 0; box-shadow: none; }
+      .page-break { page-break-before: always; break-before: page; }
+    }
+    .kicker {
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: #c24124;
+    }
+    h1 {
+      margin: 4px 0 4px;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 22pt;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: #17191c;
+    }
+    h1 em { color: #c24124; font-style: italic; font-weight: 600; }
+    .subtitle {
+      margin: 0 0 8px;
+      font-size: 10.5pt;
+      color: #3d424b;
+    }
+    .meta-line {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px 0 9px;
+      border-bottom: 1.5px solid #17191c;
+      font-size: 7.8pt;
+      color: #6e737d;
+    }
+    .callout {
+      margin: 10px 0 12px;
+      padding: 9px 12px;
+      border-left: 3px solid #c24124;
+      background: #f7f4ee;
+      font-size: 8.9pt;
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 0 0 12px;
+    }
+    .stat-box {
+      padding: 8px 9px;
+      border-top: 2px solid #e4ddd0;
+      background: #faf7f2;
+    }
+    .stat-box.accent { border-top-color: #c24124; }
+    .stat-box small {
+      display: block;
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #6e737d;
+    }
+    .stat-box strong {
+      display: block;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 14.5pt;
+      line-height: 1.15;
+      color: #17191c;
+      margin: 2px 0;
+    }
+    .stat-box span {
+      display: block;
+      font-size: 7.2pt;
+      color: #3d424b;
+      line-height: 1.3;
+    }
+    h2 {
+      margin: 11px 0 5px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #e4ddd0;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 12pt;
+      color: #17191c;
+    }
+    p { margin: 0 0 6px; color: #2b3038; }
+    ul, ol { margin: 0 0 7px; padding-left: 16px; color: #2b3038; }
+    li { margin-bottom: 3.5px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 6px;
+      font-size: 7.7pt;
+    }
+    th, td {
+      padding: 4.5px 5px;
+      border-bottom: 1px solid #e4ddd0;
+      text-align: right;
+    }
+    th:nth-child(2), td:nth-child(2) { text-align: left; }
+    th {
+      font-size: 7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #6e737d;
+      border-bottom: 1.5px solid #17191c;
+    }
+    tr.top4 td { background: #fdf4ef; font-weight: 600; }
+    tr.contrast td { color: #5b616b; font-style: italic; }
+    .caption {
+      font-size: 7.1pt;
+      color: #6e737d;
+      margin: 0 0 8px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 6px 0;
+    }
+    .lever-grid {
+      display: grid;
+      gap: 6px;
+      margin: 6px 0 10px;
+    }
+    .lever {
+      padding: 7px 10px;
+      border: 1px solid #e4ddd0;
+      border-left: 3px solid #176b63;
+      background: #fffdf9;
+      font-size: 8.5pt;
+    }
+    .lever strong { color: #17191c; }
+    .limits-box {
+      padding: 8px 11px;
+      border: 1px solid #e4ddd0;
+      background: #f7f4ee;
+      font-size: 8pt;
+      margin: 8px 0;
+    }
+    .limits-box h3 {
+      margin: 0 0 4px;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 9.5pt;
+    }
+    .brief-foot {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #e4ddd0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7pt;
+      color: #6e737d;
+    }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 -->
+  <section class="sheet">
+    <div class="kicker">Policy Brief · Women, Climate &amp; Economy · India</div>
+    <h1>Where <em>Heat</em> Meets Women’s Work</h1>
+    <p class="subtitle">A Sub-National Provisional Heat-Exposure Index for Women Workers Across 33 Indian States</p>
+    <div class="meta-line">
+      <span>Author: [Author Name] · Provisional Research Edition · 25 November 2026</span>
+      <span>Interactive Atlas: [Live URL] · Open Pipeline: [GitHub / Zenodo DOI]</span>
+    </div>
+
+    <div class="callout">
+      <strong>Executive Summary:</strong> India’s female labour force participation reached <strong>40.0%</strong> in 2025 (C001), concentrated in outdoor farming, construction, and unpaid family work in states facing 136–179 danger-heat days and 73–144 warm nights per year. Across 1,000 Dirichlet weight draws, <strong>Jharkhand, Rajasthan, Bihar, and Uttar Pradesh</strong> remain in the highest provisional vulnerability quartile <strong>94–100%</strong> of the time. Heat Action Plans designed around mortality alone miss this livelihood and unpaid-care overlap. <em>All findings summarize descriptive co-occurrence, not causal effects.</em>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box accent">
+        <small>Top-Quartile Stable</small>
+        <strong>4 States</strong>
+        <span>Jharkhand, Rajasthan, Bihar, UP (94–100% of draws)</span>
+      </div>
+      <div class="stat-box">
+        <small>Female LFPR · 2025</small>
+        <strong>40.0%</strong>
+        <span>Age 15+ usual status; Rural 45.9% (C001, C002)</span>
+      </div>
+      <div class="stat-box">
+        <small>Unpaid Domestic Work</small>
+        <strong>289 vs 88m</strong>
+        <span>Women vs men/day, age 6+ (TUS 2024; C007)</span>
+      </div>
+      <div class="stat-box">
+        <small>Peak Power Demand</small>
+        <strong>270.82 GW</strong>
+        <span>All-India peak on 21 May 2026 (C017)</span>
+      </div>
+    </div>
+
+    <h2>1. Context: Rising Female Work Meets Rising Day &amp; Night Heat</h2>
+    <div class="two-col">
+      <div>
+        <p>Female labour force participation (15+, usual status) rose from <strong>30.0%</strong> in 2019–20 (C008) to <strong>40.0%</strong> in 2025 (C001), and rural participation from <strong>33.0%</strong> (C009) to <strong>45.9%</strong> (C002). Women also represent <strong>58.15%</strong> of MGNREGA person-days in FY 2024–25 (C016). Globally, the Lancet Countdown estimates <strong>247 billion</strong> potential labour hours lost to heat in India in 2024 (C013).</p>
+      </div>
+      <div>
+        <p>Beyond paid or farm work, <strong>81.5%</strong> of women versus <strong>27.1%</strong> of men aged 6+ perform unpaid domestic services daily (C011), spending <strong>289 vs. 88 minutes/day</strong> (C007). Combining 11 years of NASA POWER meteorology (2015–2025, population-weighted via WorldPop 2020), PLFS 2025 design-weighted estimates, and CEA state shortfall records maps where heat, work exposure, and grid constraints overlap across <strong>33 states</strong> and <strong>326 districts</strong>.</p>
+      </div>
+    </div>
+
+    <h2>2. Provisional 33-State Index Rankings &amp; Uncertainty</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>State</th>
+          <th>Composite</th>
+          <th>90% Rank Range</th>
+          <th>Quartile Stability</th>
+          <th>Spec B / No-AC</th>
+          <th>Heat Days / Warm Nights</th>
+          <th>Outdoor / Unpaid Share</th>
+          <th>Grid AC</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="top4"><td>1</td><td>Jharkhand</td><td>0.721</td><td>1–4</td><td>100%</td><td>#1 / #2</td><td>136 / 73</td><td>80.6% / 51.0%</td><td>0.00</td></tr>
+        <tr class="top4"><td>2</td><td>Rajasthan</td><td>0.554</td><td>1–3</td><td>100%</td><td>#2 / #1</td><td>161 / 111</td><td>83.9% / 42.0%</td><td>0.58</td></tr>
+        <tr class="top4"><td>3</td><td>Bihar</td><td>0.469</td><td>2–6</td><td>100%</td><td>#3 / #3</td><td>179 / 144</td><td>74.2% / 32.4%</td><td>0.66</td></tr>
+        <tr class="top4"><td>4</td><td>Uttar Pradesh</td><td>0.418</td><td>3–9</td><td>94%</td><td>#4 / #7</td><td>172 / 135</td><td>77.1% / 26.9%</td><td>0.70</td></tr>
+        <tr><td>5</td><td>Madhya Pradesh</td><td>0.326</td><td>4–12</td><td>72%</td><td>#8 / #6</td><td>111 / 68</td><td>79.2% / 42.9%</td><td>0.87</td></tr>
+        <tr><td>6</td><td>Gujarat</td><td>0.308</td><td>5–12</td><td>66%</td><td>#6 / #9</td><td>178 / 119</td><td>62.0% / 24.3%</td><td>0.83</td></tr>
+        <tr><td>7</td><td>Andhra Pradesh</td><td>0.286</td><td>6–14</td><td>60%</td><td>#7 / #10</td><td>189 / 98</td><td>61.5% / 21.7%</td><td>0.84</td></tr>
+        <tr class="contrast"><td>17</td><td>Tamil Nadu (contrast)</td><td>0.153</td><td>12–22</td><td>63%</td><td>#13 / #16</td><td>209 / 61</td><td>51.5% / 13.8%</td><td>0.94</td></tr>
+        <tr class="contrast"><td>22</td><td>Kerala (contrast)</td><td>0.115</td><td>17–24</td><td>99%</td><td>#19 / #21</td><td>78 / 83</td><td>38.3% / 10.1%</td><td>0.90</td></tr>
+        <tr class="contrast"><td>28</td><td>Delhi (contrast)</td><td>0.011</td><td>26–31</td><td>98%</td><td>#29 / #29</td><td>161 / 123</td><td>5.6% / 4.6%</td><td>0.96</td></tr>
+      </tbody>
+    </table>
+    <p class="caption">Spec A: max((E × S × (1 − AC))^(1/3), 0.01), p2/p98 winsorized min-max. Uncertainty from 1,000 Dirichlet(1,1,1) weight draws (seed=0). Spec B (climate-only Exposure, combined labour Sensitivity): ρ = 0.957 vs Spec A. No-AC (E × S only): ρ = 0.825. Three territories without matched CEA state series (J&amp;K, Ladakh, A&amp;N Islands) are excluded, not imputed.</p>
+
+    <h2>3. Three Core Empirical Observations</h2>
+    <ul>
+      <li><strong>Top-quartile concentration is robust, mid-pack ranks are weight-sensitive:</strong> Jharkhand, Rajasthan, Bihar, and Uttar Pradesh stay in the top quartile across 94–100% of draws, whereas Odisha (5–26), Himachal Pradesh (8–30), and Nagaland (2–20) shift widely—showing why uncertainty ranges must accompany composite ranks.</li>
+      <li><strong>Work structure separates identical climates:</strong> Delhi (161 heat days, 123 warm nights) and Rajasthan (161 heat days, 111 warm nights) experience comparable heat, yet rank #28 vs. #2 because 83.9% of employed women in Rajasthan work outdoors and 42.0% are unpaid family helpers (vs. 5.6% and 4.6% in Delhi). Outdoor and unpaid shares correlate strongly across states (<strong>r = 0.70</strong>).</li>
+      <li><strong>Overnight heat and macro grid proxies highlight an adaptation blind spot:</strong> Eastern and coastal geographies face heavy overnight heat (West Bengal 155, Bihar 144, UP 135, Goa 226 warm nights/yr). State anticipated electricity shortfall barely correlates with actual regional energy-not-supplied (<strong>ρ = 0.142</strong>), confirming that grid adequacy is a weak proxy for household cooling access.</li>
+    </ul>
+    <div class="brief-foot">
+      <span>Where Heat Meets Women’s Work — Policy Brief</span>
+      <span>Page 1 of 2</span>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="sheet page-break">
+    <div class="kicker">Policy Levers, Caveats &amp; Verification Trace</div>
+    <h2>4. Five Actionable Policy Levers for Heat Action Plan Planners</h2>
+    <p>Existing Heat Action Plans focus primarily on emergency mortality alerts. Integrating women’s work structure and overnight recovery conditions points to five practical levers:</p>
+
+    <div class="lever-grid">
+      <div class="lever">
+        <strong>1. Add gender- and work-exposure indicators to Heat Action Plans:</strong> Track district shares of women in agriculture, construction, and unpaid family work alongside day and night temperature triggers—prioritising high-co-occurrence clusters in Jharkhand, Rajasthan, Bihar, and Uttar Pradesh.
+      </div>
+      <div class="lever">
+        <strong>2. Protect MGNREGA timings, worksite shade, and timely pay during April–June:</strong> With women contributing <strong>58.15%</strong> of MGNREGA person-days (C016), standardising early-morning shifts, shaded rest, drinking water, and punctual wage transfers protects rural women’s earnings during peak heat months.
+      </div>
+      <div class="lever">
+        <strong>3. Target passive cooling beyond formal workplaces:</strong> Because 42–51% of employed women in Jharkhand, Madhya Pradesh, and Rajasthan are unpaid family helpers—and women spend <strong>289 min/day</strong> on domestic chores (C007)—employer mandates miss most exposed women. Subsidised cool roofs and community shaded hubs reach both household and farm labour.
+      </div>
+      <div class="lever">
+        <strong>4. Incorporate overnight heat (Tmin ≥ 25°C) into rural and urban power reliability planning:</strong> Minimising evening/overnight feeder outages in states with 100+ warm nights/year (Bihar, Uttar Pradesh, Rajasthan, Gujarat, West Bengal) supports sleep recovery and safe domestic work.
+      </div>
+      <div class="lever">
+        <strong>5. Replace macro grid proxies with household cooling data and scale parametric heat insurance:</strong> Link future PLFS rounds with household cooling-appliance and power-quality surveys (e.g., NFHS) and expand weather-indexed parametric heat insurance for informal and self-employed women workers.
+      </div>
+    </div>
+
+    <div class="limits-box">
+      <h3>5. Honest Methodological Limits &amp; Scope</h3>
+      <ul>
+        <li><strong>Descriptive co-occurrence only:</strong> Input years are unmatched (climate 2015–2025, PLFS 2025, CEA 2020–2023). Findings support geographic prioritisation and do not establish causal impacts on health, hours worked, or earnings.</li>
+        <li><strong>Climate &amp; labour proxies:</strong> Heat-index days pair daily Tmax with daily-mean RH (upper-bound proxy); warm nights use a fixed 25°C sensitivity threshold rather than a 1991–2020 IMD local anomaly baseline; outdoor and unpaid shares overlap (r = 0.70), so both Spec A and climate-only Spec B ranks are published together.</li>
+        <li><strong>Power proxy &amp; open checks:</strong> The CEA state CSV’s exact original provenance/units remain unconfirmed and measure system adequacy rather than household cooling. PLFS point estimates reproduce official 2025 LFPR benchmarks within rounding; direct comparison of computed RSEs with MoSPI Appendix B remains open. Restricted PLFS microdata is never redistributed.</li>
+      </ul>
+    </div>
+
+    <h2>6. Verified External Claims &amp; Source Trace</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="text-align:left">ID</th>
+          <th>Indicator</th>
+          <th>Value</th>
+          <th style="text-align:left">Primary Official Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="text-align:left">C001–C005</td><td>Female LFPR 15+ usual status 2025 (All-India / Rural / Urban)</td><td>40.0% / 45.9% / 27.7%</td><td style="text-align:left">MoSPI PLFS Annual Report 2025 (benchmarks reproduced)</td></tr>
+        <tr><td style="text-align:left">C006</td><td>Rural female LFPR 15+ CWS (September 2026)</td><td>38.9%</td><td style="text-align:left">MoSPI PLFS Monthly Press Note, Sep 2026</td></tr>
+        <tr><td style="text-align:left">C007, C011</td><td>Unpaid domestic work (age 6+, TUS 2024): min/day &amp; share</td><td>289 vs 88m; 81.5% / 27.1%</td><td style="text-align:left">MoSPI Time Use Survey 2024 Press Release &amp; Statement 6.1</td></tr>
+        <tr><td style="text-align:left">C008, C009</td><td>Female LFPR 15+ usual status 2019–20 (All-India / Rural)</td><td>30.0% / 33.0%</td><td style="text-align:left">MoSPI PLFS Annual Report 2019–20</td></tr>
+        <tr><td style="text-align:left">C013</td><td>Potential labour hours lost to heat in India (2024)</td><td>247 billion hrs</td><td style="text-align:left">Lancet Countdown on Health and Climate Change</td></tr>
+        <tr><td style="text-align:left">C016</td><td>Women’s share of MGNREGA person-days (FY 2024–25)</td><td>58.15%</td><td style="text-align:left">PIB / Ministry of Rural Development</td></tr>
+        <tr><td style="text-align:left">C017</td><td>All-India peak electricity demand (21 May 2026)</td><td>270.82 GW</td><td style="text-align:left">Grid-India / Central Electricity Authority (CEA)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="brief-foot">
+      <span>Open pipeline: DuckDB · dbt · Python · Next.js · Reproducibility manifest in docs/data_manifest.json</span>
+      <span>Page 2 of 2</span>
+    </div>
+  </section>
+</body>
+</html>

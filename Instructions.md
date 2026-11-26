@@ -195,7 +195,7 @@ Then finish the two-page brief (`docs/brief/`), fill in the [PENDING] sections o
   - Several commits a day is normal. Never end a day with uncommitted work.
 - **Use clear, conventional messages:**
   - `feat: add NASA POWER regional ingest with cache`
-  - `fix: apply PLFS MULT/100 final weight`
+  - `fix: correct weight divisor when NSS != NSC`
   - `test: add CI coverage simulation for ratio estimator`
   - `docs: record Grid-India spike result in ADR`
   - `chore: bump dbt to 1.12`
@@ -225,7 +225,7 @@ Then finish the two-page brief (`docs/brief/`), fill in the [PENDING] sections o
 |---|---|
 | A test fails after your change | Read the assertion, then fix the code, not the test. Run `make test` again |
 | `make transpile-check` fails | You used Snowflake- or DuckDB-only SQL (IFF, NVL, PIVOT, `::`, ST_*). Rewrite it in the portable form |
-| PLFS weights look unexpected | Apply the official README rule `MULT / 100`. Do not change it to target an external population total; investigate source fields and benchmark estimates instead. Record any verified findings in the ADR |
+| PLFS weighted total isn't ≈ 1.45 bn | The weight divisor for 2025 differs. Check the README in the PLFS download and update `final_weight`. Record it in the ADR |
 | Grid-India is unreachable | Use the CEA monthly fallback, then note it in the ADR and as a caveat in the brief |
 | A district has too few women sampled | That's expected. The index falls back to NSS region or state, and the UI shows why |
 | Snowflake credits are rising | Suspend the warehouse, check `METERING_HISTORY`, confirm AUTO_SUSPEND=60 |

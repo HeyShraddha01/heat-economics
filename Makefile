@@ -7,7 +7,7 @@ MGNREGA_CSV ?= data/raw/mgnrega/district_month_fy2025_26.csv
 POWER_DB ?= data/power_analytics.duckdb
 POWER_SOURCE_DIR ?= data/raw/nasa_power
 
-.PHONY: setup fixture build mgnrega-build power-acquire-q1-2026 power-build power-reports-build cea-state-build district-map-assets test test-slow lint transpile-check web-dev web-build web-lint
+.PHONY: setup fixture build mgnrega-build mgnrega-seasonality power-acquire-q1-2026 power-build power-reports-build cea-state-build grid-build district-map-assets snapshot snapshot-refresh manifest check-claims test test-slow lint transpile-check web-dev web-build web-lint web-test
 
 setup:
 	uv venv --python 3.11
@@ -39,6 +39,24 @@ cea-state-build:
 district-map-assets:
 	$(PY) -m tools.build_district_map_assets
 
+grid-build:
+	$(PY) -m tools.build_grid_analysis --power-db $(POWER_DB)
+
+mgnrega-seasonality:
+	$(PY) -m tools.build_mgnrega_seasonality --mgnrega-db $(MGNREGA_DB)
+
+snapshot:
+	$(PY) -m tools.refresh_snapshot --from-raw --power-db $(POWER_DB) --mgnrega-db $(MGNREGA_DB)
+
+snapshot-refresh:
+	$(PY) -m tools.refresh_snapshot --power-db $(POWER_DB) --mgnrega-db $(MGNREGA_DB)
+
+manifest:
+	$(PY) -m tools.build_manifest
+
+check-claims:
+	$(PY) -m tools.check_claims_and_copy
+
 test:
 	$(PY) -m pytest -q -m "not slow"
 
@@ -60,3 +78,6 @@ web-build:
 
 web-lint:
 	cd web && npm run lint
+
+web-test:
+	cd web && npm run test

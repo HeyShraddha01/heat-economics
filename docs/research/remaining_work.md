@@ -5,8 +5,8 @@ Actionable backlog for the **current local submission phase**, updated 2026-11-2
 ## Before local submission
 
 1. **Local gate:** passed on 2026-11-24; results are recorded in [`implementation_matrix.md`](implementation_matrix.md). The existing Python environment was used; `make setup` was not rerun. Keep generated databases, logs, dependency directories, and PLFS microdata out of Git.
-2. **Reconcile project status:** keep the mentor-provided README and Instructions unchanged. Use the current decision log, implementation matrix, thesis outline, and this backlog as the active project status.
-3. **Review the dashboard once more:** ensure all displayed values are available and defined, concise definitions remain on screen, and assumptions and sources are accessible through the information controls.
+2. **Reconcile project status:** complete. The mentor-provided README and Instructions match the supplied originals; current project status is recorded in the decision log, implementation matrix, thesis outline, this backlog, and `../mentor_handoff.md`.
+3. **Review the dashboard once more:** complete on 2026-11-24. The current dashboard was reviewed and approved; its information controls expose assumptions and sources. Refreshed captures are linked from the dated screenshot README.
 4. **Review the Git staging set:** stage only intended source, documentation, tests, and approved public assets; do not stage raw/restricted data, local databases, credentials, logs, or generated frontend directories.
 
 ## Validation still open

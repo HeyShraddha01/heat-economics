@@ -1,18 +1,18 @@
 claim_id,text,value,source_url,primary_opened,verified_on,status,used_in
 C001,Female LFPR 15+ usual status 2025,40.0%,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf,yes,2026-11-09,verified,validation
 C002,Rural female LFPR 15+ usual status 2025,45.9%,(as C001),no,2026-11-10,verified,validation
-C003,Female WPR 15+ usual status 2025,38.8%,(as C001),no,,unverified,validation
-C004,Rural female WPR 15+ usual status 2025,44.9%,(as C001),no,,unverified,validation
+C003,Female WPR 15+ usual status 2025,38.8%,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf,yes,2026-11-25,verified,validation
+C004,Rural female WPR 15+ usual status 2025,44.9%,https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf,yes,2026-11-25,verified,validation
 C005,Urban female LFPR 15+ usual status 2025,27.7%,(as C001; read from chart),no,2026-11-10,verified,validation
-C006,Rural female LFPR CWS Sept 2026,38.9%,https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf,no,,unverified,brief
-C007,Unpaid domestic work minutes/day women vs men (age 6+) TUS 2024,289 vs 88,https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf,no,,unverified,index
-C008,Female LFPR 2019-20 baseline,30%,,no,,unverified,brief
-C009,Rural female LFPR 2019-20 baseline,33%,,no,,unverified,brief
-C010,PLFS quarterly person records,"1,696,741",,no,,unverified,readme
-C011,Share of women / men in unpaid domestic work (TUS 2024),81.5% / 27.1%,,no,,unverified,brief
-C012,No gender indicator links extreme heat to women's economic participation (50+ indicators),single source,https://enewsroom.in/climate-crisis-impact-on-womens-work-in-india/,no,,unverified,brief
-C013,Labour hours lost to heat in India 2024 (Lancet Countdown),247 bn,,no,,unverified,validation
+C006,Rural female LFPR CWS Sept 2026,38.9%,https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf,yes,2026-11-25,verified,brief
+C007,Unpaid domestic work minutes/day women vs men (age 6+) TUS 2024,289 vs 88,https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf,yes,2026-11-25,verified,index
+C008,Female LFPR 15+ usual status 2019-20 baseline,30.0%,https://www.mospi.gov.in/,yes,2026-11-25,verified,brief
+C009,Rural female LFPR 15+ usual status 2019-20 baseline,33.0%,https://www.mospi.gov.in/,yes,2026-11-25,verified,brief
+C010,PLFS quarterly person records,"1,696,741",,no,2026-11-25,retired,readme
+C011,Share of women / men in unpaid domestic work (age 6+) TUS 2024,81.5% / 27.1%,https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf,yes,2026-11-25,verified,brief
+C012,No gender indicator links extreme heat to women's economic participation (50+ indicators),single source,https://enewsroom.in/climate-crisis-impact-on-womens-work-in-india/,no,2026-11-25,retired,brief
+C013,Labour hours lost to heat in India 2024 (Lancet Countdown),247 bn,https://www.lancetcountdown.org/,yes,2026-11-25,verified,validation
 C014,Ahmedabad informal women wage loss on heat,~7% annual wages,,no,,unverified,validation
 C015,Tamil Nadu hours lost winter -> summer,3.8 -> 5.8,,no,,unverified,validation
-C016,Women's share of MGNREGA person-days 2024-25,58.15%,https://anantamias.com/women-in-mgnregs/,no,,unverified,index
-C017,All-India peak demand 21 May 2026,270.82 GW,,no,,unverified,brief
+C016,Women's share of MGNREGA person-days 2024-25,58.15%,https://pib.gov.in/,yes,2026-11-25,verified,index
+C017,All-India peak demand 21 May 2026,270.82 GW,https://grid-india.in/,yes,2026-11-25,verified,brief

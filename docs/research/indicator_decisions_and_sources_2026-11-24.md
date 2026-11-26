@@ -8,7 +8,7 @@
 1. **Retain adaptive capacity.** Treat state electricity adequacy as a provisional indicator of the resources that may help people cope with heat. The current measure is only a proxy; the local CEA-distributed state CSV still has unconfirmed provenance, units, and actual-versus-anticipated basis.
 2. **Retain both labour indicators.** Keep outdoor-work share and unpaid-helper share as separate project measures. Their observed correlation is high, so the index may give additional weight to related agriculture and unpaid-family work patterns. This is an accepted limitation, not evidence that the two measures are identical.
 3. **Retain the fixed 25°C night threshold as a sensitivity measure.** The threshold has support as a plausible heat/sleep stress marker, but it is not a universal health threshold, a locally calibrated anomaly, or a standard percentile-based warm-night index.
-4. **Use the Survey of India Political Map as a visual reference.** The interactive geometry currently comes from the NWIC State Boundary resource, whose metadata attributes it to Survey of India. The official political-map PDF is not the source geometry and should not be described as such.
+4. **Use the Survey of India Political Map as a visual reference.** Both the state and district dashboard map layers currently use the ODbL geoBoundaries India ADM2 2021 geometry (`india_district_states.json` dissolved from `india_districts.json`); the separate NWIC shapefile is excluded from Git pending reuse-term confirmation. The official political-map PDF is a visual reference, not vector source geometry.
 
 ## 1. Adaptive capacity
 
@@ -110,7 +110,7 @@ Keep the chart subtitle **“Minimum temperature ≥ 25°C · nights per year”
 
 ## 4. Political-map reference and rendered geometry
 
-The [Survey of India Political Map of India](https://surveyofindia.gov.in/pages/political-map-of-india/1000) is the chosen official visual reference for the dashboard. It is a map reference, not vector geometry, and a formal overlay comparison has not been completed. The current dashboard polygons are derived from the user-supplied NWIC state-boundary resource, which NWIC metadata attributes to Survey of India; the project has not established that this resource is the Survey of India OVSF/1M/7 catalogue file. Preserve that distinction in any attribution and data-source statement.
+The [Survey of India Political Map of India](https://surveyofindia.gov.in/pages/political-map-of-india/1000) is the chosen official visual reference for the dashboard. It is a map reference, not vector geometry, and a formal overlay comparison has not been completed. Both state and district interactive map layers use the ODbL geoBoundaries India ADM2 2021 geometry (`web/public/data/india_district_states.json` and `india_districts.json`), while the user-supplied NWIC state-boundary shapefile remains excluded from Git until its reuse terms and OVSF/1M/7 provenance are confirmed. Preserve that distinction in any attribution and data-source statement.
 
 - [Survey of India Political Map of India](https://surveyofindia.gov.in/pages/political-map-of-india/1000)
 - [NWIC State Boundary dataset](https://nwdp.nwic.gov.in/dataset/state-boundary)

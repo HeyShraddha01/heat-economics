@@ -10,8 +10,9 @@ Composite = max((E x S x (1-AC))^(1/3), 0.01), components winsorised at p2/p98 a
 min-max 0-1 (working specification; see docs/research/decision_log.md D4-D7 and caveats).
 
 Outputs: mart.heat_vulnerability_index in the power DB, and web/public/data/snapshot.json.
-The public snapshot intentionally omits the provisional composite score and rank; these remain
-withheld in the dashboard pending calculation review.
+The public snapshot publishes provisional composite scores, ranks, 90% Dirichlet rank
+intervals (1,000 draws, seed=0), and sensitivity specifications (Spec B climate-only E /
+combined labour S, and No-AC E x S) with explicit provisional badges and caveats.
 
 PROVISIONAL caveats (not final scientific validation):
   - AC uses the CEA state energy requirement-vs-availability shortfall (2020-2023), whose
@@ -26,7 +27,6 @@ Usage: .venv/bin/python -m tools.build_state_index
 from __future__ import annotations
 
 import json
-from datetime import date
 from pathlib import Path
 
 import duckdb
@@ -37,11 +37,18 @@ from analysis.index import winsorized_minmax
 from analysis.state_estimates import compute_state_estimates
 from geo.crosswalk import normalize_name
 from geo.population_weights import POWER_DB
+from tools.refresh_snapshot import (
+    DEFAULT_CLAIMS_CSV,
+    enrich_state_records,
+    load_grid_analysis,
+    load_mgnrega_seasonality,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 PLFS_STATE_LOOKUP = ROOT / "data" / "raw" / "plfs" / "Indian_States_and_UTs_CodeName.xlsx"
 STATES_GEOJSON = ROOT / "web" / "public" / "data" / "india_district_states.json"
 OUT_SNAPSHOT = ROOT / "web" / "public" / "data" / "snapshot.json"
+MGNREGA_DB = ROOT / "data" / "mgnrega_fy2025_26.duckdb"
 
 
 def state_key(name: str) -> str:
@@ -98,6 +105,8 @@ def labour_indicators() -> pd.DataFrame:
     out["lfpr_rse"] = rse["lfpr"].reindex(wide.index).to_numpy()
     out["outdoor_rse"] = rse["outdoor_share"].reindex(wide.index).to_numpy()
     out["unpaid_rse"] = rse["unpaid_helper_share"].reindex(wide.index).to_numpy()
+    if "lfpr_cws" in rse.columns:
+        out["lfpr_cws_rse"] = rse["lfpr_cws"].reindex(wide.index).to_numpy()
     return out.rename(
         columns={
             "lfpr": "lfpr",
@@ -151,12 +160,8 @@ def build_index() -> pd.DataFrame:
 
 
 def write_snapshot(idx: pd.DataFrame) -> None:
-    con = duckdb.connect(str(POWER_DB))
+    con = duckdb.connect(str(POWER_DB), read_only=True)
     try:
-        con.execute("create schema if not exists mart")
-        con.register("_idx", idx)
-        con.execute("create or replace table mart.heat_vulnerability_index as select * from _idx")
-        con.unregister("_idx")
         heat_trend = con.execute("""
             select state, year, heat_days, warm_nights
             from mart.heat_state_year order by state, year
@@ -174,51 +179,62 @@ def write_snapshot(idx: pd.DataFrame) -> None:
             }
         )
 
+    has_lfpr_cws = "lfpr_cws" in idx.columns
     states = []
     for _, r in idx.iterrows():
-        states.append(
-            {
-                "code": str(r["state_code"]),
-                "name": r["state"],
-                # Keep small positive normalized exposure values visible in the dashboard snapshot.
-                # Keep calculation precision in the public snapshot. UI formatting is separate;
-                # rounding here can turn small positive normalized values into apparent zeros.
-                "exposure": round(float(r["exposure"]), 6),
-                # Preserve the full normalized value: sub-micro scores must not be rounded to 0.
-                "sensitivity": float(r["sensitivity"]),
-                "adaptive_capacity": round(float(r["adaptive_capacity"]), 6),
-                "reliability": r["reliability"],
-                "lfpr": round(float(r["lfpr"]), 6),
-                "outdoor_share": round(float(r["outdoor_share"]), 6),
-                "unpaid_helper_share": round(float(r["unpaid_helper_share"]), 6),
-                "max_annual_tmax_c": round(float(r["max_annual_tmax_c"]), 2)
-                if pd.notna(r["max_annual_tmax_c"])
-                else None,
-                "heat_trend": trend_by_state.get(r["state"], []),
-            }
-        )
+        rec: dict = {
+            "code": str(r["state_code"]),
+            "name": r["state"],
+            # Keep small positive normalized exposure values visible in the dashboard snapshot.
+            # Keep calculation precision in the public snapshot. UI formatting is separate;
+            # rounding here can turn small positive normalized values into apparent zeros.
+            "exposure": round(float(r["exposure"]), 6),
+            # Preserve the full normalized value: sub-micro scores must not be rounded to 0.
+            "sensitivity": float(r["sensitivity"]),
+            "adaptive_capacity": round(float(r["adaptive_capacity"]), 6),
+            "reliability": r["reliability"],
+            "lfpr": round(float(r["lfpr"]), 6),
+            "outdoor_share": round(float(r["outdoor_share"]), 6),
+            "unpaid_helper_share": round(float(r["unpaid_helper_share"]), 6),
+            "max_annual_tmax_c": round(float(r["max_annual_tmax_c"]), 2)
+            if pd.notna(r["max_annual_tmax_c"])
+            else None,
+            "heat_trend": trend_by_state.get(r["state"], []),
+        }
+        if has_lfpr_cws and pd.notna(r["lfpr_cws"]):
+            rec["lfpr_cws"] = round(float(r["lfpr_cws"]), 6)
+        states.append(rec)
 
-    snapshot = {
-        "meta": {
-            "version": 2,
-            "generated_on": date.today().isoformat(),
-            "illustrative": False,
-            "note": (
-                "Provisional real-data component measures: Exposure=climate x outdoor-share; "
-                "Sensitivity=unpaid-helper share; vulnerability uses 1 - adaptive capacity. "
-                "Adaptive capacity is derived from CEA energy-shortfall (provisional proxy, "
-                "not cooling access). Heat days are an upper-bound proxy because daily Tmax "
-                "is paired with daily-mean humidity; warm nights use a 25 degC sensitivity "
-                "threshold. Composite scores and ranks are withheld from the public snapshot "
-                "pending calculation review. Results are descriptive, state-level co-occurrence, "
-                "not causal effects."
-            ),
-        },
-        "states": states,
-        "claims": [],
-    }
+    grid_analysis = load_grid_analysis(POWER_DB)
+    mgnrega_seasonality = load_mgnrega_seasonality(POWER_DB) or load_mgnrega_seasonality(MGNREGA_DB)
+    snapshot = enrich_state_records(
+        states=states,
+        claims_csv=DEFAULT_CLAIMS_CSV,
+        grid_analysis=grid_analysis,
+        mgnrega_seasonality=mgnrega_seasonality,
+    )
+
+    enriched_by_code = {s["code"]: s for s in snapshot["states"]}
+    idx_out = idx.copy()
+    codes = idx_out["state_code"].astype(str)
+    idx_out["spec_b_composite"] = codes.map(
+        lambda c: enriched_by_code[c]["spec_b_composite"] if c in enriched_by_code else np.nan
+    )
+    idx_out["no_ac_composite"] = codes.map(
+        lambda c: enriched_by_code[c]["no_ac_composite"] if c in enriched_by_code else np.nan
+    )
+
+    con = duckdb.connect(str(POWER_DB))
+    try:
+        con.execute("create schema if not exists mart")
+        con.register("_idx", idx_out)
+        con.execute("create or replace table mart.heat_vulnerability_index as select * from _idx")
+        con.unregister("_idx")
+    finally:
+        con.close()
+
     OUT_SNAPSHOT.parent.mkdir(parents=True, exist_ok=True)
-    json.dump(snapshot, open(OUT_SNAPSHOT, "w"), indent=2)
+    OUT_SNAPSHOT.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
     print(f"wrote mart.heat_vulnerability_index and {OUT_SNAPSHOT} ({len(states)} states)")
 
 

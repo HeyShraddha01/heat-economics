@@ -36,3 +36,6 @@ web/public/data/india_states.json
 /snowflake/README.md
 /snowflake/bootstrap.sql
 /snowflake/null.md
+
+# MapLibre worker copied from the installed npm package by predev/prebuild.
+web/public/maplibre-gl-worker.mjs

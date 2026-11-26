@@ -1,8 +1,15 @@
-"""State-level PLFS indicator classification helpers (pure functions)."""
+"""State-level PLFS indicator classification helpers and estimator tests."""
 
 import pandas as pd
+import pytest
 
-from analysis.state_estimates import _outdoor, _work_code
+from analysis import state_estimates as se_mod
+from analysis.state_estimates import (
+    _outdoor,
+    _work_code,
+    compute_state_estimates,
+    compute_state_estimates_from_chunks,
+)
 
 
 def test_work_code_principal_then_subsidiary():
@@ -48,3 +55,69 @@ def test_outdoor_uses_subsidiary_industry_when_principal_nonwork():
     wc = _work_code(ps, ss)
     out = _outdoor(wc, ps, ind_pas, ind_sas)
     assert out[0]
+
+
+def _make_plfs_chunk(*, cws_col: str | None = "cws") -> pd.DataFrame:
+    """Build a minimal 2-PSU female 15+ PLFS chunk with principal & subsidiary workers."""
+    # 6 women aged 15+ in state "08", equal weights (mult=1000 -> weight=10.0), across 2 PSUs:
+    # - rows 0, 1: principal employed (11), CWS employed (11)
+    # - row 2: subsidiary-only worker (pas=92, sas=21), out of LF in CWS (92)
+    # - row 3: subsidiary-only worker (pas=92, sas=51), out of LF in CWS (92)
+    # - row 4: unemployed (pas=81, sas="", cws=82) -> in LF under both US and CWS
+    # - row 5: out of LF (pas=92, sas="", cws=92)
+    # Plus 1 male row (sex=1) and 1 child row (age=10) that must be excluded.
+    data: dict[str, list[str]] = {
+        "sec": ["1"] * 8,
+        "st": ["08"] * 8,
+        "dc": ["01"] * 8,
+        "strm": ["01"] * 8,
+        "grp": ["01"] * 8,
+        "sstrm": ["01"] * 8,
+        "sss": ["1"] * 8,
+        "mfsu": ["P1", "P2", "P1", "P2", "P1", "P2", "P1", "P2"],
+        "nsc": ["2"] * 8,
+        "sex": ["2", "2", "2", "2", "2", "2", "1", "2"],
+        "age": ["25", "30", "28", "35", "22", "40", "30", "10"],
+        "pas": ["11", "11", "92", "92", "81", "92", "11", "11"],
+        "sas": ["", "", "21", "51", "", "", "", ""],
+        "ind_pas": ["01111", "62010", "", "", "", "", "01111", "01111"],
+        "ind_sas": ["", "", "01111", "41001", "", "", "", ""],
+        "mult": ["1000"] * 8,
+    }
+    if cws_col is not None:
+        data[cws_col] = ["11", "11", "92", "92", "82", "92", "11", "11"]
+    return pd.DataFrame(data)
+
+
+def test_state_estimates_cws_classification_and_subsidiary_gap():
+    chunk = _make_plfs_chunk(cws_col="cws")
+    est = compute_state_estimates_from_chunks([chunk])
+    by_ind = est.set_index("indicator")
+
+    assert set(by_ind.index) == {"lfpr", "outdoor_share", "unpaid_helper_share", "lfpr_cws"}
+    # Usual status: 5 of 6 women in LF (2 principal + 2 subsidiary + 1 unemployed)
+    assert by_ind.loc["lfpr", "estimate"] == pytest.approx(5.0 / 6.0)
+    # Current weekly status: 3 of 6 women in LF (2 employed + 1 CWS-unemployed 82)
+    assert by_ind.loc["lfpr_cws", "estimate"] == pytest.approx(3.0 / 6.0)
+    assert by_ind.loc["lfpr_cws", "estimate"] <= by_ind.loc["lfpr", "estimate"]
+    assert by_ind.loc["lfpr_cws", "estimate"] < by_ind.loc["lfpr", "estimate"]
+    assert by_ind.loc["lfpr_cws", "n_unweighted"] == 6
+    assert by_ind.loc["lfpr_cws", "se"] >= 0.0
+
+
+def test_state_estimates_supports_acws_and_omits_when_absent(monkeypatch):
+    acws_chunk = _make_plfs_chunk(cws_col="acws")
+    monkeypatch.setattr(
+        se_mod,
+        "iter_plfs_person_csv",
+        lambda _path, chunksize=100_000: [acws_chunk],
+    )
+    est_acws = compute_state_estimates("ignored.csv")
+    by_ind = est_acws.set_index("indicator")
+    assert "lfpr_cws" in by_ind.index
+    assert by_ind.loc["lfpr_cws", "estimate"] == pytest.approx(0.5)
+    assert by_ind.loc["lfpr_cws", "estimate"] <= by_ind.loc["lfpr", "estimate"]
+
+    no_cws_chunk = _make_plfs_chunk(cws_col=None)
+    est_no_cws = compute_state_estimates_from_chunks([no_cws_chunk])
+    assert set(est_no_cws["indicator"]) == {"lfpr", "outdoor_share", "unpaid_helper_share"}

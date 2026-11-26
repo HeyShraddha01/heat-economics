@@ -134,9 +134,9 @@ def test_official_plfs_2025_person_csv_aggregate_validation():
     assert household_rows == 270_472
     assert len(household_keys) == household_rows, "PLFS household candidate key is not unique"
     unmatched_household_key_count = len(unmatched_household_keys)
-    assert (
-        unmatched_household_key_count == 0
-    ), f"{unmatched_household_key_count} distinct person household keys have no match"
+    assert unmatched_household_key_count == 0, (
+        f"{unmatched_household_key_count} distinct person household keys have no match"
+    )
     assert set(quarter_counts) == {"Q1", "Q2", "Q3", "Q4"}
     assert sum(quarter_counts.values()) == row_count
     assert bad_geo_width["st"] == 0 and bad_geo_width["dc"] == 0

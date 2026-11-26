@@ -1,12 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import maplibregl from "maplibre-gl";
+import { GeoJSONSource, LngLatBounds, Map, Popup, setWorkerUrl } from "maplibre-gl";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { PropertyValueSpecification } from "@maplibre/maplibre-gl-style-spec";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { SourceLink } from "@/components/ResearchSources";
 import { formatNormalized } from "@/lib/data";
+
+const maplibregl = { GeoJSONSource, LngLatBounds, Map, Popup };
+setWorkerUrl("/maplibre-gl-worker.mjs");
 
 type DistrictProperties = {
   district: string;
@@ -33,12 +36,12 @@ function fillColor(values: Record<string, number | null>, dark: boolean): Proper
   const valid = Object.values(values).filter((value): value is number => value != null && Number.isFinite(value));
   const min = valid.length ? Math.min(...valid) : 0;
   const max = valid.length ? Math.max(...valid) : 1;
-  const low = "#78b9a8";
-  const mid = "#efa24f";
-  const high = "#e9697c";
+  const low = "#58a89b";
+  const mid = "#e8a63e";
+  const high = dark ? "#f07854" : "#c44228";
   // Use one legible neutral for every geography without a matched estimate.
   // This keeps the merged Jammu & Kashmir region visibly light in dark mode.
-  const empty = dark ? "#627783" : "#d9ddd1";
+  const empty = dark ? "#495d76" : "#ddd6c7";
   if (min === max && valid.length) return ["case", ["has", "value"], mid, empty] as PropertyValueSpecification<string>;
   const midpoint = (min + max) / 2;
   return ["case", ["has", "value"], ["interpolate", ["linear"], ["get", "value"], min, low, midpoint, mid, max, high], empty] as PropertyValueSpecification<string>;
@@ -69,7 +72,7 @@ export default function DistrictMap({
   onSelectState?: (state: string) => void;
 }) {
   const container = useRef<HTMLDivElement>(null);
-  const mapRef = useRef<maplibregl.Map | null>(null);
+  const mapRef = useRef<Map | null>(null);
   const boundariesRef = useRef<DistrictCollection | null>(null);
   const valuesRef = useRef(values);
   const labelRef = useRef(metricLabel);
@@ -86,7 +89,7 @@ export default function DistrictMap({
     const dark = document.documentElement.dataset.theme === "dark";
     const map = new maplibregl.Map({
       container: container.current,
-      style: { version: 8, sources: {}, layers: [{ id: "background", type: "background", paint: { "background-color": dark ? "#10253f" : "#f8f4e9" } }] },
+      style: { version: 8, sources: {}, layers: [{ id: "background", type: "background", paint: { "background-color": dark ? "#111215" : "#f7f4ee" } }] },
       center: [79, 22],
       zoom: 3.2,
       attributionControl: false,
@@ -162,7 +165,7 @@ export default function DistrictMap({
 
   useEffect(() => {
     const map = mapRef.current;
-    const source = map?.getSource("districts") as maplibregl.GeoJSONSource | undefined;
+    const source = map?.getSource("districts") as GeoJSONSource | undefined;
     if (!source || !boundariesRef.current) return;
     const joined = withValues(boundariesRef.current, values);
     source.setData(joined);

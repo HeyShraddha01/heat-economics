@@ -18,8 +18,9 @@ climate × outdoor-work construction is defensible.
 1. **`outdoor_share` spans a 100× range** (0.8% → 83.9%), so `E = climate × outdoor_share`
    has the widest log-space range and the most rank leverage inside the geometric mean.
 2. **The provisional AC proxy is nearly orthogonal to the ranking** (ρ = 0.036): dropping
-   it barely changes ranks (no-AC Spearman ρ = 0.888). The ranking is effectively
-   E × S, and E carries more signal than S.
+   it leaves rankings largely stable (no-AC Spearman ρ = 0.806 after the AC directionality
+   fix in `robustness_report.md`; earlier pre-fix run was 0.888). The ranking is primarily
+   driven by E and S, and E carries more signal than S.
 3. Climate and outdoor_share are weakly **negatively** correlated (r = −0.20), so the
    product does not double up on a single hot+outdoor signal — the wide E range comes
    from outdoor_share's own spread.

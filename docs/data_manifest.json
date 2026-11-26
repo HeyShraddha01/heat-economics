@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-11-25",
+  "tracked_artifacts": [
+    {
+      "path": "web/public/data/snapshot.json",
+      "status": "present",
+      "bytes": 67707,
+      "sha256": "9a7d32c3697a4a488db43ce1b0c60c9a3aea0cd299b73e6feb7852db4be421a6"
+    },
+    {
+      "path": "web/public/data/district_snapshot.json",
+      "status": "present",
+      "bytes": 92484,
+      "sha256": "28cb172150d8717b9e7ef3d09c53ca5a8c5f0d658c2785b3f57b244c40670164"
+    },
+    {
+      "path": "web/public/data/india_districts.json",
+      "status": "present",
+      "bytes": 6187254,
+      "sha256": "67cabce8e49f5e7e7a8945a9090cb00045104a0e9a04f525b8642d6602a316a4"
+    },
+    {
+      "path": "web/public/data/india_district_states.json",
+      "status": "present",
+      "bytes": 1636702,
+      "sha256": "5bf60059a450bc50e1a7b5891b4087614d74f661c2bbd8104cd93a83b0598017"
+    },
+    {
+      "path": "dbt/seeds/tus_2024_published.csv",
+      "status": "present",
+      "bytes": 702583,
+      "sha256": "894aa956590d1cc7b3f7f8eaa31291967deb469f2b9ae50304787fdb683cdf1c"
+    },
+    {
+      "path": "dbt/seeds/benchmarks_official.csv",
+      "status": "present",
+      "bytes": 531,
+      "sha256": "20e240a5c12303b188db2171fb1eb1bf8799b219364dca0b78eac76e769bc908"
+    },
+    {
+      "path": "data/fixtures/SYN_CPERV1.txt",
+      "status": "present",
+      "bytes": 2381537,
+      "sha256": "b219256ba80af2827ca5abaa2f61a6b2e6b10665e99e4a9b656789a2c58011da"
+    },
+    {
+      "path": "data/fixtures/SYN_CHHV1.txt",
+      "status": "present",
+      "bytes": 392000,
+      "sha256": "4196d3354acca97960653358493f59f5076a1c8cd76631f182701d2202ed1d70"
+    },
+    {
+      "path": "data/fixtures/truth_strata.csv",
+      "status": "present",
+      "bytes": 6559,
+      "sha256": "d545ec5ca6c5f0c4a325db7e27ae87f343959c9545adbc9191c26043ec314395"
+    },
+    {
+      "path": "data/fixtures/meta.json",
+      "status": "present",
+      "bytes": 85,
+      "sha256": "32161553cf45b449effa8c72f526942379f82ecae83506f8563dfc9bd49fd5ad"
+    },
+    {
+      "path": "docs/claims_register.csv",
+      "status": "present",
+      "bytes": 2617,
+      "sha256": "86fb57877d36a9edb772a64e74d6ecdd67e735b5ec744fd3361b2078e5d31a6a"
+    }
+  ],
+  "raw_inputs": [
+    {
+      "id": "plfs_2025",
+      "source": "PLFS 2025 person/household CSV + layout + references",
+      "path": "data/raw/plfs/Data_in_CSV/cperv12025.csv",
+      "period": "Calendar 2025 (national)",
+      "redistribution_policy": "no_redistribution_microdata",
+      "retrieval_note": "MoSPI NADA catalog 284 (free registration required). Official weight MULT/100; 1,148,634 person rows and 270,472 household rows.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "nasa_power_daily",
+      "source": "NASA POWER daily meteorology",
+      "path": "data/raw/nasa_power",
+      "period": "Daily 2010-01-01 to 2026-03-31",
+      "redistribution_policy": "open_reproducible_api",
+      "retrieval_note": "NASA POWER regional daily API (AG community, LST, 935 JSON tiles, 3,651 unique grid cells, 21.67M cell-days).",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "worldpop_2020",
+      "source": "WorldPop India 2020 constrained population counts",
+      "path": "data/raw/worldpop/ind_ppp_2020_constrained.tif",
+      "period": "2020 (EPSG:4326, 3 arc-sec)",
+      "redistribution_policy": "open_cc_by_4",
+      "retrieval_note": "WorldPop constrained 100 m people-per-pixel counts (hub.worldpop.org id=49804; area-weighted state total 1.408B).",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "geoboundaries_adm2_2021",
+      "source": "geoBoundaries India ADM2 2021",
+      "path": "data/raw/geoboundaries/IND_ADM2_2021/geoBoundaries-IND-ADM2.geojson",
+      "period": "2021 boundary vintage (build 2023-12-12)",
+      "redistribution_policy": "odbl_1_0_share_alike",
+      "retrieval_note": "geoBoundaries IND-ADM2-76128533 (735 source features including 1 unlabeled Ladakh polygon); retain ODbL 1.0 attribution.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "lgd_districts",
+      "source": "LGD districts master (data.gov.in)",
+      "path": "data/raw/lgd/ogd_districts_accessed_2026-11-08/lgd_districts.csv",
+      "period": "Accessed 2026-11-08",
+      "redistribution_policy": "open_govt_data_india",
+      "retrieval_note": "Local Government Directory district master (785 rows, 36 states/UTs) used for district-to-state resolution.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "mgnrega_fy2025_26",
+      "source": "MGNREGA District-wise Data at a Glance (FY 2025-26)",
+      "path": "data/raw/mgnrega",
+      "period": "FY 2025-26 (Apr 2025 to Mar 2026)",
+      "redistribution_policy": "open_govt_data_india_partial",
+      "retrieval_note": "Per-state CSVs from data.gov.in; partial coverage of 30 states/UTs and 555 districts (AP excluded as FY 2019-20; CG, MP, UP absent).",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "cea_psp_monthly_pdfs",
+      "source": "CEA Power Supply Position monthly PDFs",
+      "path": "data/raw/cea",
+      "period": "Monthly Apr 2019 to Dec 2025",
+      "redistribution_policy": "public_cea_reports",
+      "retrieval_note": "162 Energy/Peak regional PDFs (13,142 extracted records); Power_Supply_Position_Peak_2021-04.pdf is wrong_report_type and excluded.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "cea_state_energy_csv",
+      "source": "CEA state energy requirement & availability CSV",
+      "path": "data/raw/cea/energy_requirement_availability_2019_2023.csv",
+      "period": "Monthly 2020-01 to 2023-06 (state level)",
+      "redistribution_policy": "public_mirror_provenance_tbc",
+      "retrieval_note": "India Data Portal CEA mirror (1,579 rows); units and actual-vs-anticipated basis remain to be confirmed.",
+      "reference_sha256_prefix": "9b99f405",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "grid_india_psp_daily",
+      "source": "Grid-India daily Power Supply Position (MOP_E)",
+      "path": "data/raw/grid_india",
+      "period": "Daily calendar 2025 (19 dates missing)",
+      "redistribution_policy": "public_grid_india_reports",
+      "retrieval_note": "345 XLS workbooks + 3 readable PDFs from grid-india.in (25,875 XLS + 225 PDF rows).",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "tus_2024_published",
+      "source": "MoSPI Time Use Survey 2024 published tables",
+      "path": "data/raw/time_use_survey",
+      "period": "Jan to Dec 2024 (age 6+ published tables)",
+      "redistribution_policy": "public_mospi_tables",
+      "retrieval_note": "Published Statements 6.1 and 7.1 (666 rows transcribed to dbt/seeds/tus_2024_published.csv); unit microdata require catalog 236 access.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
+    }
+  ]
+}

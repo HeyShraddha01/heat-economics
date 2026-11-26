@@ -6,6 +6,7 @@ computes, for women aged 15+, by state, in usual status (ps+ss):
   - lfpr                 : in-labour-force / all women
   - outdoor_share        : outdoor/informal workers / employed women
   - unpaid_helper_share  : unpaid family helpers / employed women
+  - lfpr_cws             : in-labour-force (current weekly status) / all women (when CWS present)
 
 using the official SRSWR ratio-MSE (NSC finite-population correction at FSU x SSS),
 zero-filled across each state's design cells. Reference for the dbt mart; the same
@@ -15,12 +16,13 @@ classification as ``clean_plfs_person_2025.sql``.
 from __future__ import annotations
 
 from collections import defaultdict
+from collections.abc import Iterable
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from ingest.plfs import classify_usual_status, work_status_group
+from ingest.plfs import classify_cws, classify_usual_status, work_status_group
 from ingest.plfs_csv import iter_plfs_person_csv
 from ingest.plfs_official import _strip, _to_code, design_cell
 
@@ -28,6 +30,16 @@ WORK_CODES_US = {11, 12, 21, 31, 41, 51}
 
 # (indicator, numerator source, denominator source)
 INDICATORS = ("lfpr", "outdoor_share", "unpaid_helper_share")
+CWS_INDICATOR = "lfpr_cws"
+
+
+def _cws_column(columns: pd.Index) -> str | None:
+    """Return the CWS status column name in a PLFS chunk, if present."""
+    if "acws" in columns:
+        return "acws"
+    if "cws" in columns:
+        return "cws"
+    return None
 
 
 def _work_code(ps: pd.Series, ss: pd.Series) -> pd.Series:
@@ -154,16 +166,24 @@ def compute_district_estimates(person_csv: str | Path, chunksize: int = 100_000)
     return df
 
 
-def compute_state_estimates(person_csv: str | Path, chunksize: int = 100_000) -> pd.DataFrame:
-    """Return one row per (state, indicator): estimate, se, rse, n_unweighted, n_cells."""
+def compute_state_estimates_from_chunks(chunks: Iterable[pd.DataFrame]) -> pd.DataFrame:
+    """Return one row per (state, indicator): estimate, se, rse, n_unweighted, n_cells.
+
+    Also computes ``lfpr_cws`` (Current Weekly Status female LFPR 15+) when the chunk
+    includes an ``acws`` or ``cws`` column.
+    """
     # key: (indicator, state_code, var_stratum, psu) -> [sum weight*y, sum weight*x]
     acc: dict[tuple, list[float]] = defaultdict(lambda: [0.0, 0.0])
     design: dict[str, set] = defaultdict(set)  # var_stratum -> psu ids
     st_of: dict[str, str] = {}
     nsc_of: dict[str, int] = {}
     n_unw: dict[str, int] = defaultdict(int)
+    has_cws = False
 
-    for chunk in iter_plfs_person_csv(str(person_csv), chunksize=chunksize):
+    for chunk in chunks:
+        cws_col = _cws_column(chunk.columns)
+        if cws_col is not None:
+            has_cws = True
         sex = _to_code(chunk["sex"])
         age = _to_code(chunk["age"])
         keep = (sex == 2) & (age >= 15)
@@ -183,18 +203,24 @@ def compute_state_estimates(person_csv: str | Path, chunksize: int = 100_000) ->
         psu = _strip(sub["mfsu"]).to_numpy()
         nsc = _to_code(sub["nsc"]).astype(float).to_numpy()
 
-        y = {
+        y: dict[str, np.ndarray] = {
             "lfpr": in_lf.astype(float),
             "outdoor_share": outdoor.astype(float),
             "unpaid_helper_share": (status == "unpaid_helper").astype(float),
         }
-        x = {
+        x: dict[str, np.ndarray] = {
             "lfpr": np.ones(len(sub)),
             "outdoor_share": employed.astype(float),
             "unpaid_helper_share": employed.astype(float),
         }
+        chunk_indicators: tuple[str, ...] = INDICATORS
+        if cws_col is not None:
+            _, in_lf_cws = classify_cws(_to_code(sub[cws_col]))
+            y[CWS_INDICATOR] = in_lf_cws.astype(float)
+            x[CWS_INDICATOR] = np.ones(len(sub))
+            chunk_indicators = (*INDICATORS, CWS_INDICATOR)
 
-        for ind in INDICATORS:
+        for ind in chunk_indicators:
             for sti, v, p, wi, yi, xi in zip(st, vs, psu, w, y[ind], x[ind], strict=True):
                 acc[(ind, sti, v, p)][0] += wi * yi
                 acc[(ind, sti, v, p)][1] += wi * xi
@@ -207,9 +233,10 @@ def compute_state_estimates(person_csv: str | Path, chunksize: int = 100_000) ->
         for sti in st:
             n_unw[sti] += 1
 
+    out_indicators = (*INDICATORS, CWS_INDICATOR) if has_cws else INDICATORS
     states = sorted(set(st_of.values()))
     rows: list[dict] = []
-    for ind in INDICATORS:
+    for ind in out_indicators:
         for sti in states:
             cells = [v for v in st_of if st_of[v] == sti]
             num = sum(acc[(ind, sti, v, p)][0] for v in cells for p in design[v])
@@ -251,3 +278,10 @@ def compute_state_estimates(person_csv: str | Path, chunksize: int = 100_000) ->
                 }
             )
     return pd.DataFrame(rows)
+
+
+def compute_state_estimates(person_csv: str | Path, chunksize: int = 100_000) -> pd.DataFrame:
+    """Return one row per (state, indicator): estimate, se, rse, n_unweighted, n_cells."""
+    return compute_state_estimates_from_chunks(
+        iter_plfs_person_csv(str(person_csv), chunksize=chunksize)
+    )

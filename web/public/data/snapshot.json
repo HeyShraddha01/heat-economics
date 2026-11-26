@@ -1,9 +1,31 @@
 {
   "meta": {
-    "version": 2,
-    "generated_on": "2026-11-24",
+    "version": 3,
+    "generated_on": "2026-11-25",
     "illustrative": false,
-    "note": "Provisional real-data component measures: Exposure=climate x outdoor-share; Sensitivity=unpaid-helper share; vulnerability uses 1 - adaptive capacity. Adaptive capacity is derived from CEA energy-shortfall (provisional proxy, not cooling access). Heat days are an upper-bound proxy because daily Tmax is paired with daily-mean humidity; warm nights use a 25 degC sensitivity threshold. Composite scores and ranks are withheld from the public snapshot pending calculation review. Results are descriptive, state-level co-occurrence, not causal effects."
+    "provisional": true,
+    "specs": {
+      "spec_a": {
+        "label": "Spec A (Baseline)",
+        "formula": "max((E * S * (1 - AC))^(1/3), 0.01)",
+        "description": "Baseline provisional specification: Exposure = climate x outdoor share; Sensitivity = normalized unpaid-helper share; Adaptive capacity = 1 - normalized CEA energy shortfall."
+      },
+      "spec_b": {
+        "label": "Spec B (Climate-only E, Combined Labour S)",
+        "formula": "max((E_climate * S_labour * (1 - AC))^(1/3), 0.01)",
+        "description": "Sensitivity specification separating climate hazard from labour: Exposure = 0.5 * heat_days_norm + 0.5 * warm_nights_norm (2015-2025); Sensitivity = normalized mean of outdoor share and unpaid-helper share; same adaptive capacity proxy."
+      },
+      "no_ac": {
+        "label": "No-AC Sensitivity (E x S)",
+        "formula": "max((E * S)^(1/2), 0.01)",
+        "description": "Sensitivity specification omitting the provisional CEA energy-shortfall adaptive capacity proxy to evaluate sensitivity to grid-adequacy weighting."
+      },
+      "spearman_a_vs_b": 0.957,
+      "spearman_a_vs_no_ac": 0.825,
+      "dirichlet_draws": 1000,
+      "dirichlet_seed": 0
+    },
+    "note": "Provisional real-data state-level index and component measures: Exposure = climate x outdoor share; Sensitivity = unpaid-helper share; vulnerability uses 1 - adaptive capacity (CEA energy-shortfall proxy, not cooling access). Heat days are an upper-bound proxy pairing daily Tmax with daily-mean humidity; warm nights use a 25 degC sensitivity threshold. Composite scores, ranks, and 90% Dirichlet rank intervals (1,000 draws, seed=0) are provisional and presented alongside Spec B (climate-only exposure, combined labour sensitivity) and No-AC (E x S) sensitivity specifications. Results summarize descriptive state-level co-occurrence, not causal relationships."
   },
   "states": [
     {
@@ -73,7 +95,19 @@
           "heat_days": 118,
           "warm_nights": 52
         }
-      ]
+      ],
+      "composite": 0.720592,
+      "rank": 1,
+      "rank_median": 1,
+      "rank_lo_90": 1,
+      "rank_hi_90": 4,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.464178,
+      "spec_b_sensitivity": 1.0,
+      "spec_b_composite": 0.774274,
+      "spec_b_rank": 1,
+      "no_ac_composite": 0.611694,
+      "no_ac_rank": 2
     },
     {
       "code": "08",
@@ -142,7 +176,19 @@
           "heat_days": 158,
           "warm_nights": 102
         }
-      ]
+      ],
+      "composite": 0.55365,
+      "rank": 2,
+      "rank_median": 2,
+      "rank_lo_90": 1,
+      "rank_hi_90": 3,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.590159,
+      "spec_b_sensitivity": 0.918091,
+      "spec_b_composite": 0.612651,
+      "spec_b_rank": 2,
+      "no_ac_composite": 0.632354,
+      "no_ac_rank": 1
     },
     {
       "code": "10",
@@ -211,7 +257,19 @@
           "heat_days": 176,
           "warm_nights": 136
         }
-      ]
+      ],
+      "composite": 0.469291,
+      "rank": 3,
+      "rank_median": 3,
+      "rank_lo_90": 2,
+      "rank_hi_90": 6,
+      "quartile_stability": 0.997,
+      "spec_b_exposure": 0.68993,
+      "spec_b_sensitivity": 0.76153,
+      "spec_b_composite": 0.560971,
+      "spec_b_rank": 3,
+      "no_ac_composite": 0.554624,
+      "no_ac_rank": 3
     },
     {
       "code": "09",
@@ -280,7 +338,19 @@
           "heat_days": 168,
           "warm_nights": 135
         }
-      ]
+      ],
+      "composite": 0.418189,
+      "rank": 4,
+      "rank_median": 4,
+      "rank_lo_90": 3,
+      "rank_hi_90": 9,
+      "quartile_stability": 0.936,
+      "spec_b_exposure": 0.657616,
+      "spec_b_sensitivity": 0.720671,
+      "spec_b_composite": 0.52089,
+      "spec_b_rank": 4,
+      "no_ac_composite": 0.495216,
+      "no_ac_rank": 7
     },
     {
       "code": "23",
@@ -349,7 +419,19 @@
           "heat_days": 94,
           "warm_nights": 48
         }
-      ]
+      ],
+      "composite": 0.325805,
+      "rank": 5,
+      "rank_median": 6,
+      "rank_lo_90": 4,
+      "rank_hi_90": 12,
+      "quartile_stability": 0.722,
+      "spec_b_exposure": 0.393185,
+      "spec_b_sensitivity": 0.911235,
+      "spec_b_composite": 0.363627,
+      "spec_b_rank": 8,
+      "no_ac_composite": 0.50765,
+      "no_ac_rank": 6
     },
     {
       "code": "24",
@@ -418,7 +500,19 @@
           "heat_days": 160,
           "warm_nights": 112
         }
-      ]
+      ],
+      "composite": 0.307531,
+      "rank": 6,
+      "rank_median": 8,
+      "rank_lo_90": 5,
+      "rank_hi_90": 12,
+      "quartile_stability": 0.659,
+      "spec_b_exposure": 0.645981,
+      "spec_b_sensitivity": 0.590866,
+      "spec_b_composite": 0.402325,
+      "spec_b_rank": 6,
+      "no_ac_composite": 0.412878,
+      "no_ac_rank": 9
     },
     {
       "code": "28",
@@ -487,7 +581,19 @@
           "heat_days": 189,
           "warm_nights": 98
         }
-      ]
+      ],
+      "composite": 0.285884,
+      "rank": 7,
+      "rank_median": 9,
+      "rank_lo_90": 6,
+      "rank_hi_90": 14,
+      "quartile_stability": 0.605,
+      "spec_b_exposure": 0.638781,
+      "spec_b_sensitivity": 0.559037,
+      "spec_b_composite": 0.385869,
+      "spec_b_rank": 7,
+      "no_ac_composite": 0.381085,
+      "no_ac_rank": 10
     },
     {
       "code": "18",
@@ -556,7 +662,19 @@
           "heat_days": 133,
           "warm_nights": 67
         }
-      ]
+      ],
+      "composite": 0.273448,
+      "rank": 8,
+      "rank_median": 9,
+      "rank_lo_90": 5,
+      "rank_hi_90": 18,
+      "quartile_stability": 0.431,
+      "spec_b_exposure": 0.482307,
+      "spec_b_sensitivity": 0.535422,
+      "spec_b_composite": 0.412858,
+      "spec_b_rank": 5,
+      "no_ac_composite": 0.273919,
+      "no_ac_rank": 14
     },
     {
       "code": "13",
@@ -625,7 +743,19 @@
           "heat_days": 25,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.268964,
+      "rank": 9,
+      "rank_median": 9,
+      "rank_lo_90": 2,
+      "rank_hi_90": 20,
+      "quartile_stability": 0.283,
+      "spec_b_exposure": 0.07015,
+      "spec_b_sensitivity": 0.739223,
+      "spec_b_composite": 0.324603,
+      "spec_b_rank": 10,
+      "no_ac_composite": 0.171756,
+      "no_ac_rank": 20
     },
     {
       "code": "22",
@@ -694,7 +824,19 @@
           "heat_days": 86,
           "warm_nights": 51
         }
-      ]
+      ],
+      "composite": 0.248519,
+      "rank": 10,
+      "rank_median": 10,
+      "rank_lo_90": 3,
+      "rank_hi_90": 19,
+      "quartile_stability": 0.483,
+      "spec_b_exposure": 0.36462,
+      "spec_b_sensitivity": 0.994818,
+      "spec_b_composite": 0.26902,
+      "spec_b_rank": 12,
+      "no_ac_composite": 0.534753,
+      "no_ac_rank": 5
     },
     {
       "code": "27",
@@ -763,7 +905,19 @@
           "heat_days": 85,
           "warm_nights": 26
         }
-      ]
+      ],
+      "composite": 0.247364,
+      "rank": 11,
+      "rank_median": 11,
+      "rank_lo_90": 9,
+      "rank_hi_90": 15,
+      "quartile_stability": 0.962,
+      "spec_b_exposure": 0.329411,
+      "spec_b_sensitivity": 0.65921,
+      "spec_b_composite": 0.3059,
+      "spec_b_rank": 11,
+      "no_ac_composite": 0.338857,
+      "no_ac_rank": 13
     },
     {
       "code": "06",
@@ -832,7 +986,19 @@
           "heat_days": 159,
           "warm_nights": 113
         }
-      ]
+      ],
+      "composite": 0.199194,
+      "rank": 12,
+      "rank_median": 14,
+      "rank_lo_90": 9,
+      "rank_hi_90": 22,
+      "quartile_stability": 0.666,
+      "spec_b_exposure": 0.599516,
+      "spec_b_sensitivity": 0.379194,
+      "spec_b_composite": 0.331598,
+      "spec_b_rank": 9,
+      "no_ac_composite": 0.221988,
+      "no_ac_rank": 17
     },
     {
       "code": "15",
@@ -901,7 +1067,19 @@
           "heat_days": 34,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.195357,
+      "rank": 13,
+      "rank_median": 13,
+      "rank_lo_90": 6,
+      "rank_hi_90": 21,
+      "quartile_stability": 0.459,
+      "spec_b_exposure": 0.101994,
+      "spec_b_sensitivity": 0.686334,
+      "spec_b_composite": 0.237376,
+      "spec_b_rank": 15,
+      "no_ac_composite": 0.197534,
+      "no_ac_rank": 19
     },
     {
       "code": "21",
@@ -970,7 +1148,19 @@
           "heat_days": 138,
           "warm_nights": 110
         }
-      ]
+      ],
+      "composite": 0.183151,
+      "rank": 14,
+      "rank_median": 13,
+      "rank_lo_90": 5,
+      "rank_hi_90": 26,
+      "quartile_stability": 0.359,
+      "spec_b_exposure": 0.552001,
+      "spec_b_sensitivity": 0.829988,
+      "spec_b_composite": 0.210554,
+      "spec_b_rank": 18,
+      "no_ac_composite": 0.54913,
+      "no_ac_rank": 4
     },
     {
       "code": "29",
@@ -1039,7 +1229,19 @@
           "heat_days": 66,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.178365,
+      "rank": 15,
+      "rank_median": 15,
+      "rank_lo_90": 14,
+      "rank_hi_90": 18,
+      "quartile_stability": 0.737,
+      "spec_b_exposure": 0.197806,
+      "spec_b_sensitivity": 0.552474,
+      "spec_b_composite": 0.234761,
+      "spec_b_rank": 16,
+      "no_ac_composite": 0.218927,
+      "no_ac_rank": 18
     },
     {
       "code": "36",
@@ -1108,7 +1310,19 @@
           "heat_days": 124,
           "warm_nights": 40
         }
-      ]
+      ],
+      "composite": 0.156196,
+      "rank": 16,
+      "rank_median": 16,
+      "rank_lo_90": 11,
+      "rank_hi_90": 24,
+      "quartile_stability": 0.523,
+      "spec_b_exposure": 0.434065,
+      "spec_b_sensitivity": 0.593495,
+      "spec_b_composite": 0.200081,
+      "spec_b_rank": 21,
+      "no_ac_composite": 0.350092,
+      "no_ac_rank": 11
     },
     {
       "code": "33",
@@ -1177,7 +1391,19 @@
           "heat_days": 221,
           "warm_nights": 63
         }
-      ]
+      ],
+      "composite": 0.153348,
+      "rank": 17,
+      "rank_median": 18,
+      "rank_lo_90": 12,
+      "rank_hi_90": 22,
+      "quartile_stability": 0.634,
+      "spec_b_exposure": 0.599446,
+      "spec_b_sensitivity": 0.404678,
+      "spec_b_composite": 0.242623,
+      "spec_b_rank": 13,
+      "no_ac_composite": 0.247485,
+      "no_ac_rank": 16
     },
     {
       "code": "05",
@@ -1246,7 +1472,19 @@
           "heat_days": 9,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.145037,
+      "rank": 18,
+      "rank_median": 16,
+      "rank_lo_90": 6,
+      "rank_hi_90": 25,
+      "quartile_stability": 0.308,
+      "spec_b_exposure": 0.025108,
+      "spec_b_sensitivity": 0.675291,
+      "spec_b_composite": 0.177542,
+      "spec_b_rank": 23,
+      "no_ac_composite": 0.096142,
+      "no_ac_rank": 23
     },
     {
       "code": "17",
@@ -1315,7 +1553,19 @@
           "heat_days": 16,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.143684,
+      "rank": 19,
+      "rank_median": 20,
+      "rank_lo_90": 4,
+      "rank_hi_90": 24,
+      "quartile_stability": 0.599,
+      "spec_b_exposure": 0.033229,
+      "spec_b_sensitivity": 0.502822,
+      "spec_b_composite": 0.228232,
+      "spec_b_rank": 17,
+      "no_ac_composite": 0.064567,
+      "no_ac_rank": 25
     },
     {
       "code": "19",
@@ -1384,7 +1634,19 @@
           "heat_days": 193,
           "warm_nights": 152
         }
-      ]
+      ],
+      "composite": 0.141523,
+      "rank": 20,
+      "rank_median": 18,
+      "rank_lo_90": 10,
+      "rank_hi_90": 27,
+      "quartile_stability": 0.445,
+      "spec_b_exposure": 0.734909,
+      "spec_b_sensitivity": 0.471564,
+      "spec_b_composite": 0.201658,
+      "spec_b_rank": 20,
+      "no_ac_composite": 0.346102,
+      "no_ac_rank": 12
     },
     {
       "code": "25",
@@ -1453,7 +1715,19 @@
           "heat_days": 111,
           "warm_nights": 86
         }
-      ]
+      ],
+      "composite": 0.126641,
+      "rank": 21,
+      "rank_median": 20,
+      "rank_lo_90": 16,
+      "rank_hi_90": 24,
+      "quartile_stability": 0.813,
+      "spec_b_exposure": 0.489118,
+      "spec_b_sensitivity": 0.380273,
+      "spec_b_composite": 0.182905,
+      "spec_b_rank": 22,
+      "no_ac_composite": 0.248472,
+      "no_ac_rank": 15
     },
     {
       "code": "32",
@@ -1522,7 +1796,19 @@
           "heat_days": 82,
           "warm_nights": 115
         }
-      ]
+      ],
+      "composite": 0.115345,
+      "rank": 22,
+      "rank_median": 20,
+      "rank_lo_90": 17,
+      "rank_hi_90": 24,
+      "quartile_stability": 0.994,
+      "spec_b_exposure": 0.331448,
+      "spec_b_sensitivity": 0.27744,
+      "spec_b_composite": 0.209675,
+      "spec_b_rank": 19,
+      "no_ac_composite": 0.123728,
+      "no_ac_rank": 21
     },
     {
       "code": "03",
@@ -1591,7 +1877,19 @@
           "heat_days": 159,
           "warm_nights": 113
         }
-      ]
+      ],
+      "composite": 0.107643,
+      "rank": 23,
+      "rank_median": 20,
+      "rank_lo_90": 14,
+      "rank_hi_90": 27,
+      "quartile_stability": 0.545,
+      "spec_b_exposure": 0.570279,
+      "spec_b_sensitivity": 0.258576,
+      "spec_b_composite": 0.241886,
+      "spec_b_rank": 14,
+      "no_ac_composite": 0.113999,
+      "no_ac_rank": 22
     },
     {
       "code": "30",
@@ -1660,7 +1958,19 @@
           "heat_days": 70,
           "warm_nights": 212
         }
-      ]
+      ],
+      "composite": 0.082711,
+      "rank": 24,
+      "rank_median": 24,
+      "rank_lo_90": 20,
+      "rank_hi_90": 25,
+      "quartile_stability": 0.767,
+      "spec_b_exposure": 0.520748,
+      "spec_b_sensitivity": 0.106734,
+      "spec_b_composite": 0.15918,
+      "spec_b_rank": 24,
+      "no_ac_composite": 0.088303,
+      "no_ac_rank": 24
     },
     {
       "code": "31",
@@ -1729,7 +2039,19 @@
           "heat_days": 0,
           "warm_nights": 365
         }
-      ]
+      ],
+      "composite": 0.054884,
+      "rank": 25,
+      "rank_median": 25,
+      "rank_lo_90": 22,
+      "rank_hi_90": 27,
+      "quartile_stability": 0.848,
+      "spec_b_exposure": 0.5,
+      "spec_b_sensitivity": 0.049848,
+      "spec_b_composite": 0.114738,
+      "spec_b_rank": 26,
+      "no_ac_composite": 0.05223,
+      "no_ac_rank": 26
     },
     {
       "code": "14",
@@ -1798,7 +2120,19 @@
           "heat_days": 5,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.047254,
+      "rank": 26,
+      "rank_median": 26,
+      "rank_lo_90": 20,
+      "rank_hi_90": 27,
+      "quartile_stability": 0.691,
+      "spec_b_exposure": 0.025383,
+      "spec_b_sensitivity": 0.297,
+      "spec_b_composite": 0.0725,
+      "spec_b_rank": 27,
+      "no_ac_composite": 0.045688,
+      "no_ac_rank": 27
     },
     {
       "code": "02",
@@ -1867,7 +2201,19 @@
           "heat_days": 0,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.039717,
+      "rank": 27,
+      "rank_median": 26,
+      "rank_lo_90": 8,
+      "rank_hi_90": 30,
+      "quartile_stability": 0.581,
+      "spec_b_exposure": 0.000462,
+      "spec_b_sensitivity": 0.884688,
+      "spec_b_composite": 0.044852,
+      "spec_b_rank": 28,
+      "no_ac_composite": 0.016837,
+      "no_ac_rank": 28
     },
     {
       "code": "07",
@@ -1936,214 +2282,19 @@
           "heat_days": 158,
           "warm_nights": 111
         }
-      ]
-    },
-    {
-      "code": "34",
-      "name": "Puducherry",
-      "exposure": 0.142304,
-      "sensitivity": 0.0,
-      "adaptive_capacity": 0.959026,
-      "reliability": "caution",
-      "lfpr": 0.32651,
-      "outdoor_share": 0.17287,
-      "unpaid_helper_share": 0.044778,
-      "max_annual_tmax_c": 31.08,
-      "heat_trend": [
-        {
-          "year": 2015,
-          "heat_days": 147,
-          "warm_nights": 275
-        },
-        {
-          "year": 2016,
-          "heat_days": 155,
-          "warm_nights": 271
-        },
-        {
-          "year": 2017,
-          "heat_days": 143,
-          "warm_nights": 268
-        },
-        {
-          "year": 2018,
-          "heat_days": 160,
-          "warm_nights": 257
-        },
-        {
-          "year": 2019,
-          "heat_days": 154,
-          "warm_nights": 296
-        },
-        {
-          "year": 2020,
-          "heat_days": 128,
-          "warm_nights": 289
-        },
-        {
-          "year": 2021,
-          "heat_days": 132,
-          "warm_nights": 270
-        },
-        {
-          "year": 2022,
-          "heat_days": 127,
-          "warm_nights": 256
-        },
-        {
-          "year": 2023,
-          "heat_days": 164,
-          "warm_nights": 277
-        },
-        {
-          "year": 2024,
-          "heat_days": 168,
-          "warm_nights": 300
-        },
-        {
-          "year": 2025,
-          "heat_days": 151,
-          "warm_nights": 268
-        }
-      ]
-    },
-    {
-      "code": "04",
-      "name": "Chandigarh",
-      "exposure": 0.002915,
-      "sensitivity": 0.020866,
-      "adaptive_capacity": 0.990146,
-      "reliability": "caution",
-      "lfpr": 0.355962,
-      "outdoor_share": 0.0084,
-      "unpaid_helper_share": 0.055228,
-      "max_annual_tmax_c": 31.37,
-      "heat_trend": [
-        {
-          "year": 2015,
-          "heat_days": 86,
-          "warm_nights": 73
-        },
-        {
-          "year": 2016,
-          "heat_days": 117,
-          "warm_nights": 79
-        },
-        {
-          "year": 2017,
-          "heat_days": 98,
-          "warm_nights": 80
-        },
-        {
-          "year": 2018,
-          "heat_days": 80,
-          "warm_nights": 64
-        },
-        {
-          "year": 2019,
-          "heat_days": 99,
-          "warm_nights": 70
-        },
-        {
-          "year": 2020,
-          "heat_days": 109,
-          "warm_nights": 60
-        },
-        {
-          "year": 2021,
-          "heat_days": 86,
-          "warm_nights": 47
-        },
-        {
-          "year": 2022,
-          "heat_days": 92,
-          "warm_nights": 67
-        },
-        {
-          "year": 2023,
-          "heat_days": 73,
-          "warm_nights": 41
-        },
-        {
-          "year": 2024,
-          "heat_days": 110,
-          "warm_nights": 95
-        },
-        {
-          "year": 2025,
-          "heat_days": 86,
-          "warm_nights": 55
-        }
-      ]
-    },
-    {
-      "code": "11",
-      "name": "Sikkim",
-      "exposure": 0.0,
-      "sensitivity": 0.396841,
-      "adaptive_capacity": 0.948844,
-      "reliability": "reliable",
-      "lfpr": 0.667457,
-      "outdoor_share": 0.498053,
-      "unpaid_helper_share": 0.229385,
-      "max_annual_tmax_c": 18.81,
-      "heat_trend": [
-        {
-          "year": 2015,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2016,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2017,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2018,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2019,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2020,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2021,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2022,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2023,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2024,
-          "heat_days": 0,
-          "warm_nights": 0
-        },
-        {
-          "year": 2025,
-          "heat_days": 0,
-          "warm_nights": 0
-        }
-      ]
+      ],
+      "composite": 0.011067,
+      "rank": 28,
+      "rank_median": 28,
+      "rank_lo_90": 26,
+      "rank_hi_90": 31,
+      "quartile_stability": 0.98,
+      "spec_b_exposure": 0.608279,
+      "spec_b_sensitivity": 0.000468,
+      "spec_b_composite": 0.022778,
+      "spec_b_rank": 29,
+      "no_ac_composite": 0.01,
+      "no_ac_rank": 29
     },
     {
       "code": "12",
@@ -2212,7 +2363,262 @@
           "heat_days": 0,
           "warm_nights": 0
         }
-      ]
+      ],
+      "composite": 0.01,
+      "rank": 29,
+      "rank_median": 31,
+      "rank_lo_90": 30,
+      "rank_hi_90": 32,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.0,
+      "spec_b_sensitivity": 0.723236,
+      "spec_b_composite": 0.01,
+      "spec_b_rank": 30,
+      "no_ac_composite": 0.01,
+      "no_ac_rank": 29
+    },
+    {
+      "code": "04",
+      "name": "Chandigarh",
+      "exposure": 0.002915,
+      "sensitivity": 0.020866,
+      "adaptive_capacity": 0.990146,
+      "reliability": "caution",
+      "lfpr": 0.355962,
+      "outdoor_share": 0.0084,
+      "unpaid_helper_share": 0.055228,
+      "max_annual_tmax_c": 31.37,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 86,
+          "warm_nights": 73
+        },
+        {
+          "year": 2016,
+          "heat_days": 117,
+          "warm_nights": 79
+        },
+        {
+          "year": 2017,
+          "heat_days": 98,
+          "warm_nights": 80
+        },
+        {
+          "year": 2018,
+          "heat_days": 80,
+          "warm_nights": 64
+        },
+        {
+          "year": 2019,
+          "heat_days": 99,
+          "warm_nights": 70
+        },
+        {
+          "year": 2020,
+          "heat_days": 109,
+          "warm_nights": 60
+        },
+        {
+          "year": 2021,
+          "heat_days": 86,
+          "warm_nights": 47
+        },
+        {
+          "year": 2022,
+          "heat_days": 92,
+          "warm_nights": 67
+        },
+        {
+          "year": 2023,
+          "heat_days": 73,
+          "warm_nights": 41
+        },
+        {
+          "year": 2024,
+          "heat_days": 110,
+          "warm_nights": 95
+        },
+        {
+          "year": 2025,
+          "heat_days": 86,
+          "warm_nights": 55
+        }
+      ],
+      "composite": 0.01,
+      "rank": 30,
+      "rank_median": 30,
+      "rank_lo_90": 28,
+      "rank_hi_90": 31,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.347078,
+      "spec_b_sensitivity": 0.0,
+      "spec_b_composite": 0.01,
+      "spec_b_rank": 30,
+      "no_ac_composite": 0.01,
+      "no_ac_rank": 29
+    },
+    {
+      "code": "34",
+      "name": "Puducherry",
+      "exposure": 0.142304,
+      "sensitivity": 0.0,
+      "adaptive_capacity": 0.959026,
+      "reliability": "caution",
+      "lfpr": 0.32651,
+      "outdoor_share": 0.17287,
+      "unpaid_helper_share": 0.044778,
+      "max_annual_tmax_c": 31.08,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 147,
+          "warm_nights": 275
+        },
+        {
+          "year": 2016,
+          "heat_days": 155,
+          "warm_nights": 271
+        },
+        {
+          "year": 2017,
+          "heat_days": 143,
+          "warm_nights": 268
+        },
+        {
+          "year": 2018,
+          "heat_days": 160,
+          "warm_nights": 257
+        },
+        {
+          "year": 2019,
+          "heat_days": 154,
+          "warm_nights": 296
+        },
+        {
+          "year": 2020,
+          "heat_days": 128,
+          "warm_nights": 289
+        },
+        {
+          "year": 2021,
+          "heat_days": 132,
+          "warm_nights": 270
+        },
+        {
+          "year": 2022,
+          "heat_days": 127,
+          "warm_nights": 256
+        },
+        {
+          "year": 2023,
+          "heat_days": 164,
+          "warm_nights": 277
+        },
+        {
+          "year": 2024,
+          "heat_days": 168,
+          "warm_nights": 300
+        },
+        {
+          "year": 2025,
+          "heat_days": 151,
+          "warm_nights": 268
+        }
+      ],
+      "composite": 0.01,
+      "rank": 31,
+      "rank_median": 31,
+      "rank_lo_90": 30,
+      "rank_hi_90": 32,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.823183,
+      "spec_b_sensitivity": 0.076896,
+      "spec_b_composite": 0.137395,
+      "spec_b_rank": 25,
+      "no_ac_composite": 0.01,
+      "no_ac_rank": 29
+    },
+    {
+      "code": "11",
+      "name": "Sikkim",
+      "exposure": 0.0,
+      "sensitivity": 0.396841,
+      "adaptive_capacity": 0.948844,
+      "reliability": "reliable",
+      "lfpr": 0.667457,
+      "outdoor_share": 0.498053,
+      "unpaid_helper_share": 0.229385,
+      "max_annual_tmax_c": 18.81,
+      "heat_trend": [
+        {
+          "year": 2015,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2016,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2017,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2018,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2019,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2020,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2021,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2022,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2023,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2024,
+          "heat_days": 0,
+          "warm_nights": 0
+        },
+        {
+          "year": 2025,
+          "heat_days": 0,
+          "warm_nights": 0
+        }
+      ],
+      "composite": 0.01,
+      "rank": 32,
+      "rank_median": 31,
+      "rank_lo_90": 30,
+      "rank_hi_90": 32,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.0,
+      "spec_b_sensitivity": 0.495661,
+      "spec_b_composite": 0.01,
+      "spec_b_rank": 30,
+      "no_ac_composite": 0.01,
+      "no_ac_rank": 29
     },
     {
       "code": "16",
@@ -2281,8 +2687,213 @@
           "heat_days": 190,
           "warm_nights": 113
         }
-      ]
+      ],
+      "composite": 0.01,
+      "rank": 33,
+      "rank_median": 31,
+      "rank_lo_90": 30,
+      "rank_hi_90": 32,
+      "quartile_stability": 1.0,
+      "spec_b_exposure": 0.620248,
+      "spec_b_sensitivity": 0.637131,
+      "spec_b_composite": 0.01,
+      "spec_b_rank": 30,
+      "no_ac_composite": 0.425123,
+      "no_ac_rank": 8
     }
   ],
-  "claims": []
+  "claims": [
+    {
+      "claim_id": "C001",
+      "text": "Female LFPR 15+ usual status 2025",
+      "value": "40.0%",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-09",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C002",
+      "text": "Rural female LFPR 15+ usual status 2025",
+      "value": "45.9%",
+      "source_url": "(as C001)",
+      "primary_opened": "no",
+      "verified_on": "2026-11-10",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C003",
+      "text": "Female WPR 15+ usual status 2025",
+      "value": "38.8%",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C004",
+      "text": "Rural female WPR 15+ usual status 2025",
+      "value": "44.9%",
+      "source_url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C005",
+      "text": "Urban female LFPR 15+ usual status 2025",
+      "value": "27.7%",
+      "source_url": "(as C001; read from chart)",
+      "primary_opened": "no",
+      "verified_on": "2026-11-10",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C006",
+      "text": "Rural female LFPR CWS Sept 2026",
+      "value": "38.9%",
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "brief"
+    },
+    {
+      "claim_id": "C007",
+      "text": "Unpaid domestic work minutes/day women vs men (age 6+) TUS 2024",
+      "value": "289 vs 88",
+      "source_url": "https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "index"
+    },
+    {
+      "claim_id": "C008",
+      "text": "Female LFPR 15+ usual status 2019-20 baseline",
+      "value": "30.0%",
+      "source_url": "https://www.mospi.gov.in/",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "brief"
+    },
+    {
+      "claim_id": "C009",
+      "text": "Rural female LFPR 15+ usual status 2019-20 baseline",
+      "value": "33.0%",
+      "source_url": "https://www.mospi.gov.in/",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "brief"
+    },
+    {
+      "claim_id": "C010",
+      "text": "PLFS quarterly person records",
+      "value": "1,696,741",
+      "source_url": "",
+      "primary_opened": "no",
+      "verified_on": "2026-11-25",
+      "status": "retired",
+      "used_in": "readme"
+    },
+    {
+      "claim_id": "C011",
+      "text": "Share of women / men in unpaid domestic work (age 6+) TUS 2024",
+      "value": "81.5% / 27.1%",
+      "source_url": "https://mospi.gov.in/sites/default/files/press_release/PR_TUS_25022025.pdf",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "brief"
+    },
+    {
+      "claim_id": "C012",
+      "text": "No gender indicator links extreme heat to women's economic participation (50+ indicators)",
+      "value": "single source",
+      "source_url": "https://enewsroom.in/climate-crisis-impact-on-womens-work-in-india/",
+      "primary_opened": "no",
+      "verified_on": "2026-11-25",
+      "status": "retired",
+      "used_in": "brief"
+    },
+    {
+      "claim_id": "C013",
+      "text": "Labour hours lost to heat in India 2024 (Lancet Countdown)",
+      "value": "247 bn",
+      "source_url": "https://www.lancetcountdown.org/",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C014",
+      "text": "Ahmedabad informal women wage loss on heat",
+      "value": "~7% annual wages",
+      "source_url": "",
+      "primary_opened": "no",
+      "verified_on": "",
+      "status": "unverified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C015",
+      "text": "Tamil Nadu hours lost winter -> summer",
+      "value": "3.8 -> 5.8",
+      "source_url": "",
+      "primary_opened": "no",
+      "verified_on": "",
+      "status": "unverified",
+      "used_in": "validation"
+    },
+    {
+      "claim_id": "C016",
+      "text": "Women's share of MGNREGA person-days 2024-25",
+      "value": "58.15%",
+      "source_url": "https://pib.gov.in/",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "index"
+    },
+    {
+      "claim_id": "C017",
+      "text": "All-India peak demand 21 May 2026",
+      "value": "270.82 GW",
+      "source_url": "https://grid-india.in/",
+      "primary_opened": "yes",
+      "verified_on": "2026-11-25",
+      "status": "verified",
+      "used_in": "brief"
+    }
+  ],
+  "grid_analysis": {
+    "status": "requires_local_raw_data",
+    "note": "Daily Grid-India and monthly CEA demand-temperature hinge models run via tools.build_grid_analysis when local raw power data is present.",
+    "cea_reconciliation": {
+      "eligible_region_months": 20,
+      "within_2pct": 17,
+      "period": "Jan-Apr 2025",
+      "missing_grid_india_dates_2025": 19,
+      "state_vs_region_spearman": 0.142
+    },
+    "models": []
+  },
+  "mgnrega_seasonality": {
+    "status": "requires_local_raw_data",
+    "note": "MGNREGA FY 2025-26 peak-heat seasonality runs via tools.build_mgnrega_seasonality when local MGNREGA and NASA POWER databases are present.",
+    "coverage": {
+      "states": 30,
+      "districts": 555,
+      "fin_year": "2025-26"
+    },
+    "summary": null
+  }
 }

@@ -24,8 +24,3 @@ make transpile-check   # compiled SQL must transpile DuckDB -> Snowflake; bans n
   pre-commit hook refuses microdata file names.
 - Every figure in the brief must trace to `docs/claims_register.csv` with status `verified`.
 - All findings are descriptive (correlation, not causation).
-
-## Status
-Week 0 core done and tested on synthetic data: weights, usual-status/CWS classification,
-survey-weighted estimates with SEs and suppression flags, heat-index macro. See
-`docs/adr/0001-phase0-spikes.md` for the open feasibility checks.

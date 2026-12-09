@@ -87,9 +87,9 @@ export default function GridThresholdChart({
               <span>Daily report dates absent from local archive</span>
             </div>
             <div className="grid-recon-stat">
-              <small>State anticipated vs. regional actual</small>
+              <small>Provisional state-mirror vs. regional actual</small>
               <strong>ρ = {recon.state_vs_region_spearman.toFixed(3)}</strong>
-              <span>Spearman rank correlation across matched states</span>
+              <span>Spearman correlation; state-series basis is unverified</span>
             </div>
           </div>
         )}

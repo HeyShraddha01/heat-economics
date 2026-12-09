@@ -1,12 +1,12 @@
 {
-  "generated_on": "2026-11-24",
+  "generated_on": "2026-11-30",
   "districts": {
     "TAMILNADU:RAMANATHAPURAM": {
       "district": "Ramanathapuram",
       "state": "Tamil Nadu",
       "exposure": 0.7441236871186113,
-      "sensitivity": 0.6222009357130018,
-      "lfpr": 0.4459741556770881,
+      "sensitivity": 0.6222009357130015,
+      "lfpr": 0.4459741556770879,
       "heat_days": 214.9090909090909,
       "warm_nights": 251.27272727272728
     },
@@ -14,17 +14,17 @@
       "district": "Jalaun",
       "state": "Uttar Pradesh",
       "exposure": 0.6631001212066945,
-      "sensitivity": 0.8190874994183218,
-      "lfpr": 0.5508187558160204,
+      "sensitivity": 0.8190874994183216,
+      "lfpr": 0.5508187558160207,
       "heat_days": 172.54545454545453,
       "warm_nights": 142.45454545454547
     },
     "ODISHA:SUBARNAPUR": {
       "district": "Subarnapur",
       "state": "Odisha",
-      "exposure": 0.4996308258843844,
-      "sensitivity": 0.8767092243997172,
-      "lfpr": 0.4691563926545225,
+      "exposure": 0.4996308258843842,
+      "sensitivity": 0.876709224399717,
+      "lfpr": 0.4691563926545227,
       "heat_days": 165.72727272727272,
       "warm_nights": 99.27272727272727
     },
@@ -32,17 +32,17 @@
       "district": "Jhansi",
       "state": "Uttar Pradesh",
       "exposure": 0.4981336399231902,
-      "sensitivity": 0.995699756795058,
-      "lfpr": 0.3311469761707773,
+      "sensitivity": 0.9956997567950577,
+      "lfpr": 0.3311469761707772,
       "heat_days": 165.36363636363637,
       "warm_nights": 130.0
     },
     "UTTARPRADESH:BARABANKI": {
       "district": "Bara Banki",
       "state": "Uttar Pradesh",
-      "exposure": 0.6021730166672966,
-      "sensitivity": 0.7874125456483306,
-      "lfpr": 0.4925820649379422,
+      "exposure": 0.6021730166672965,
+      "sensitivity": 0.7874125456483304,
+      "lfpr": 0.4925820649379423,
       "heat_days": 169.27272727272728,
       "warm_nights": 138.54545454545453
     },
@@ -50,7 +50,7 @@
       "district": "Kasganj",
       "state": "Uttar Pradesh",
       "exposure": 0.5768923778318962,
-      "sensitivity": 0.8029423556551121,
+      "sensitivity": 0.8029423556551119,
       "lfpr": 0.40487153626394423,
       "heat_days": 163.45454545454547,
       "warm_nights": 130.45454545454547
@@ -58,8 +58,8 @@
     "MADHYAPRADESH:PANNA": {
       "district": "Panna",
       "state": "Madhya Pradesh",
-      "exposure": 0.4758142812262681,
-      "sensitivity": 0.8525192664814562,
+      "exposure": 0.4758142812262683,
+      "sensitivity": 0.8525192664814564,
       "lfpr": 0.5153555548767444,
       "heat_days": 129.63636363636363,
       "warm_nights": 89.36363636363636
@@ -68,26 +68,26 @@
       "district": "Bargarh",
       "state": "Odisha",
       "exposure": 0.3983011652246079,
-      "sensitivity": 0.919984695857789,
-      "lfpr": 0.5875079501720935,
+      "sensitivity": 0.9199846958577886,
+      "lfpr": 0.5875079501720937,
       "heat_days": 149.36363636363637,
       "warm_nights": 89.27272727272727
     },
     "BIHAR:SARAN": {
       "district": "Saran",
       "state": "Bihar",
-      "exposure": 0.696934463613904,
-      "sensitivity": 0.6628325329886557,
-      "lfpr": 0.15411359812201025,
+      "exposure": 0.6969344636139041,
+      "sensitivity": 0.6628325329886556,
+      "lfpr": 0.1541135981220102,
       "heat_days": 184.72727272727272,
       "warm_nights": 155.63636363636363
     },
     "ODISHA:BALANGIR": {
       "district": "Balangir",
       "state": "Odisha",
-      "exposure": 0.42882054900050093,
-      "sensitivity": 0.8369398473343229,
-      "lfpr": 0.5727699925686377,
+      "exposure": 0.4288205490005008,
+      "sensitivity": 0.8369398473343226,
+      "lfpr": 0.5727699925686378,
       "heat_days": 152.27272727272728,
       "warm_nights": 80.0
     },
@@ -95,25 +95,25 @@
       "district": "Surendranagar",
       "state": "Gujarat",
       "exposure": 0.576771397787834,
-      "sensitivity": 0.6861416797927198,
-      "lfpr": 0.46764556932600876,
+      "sensitivity": 0.6861416797927197,
+      "lfpr": 0.4676455693260087,
       "heat_days": 209.45454545454547,
       "warm_nights": 111.0909090909091
     },
     "KARNATAKA:RAICHUR": {
       "district": "Raichur",
       "state": "Karnataka",
-      "exposure": 0.4372713029176982,
-      "sensitivity": 0.8659702050669339,
-      "lfpr": 0.561655858310245,
+      "exposure": 0.4372713029176983,
+      "sensitivity": 0.865970205066934,
+      "lfpr": 0.5616558583102449,
       "heat_days": 161.54545454545453,
       "warm_nights": 51.54545454545455
     },
     "MAHARASHTRA:DHULE": {
       "district": "Dhule",
       "state": "Maharashtra",
-      "exposure": 0.4033949079223284,
-      "sensitivity": 0.9435970778935022,
+      "exposure": 0.4033949079223283,
+      "sensitivity": 0.9435970778935017,
       "lfpr": 0.4511852842291257,
       "heat_days": 147.36363636363637,
       "warm_nights": 54.45454545454545
@@ -122,7 +122,7 @@
       "district": "Ganjam",
       "state": "Odisha",
       "exposure": 0.580868558718266,
-      "sensitivity": 0.5966185101127487,
+      "sensitivity": 0.5966185101127482,
       "lfpr": 0.4061569610519303,
       "heat_days": 134.0909090909091,
       "warm_nights": 173.8181818181818
@@ -130,26 +130,26 @@
     "UTTARPRADESH:AYODHYA": {
       "district": "Ayodhya",
       "state": "Uttar Pradesh",
-      "exposure": 0.6214489774215618,
-      "sensitivity": 0.6754334257663029,
-      "lfpr": 0.4135834456139762,
+      "exposure": 0.621448977421562,
+      "sensitivity": 0.6754334257663025,
+      "lfpr": 0.41358344561397625,
       "heat_days": 169.45454545454547,
       "warm_nights": 141.27272727272728
     },
     "MADHYAPRADESH:RAJGARH": {
       "district": "Rajgarh",
       "state": "Madhya Pradesh",
-      "exposure": 0.3647693898019497,
+      "exposure": 0.36476938980194973,
       "sensitivity": 1.0,
-      "lfpr": 0.5627812081713366,
+      "lfpr": 0.5627812081713365,
       "heat_days": 114.27272727272727,
       "warm_nights": 65.81818181818181
     },
     "CHHATTISGARH:MUNGELI": {
       "district": "Mungeli",
       "state": "Chhattisgarh",
-      "exposure": 0.42811327537787963,
-      "sensitivity": 0.7827516946904785,
+      "exposure": 0.4281132753778797,
+      "sensitivity": 0.7827516946904782,
       "lfpr": 0.5979464292639441,
       "heat_days": 126.45454545454545,
       "warm_nights": 74.9090909090909
@@ -157,8 +157,8 @@
     "WESTBENGAL:PASCHIMMEDINIPUR": {
       "district": "Paschim Medinipur",
       "state": "West Bengal",
-      "exposure": 0.6589331947528121,
-      "sensitivity": 0.494969821759407,
+      "exposure": 0.6589331947528122,
+      "sensitivity": 0.4949698217594069,
       "lfpr": 0.4176031352791239,
       "heat_days": 198.0909090909091,
       "warm_nights": 159.72727272727272
@@ -168,15 +168,15 @@
       "state": "Rajasthan",
       "exposure": 0.43856621117044814,
       "sensitivity": 1.0,
-      "lfpr": 0.6617141991658038,
+      "lfpr": 0.6617141991658039,
       "heat_days": 129.9090909090909,
       "warm_nights": 72.36363636363636
     },
     "UTTARPRADESH:ETAH": {
       "district": "Etah",
       "state": "Uttar Pradesh",
-      "exposure": 0.6321201126207772,
-      "sensitivity": 0.6200013128977683,
+      "exposure": 0.6321201126207773,
+      "sensitivity": 0.6200013128977685,
       "lfpr": 0.37472348465890076,
       "heat_days": 166.0909090909091,
       "warm_nights": 134.8181818181818
@@ -185,7 +185,7 @@
       "district": "Gopalganj",
       "state": "Bihar",
       "exposure": 0.6301044733951872,
-      "sensitivity": 0.6266410176954323,
+      "sensitivity": 0.6266410176954322,
       "lfpr": 0.26303780540776367,
       "heat_days": 177.0909090909091,
       "warm_nights": 146.1818181818182
@@ -193,8 +193,8 @@
     "UTTARPRADESH:AZAMGARH": {
       "district": "Azamgarh",
       "state": "Uttar Pradesh",
-      "exposure": 0.6830882209860443,
-      "sensitivity": 0.5599583728917173,
+      "exposure": 0.6830882209860442,
+      "sensitivity": 0.5599583728917172,
       "lfpr": 0.38793065768015467,
       "heat_days": 176.54545454545453,
       "warm_nights": 150.1818181818182
@@ -202,9 +202,9 @@
     "MADHYAPRADESH:NEEMUCH": {
       "district": "Neemuch",
       "state": "Madhya Pradesh",
-      "exposure": 0.3499930518773899,
-      "sensitivity": 0.9588847870423679,
-      "lfpr": 0.5095736710775247,
+      "exposure": 0.3499930518773898,
+      "sensitivity": 0.9588847870423675,
+      "lfpr": 0.5095736710775246,
       "heat_days": 101.54545454545455,
       "warm_nights": 67.0909090909091
     },
@@ -212,7 +212,7 @@
       "district": "Amreli",
       "state": "Gujarat",
       "exposure": 0.5261607079999144,
-      "sensitivity": 0.6551165860228542,
+      "sensitivity": 0.655116586022854,
       "lfpr": 0.47167154999570865,
       "heat_days": 185.72727272727272,
       "warm_nights": 94.9090909090909
@@ -220,9 +220,9 @@
     "MADHYAPRADESH:BARWANI": {
       "district": "Barwani",
       "state": "Madhya Pradesh",
-      "exposure": 0.4145554880499922,
-      "sensitivity": 0.8088102432336769,
-      "lfpr": 0.6384131108137724,
+      "exposure": 0.41455548804999226,
+      "sensitivity": 0.8088102432336767,
+      "lfpr": 0.6384131108137723,
       "heat_days": 139.1818181818182,
       "warm_nights": 60.18181818181818
     },
@@ -230,17 +230,17 @@
       "district": "Siddharthnagar",
       "state": "Uttar Pradesh",
       "exposure": 0.598956811818177,
-      "sensitivity": 0.6290941044353728,
-      "lfpr": 0.3691909220275836,
+      "sensitivity": 0.6290941044353724,
+      "lfpr": 0.3691909220275835,
       "heat_days": 160.0909090909091,
       "warm_nights": 132.1818181818182
     },
     "BIHAR:MUZAFFARPUR": {
       "district": "Muzaffarpur",
       "state": "Bihar",
-      "exposure": 0.592767328937594,
-      "sensitivity": 0.654183074987222,
-      "lfpr": 0.16938692631985403,
+      "exposure": 0.5927673289375941,
+      "sensitivity": 0.6541830749872217,
+      "lfpr": 0.16938692631985405,
       "heat_days": 183.36363636363637,
       "warm_nights": 151.45454545454547
     },
@@ -248,7 +248,7 @@
       "district": "Jaunpur",
       "state": "Uttar Pradesh",
       "exposure": 0.6857309426768464,
-      "sensitivity": 0.5444040948903949,
+      "sensitivity": 0.5444040948903943,
       "lfpr": 0.2708618050035409,
       "heat_days": 178.8181818181818,
       "warm_nights": 149.45454545454547
@@ -257,7 +257,7 @@
       "district": "Basti",
       "state": "Uttar Pradesh",
       "exposure": 0.6486440791291944,
-      "sensitivity": 0.574053593822759,
+      "sensitivity": 0.5740535938227589,
       "lfpr": 0.40358976206296726,
       "heat_days": 172.0909090909091,
       "warm_nights": 141.1818181818182
@@ -265,8 +265,8 @@
     "RAJASTHAN:NAGAUR": {
       "district": "Nagaur",
       "state": "Rajasthan",
-      "exposure": 0.5771250826692917,
-      "sensitivity": 0.7142801218899446,
+      "exposure": 0.5771250826692916,
+      "sensitivity": 0.7142801218899442,
       "lfpr": 0.5570243443925476,
       "heat_days": 153.45454545454547,
       "warm_nights": 110.0909090909091
@@ -276,25 +276,25 @@
       "state": "Uttar Pradesh",
       "exposure": 0.6677845968133095,
       "sensitivity": 0.5487817888954953,
-      "lfpr": 0.46742801784121707,
+      "lfpr": 0.467428017841217,
       "heat_days": 174.45454545454547,
       "warm_nights": 142.36363636363637
     },
     "MAHARASHTRA:NANDED": {
       "district": "Nanded",
       "state": "Maharashtra",
-      "exposure": 0.37326256716998824,
-      "sensitivity": 0.8589668036580057,
-      "lfpr": 0.439132853562263,
+      "exposure": 0.3732625671699882,
+      "sensitivity": 0.8589668036580054,
+      "lfpr": 0.4391328535622633,
       "heat_days": 127.45454545454545,
       "warm_nights": 63.0
     },
     "BIHAR:SIWAN": {
       "district": "Siwan",
       "state": "Bihar",
-      "exposure": 0.614159746639754,
-      "sensitivity": 0.6121208573705982,
-      "lfpr": 0.2469936770403854,
+      "exposure": 0.6141597466397539,
+      "sensitivity": 0.6121208573705977,
+      "lfpr": 0.2469936770403855,
       "heat_days": 182.1818181818182,
       "warm_nights": 153.36363636363637
     },
@@ -311,7 +311,7 @@
       "district": "Datia",
       "state": "Madhya Pradesh",
       "exposure": 0.623002532584104,
-      "sensitivity": 0.4976801176698537,
+      "sensitivity": 0.49768011766985343,
       "lfpr": 0.4379599500723654,
       "heat_days": 165.8181818181818,
       "warm_nights": 131.27272727272728
@@ -320,8 +320,8 @@
       "district": "Parbhani",
       "state": "Maharashtra",
       "exposure": 0.32529256643284093,
-      "sensitivity": 0.9416987083220627,
-      "lfpr": 0.49967315735601786,
+      "sensitivity": 0.9416987083220625,
+      "lfpr": 0.49967315735601775,
       "heat_days": 119.72727272727273,
       "warm_nights": 56.0
     },
@@ -330,16 +330,16 @@
       "state": "Bihar",
       "exposure": 0.5591195938998501,
       "sensitivity": 0.6363574902830017,
-      "lfpr": 0.23000546633749533,
+      "lfpr": 0.23000546633749527,
       "heat_days": 185.54545454545453,
       "warm_nights": 155.0909090909091
     },
     "RAJASTHAN:SIROHI": {
       "district": "Sirohi",
       "state": "Rajasthan",
-      "exposure": 0.423456380700562,
-      "sensitivity": 0.9068191951424325,
-      "lfpr": 0.4782803232953909,
+      "exposure": 0.4234563807005621,
+      "sensitivity": 0.9068191951424319,
+      "lfpr": 0.478280323295391,
       "heat_days": 135.1818181818182,
       "warm_nights": 75.36363636363636
     },
@@ -347,7 +347,7 @@
       "district": "Balod",
       "state": "Chhattisgarh",
       "exposure": 0.3339693836683309,
-      "sensitivity": 0.8501782913552132,
+      "sensitivity": 0.8501782913552128,
       "lfpr": 0.6167161058593021,
       "heat_days": 104.9090909090909,
       "warm_nights": 66.0909090909091
@@ -355,17 +355,17 @@
     "CHHATTISGARH:UTTARBASTARKANKER": {
       "district": "Uttar Bastar Kanker",
       "state": "Chhattisgarh",
-      "exposure": 0.29895108914401447,
-      "sensitivity": 0.9496620304242722,
-      "lfpr": 0.7358270391111312,
+      "exposure": 0.2989510891440146,
+      "sensitivity": 0.9496620304242724,
+      "lfpr": 0.735827039111131,
       "heat_days": 91.72727272727273,
       "warm_nights": 55.45454545454545
     },
     "MADHYAPRADESH:BHIND": {
       "district": "Bhind",
       "state": "Madhya Pradesh",
-      "exposure": 0.6264072564045173,
-      "sensitivity": 0.47467702750618446,
+      "exposure": 0.6264072564045174,
+      "sensitivity": 0.47467702750618423,
       "lfpr": 0.2943411397993394,
       "heat_days": 169.8181818181818,
       "warm_nights": 137.9090909090909
@@ -375,15 +375,15 @@
       "state": "Rajasthan",
       "exposure": 0.37334682202489977,
       "sensitivity": 1.0,
-      "lfpr": 0.6426895358095542,
+      "lfpr": 0.642689535809554,
       "heat_days": 115.72727272727273,
       "warm_nights": 70.0909090909091
     },
     "BIHAR:PURBACHAMPARAN": {
       "district": "Purba Champaran",
       "state": "Bihar",
-      "exposure": 0.5315234294581066,
-      "sensitivity": 0.649516391050282,
+      "exposure": 0.5315234294581065,
+      "sensitivity": 0.6495163910502818,
       "lfpr": 0.23376814296440207,
       "heat_days": 169.9090909090909,
       "warm_nights": 141.1818181818182
@@ -391,7 +391,7 @@
     "MADHYAPRADESH:DHAR": {
       "district": "Dhar",
       "state": "Madhya Pradesh",
-      "exposure": 0.32324597681923123,
+      "exposure": 0.3232459768192313,
       "sensitivity": 0.9027699179330454,
       "lfpr": 0.5960975257149788,
       "heat_days": 111.72727272727273,
@@ -400,7 +400,7 @@
     "ODISHA:KALAHANDI": {
       "district": "Kalahandi",
       "state": "Odisha",
-      "exposure": 0.3074412967075739,
+      "exposure": 0.307441296707574,
       "sensitivity": 0.8696080088179156,
       "lfpr": 0.6745322677333259,
       "heat_days": 107.0,
@@ -410,7 +410,7 @@
       "district": "Bundi",
       "state": "Rajasthan",
       "exposure": 0.5412883331487929,
-      "sensitivity": 0.6771135969787022,
+      "sensitivity": 0.6771135969787021,
       "lfpr": 0.5420632305633394,
       "heat_days": 155.54545454545453,
       "warm_nights": 103.18181818181819
@@ -419,8 +419,8 @@
       "district": "Porbandar",
       "state": "Gujarat",
       "exposure": 0.5147759552014041,
-      "sensitivity": 0.576146540626585,
-      "lfpr": 0.3618496179097357,
+      "sensitivity": 0.5761465406265847,
+      "lfpr": 0.3618496179097356,
       "heat_days": 114.63636363636364,
       "warm_nights": 172.0
     },
@@ -428,8 +428,8 @@
       "district": "Khargone (West Nimar)",
       "state": "Madhya Pradesh",
       "exposure": 0.39122788693259275,
-      "sensitivity": 0.732295339675504,
-      "lfpr": 0.47889150304673367,
+      "sensitivity": 0.7322953396755039,
+      "lfpr": 0.4788915030467337,
       "heat_days": 126.36363636363636,
       "warm_nights": 62.27272727272727
     },
@@ -437,7 +437,7 @@
       "district": "Nalgonda",
       "state": "Telangana",
       "exposure": 0.45161221204461055,
-      "sensitivity": 0.5898602683379228,
+      "sensitivity": 0.5898602683379227,
       "lfpr": 0.5219642349224569,
       "heat_days": 197.63636363636363,
       "warm_nights": 80.9090909090909
@@ -446,8 +446,8 @@
       "district": "Singrauli",
       "state": "Madhya Pradesh",
       "exposure": 0.38303593118266205,
-      "sensitivity": 0.7416739180909234,
-      "lfpr": 0.4537353183367046,
+      "sensitivity": 0.7416739180909232,
+      "lfpr": 0.4537353183367045,
       "heat_days": 113.54545454545455,
       "warm_nights": 78.27272727272727
     },
@@ -455,34 +455,34 @@
       "district": "Hathras",
       "state": "Uttar Pradesh",
       "exposure": 0.5996433497065357,
-      "sensitivity": 0.5327552242742182,
-      "lfpr": 0.2756739075362445,
+      "sensitivity": 0.532755224274218,
+      "lfpr": 0.27567390753624454,
       "heat_days": 165.9090909090909,
       "warm_nights": 134.0
     },
     "BIHAR:SITAMARHI": {
       "district": "Sitamarhi",
       "state": "Bihar",
-      "exposure": 0.5820928598863517,
-      "sensitivity": 0.5657788788694935,
-      "lfpr": 0.15818581536036364,
+      "exposure": 0.5820928598863516,
+      "sensitivity": 0.5657788788694932,
+      "lfpr": 0.1581858153603636,
       "heat_days": 169.36363636363637,
       "warm_nights": 142.36363636363637
     },
     "CHHATTISGARH:DHAMTARI": {
       "district": "Dhamtari",
       "state": "Chhattisgarh",
-      "exposure": 0.3306176946450027,
-      "sensitivity": 0.8028879730754526,
-      "lfpr": 0.6128605712549315,
+      "exposure": 0.3306176946450026,
+      "sensitivity": 0.8028879730754522,
+      "lfpr": 0.6128605712549318,
       "heat_days": 102.54545454545455,
       "warm_nights": 63.63636363636363
     },
     "CHHATTISGARH:BALODABAZARBHATAPARA": {
       "district": "Balodabazar-Bhatapara",
       "state": "Chhattisgarh",
-      "exposure": 0.4295114606291927,
-      "sensitivity": 0.6168557414557825,
+      "exposure": 0.42951146062919265,
+      "sensitivity": 0.6168557414557823,
       "lfpr": 0.6037190832084839,
       "heat_days": 139.45454545454547,
       "warm_nights": 77.81818181818181
@@ -490,17 +490,17 @@
     "ODISHA:BHADRAK": {
       "district": "Bhadrak",
       "state": "Odisha",
-      "exposure": 0.6139611694390738,
+      "exposure": 0.613961169439074,
       "sensitivity": 0.41895210613474754,
-      "lfpr": 0.26952819703290876,
+      "lfpr": 0.26952819703290865,
       "heat_days": 178.9090909090909,
       "warm_nights": 184.9090909090909
     },
     "TELANGANA:VIKARABAD": {
       "district": "Vikarabad",
       "state": "Telangana",
-      "exposure": 0.3006425351685967,
-      "sensitivity": 0.85398018654151,
+      "exposure": 0.3006425351685966,
+      "sensitivity": 0.8539801865415093,
       "lfpr": 0.5905534601017681,
       "heat_days": 104.81818181818181,
       "warm_nights": 43.81818181818182
@@ -510,15 +510,15 @@
       "state": "Chhattisgarh",
       "exposure": 0.3440892739778679,
       "sensitivity": 0.7554974892555194,
-      "lfpr": 0.7007553554040168,
+      "lfpr": 0.7007553554040166,
       "heat_days": 115.45454545454545,
       "warm_nights": 67.0
     },
     "MADHYAPRADESH:SEHORE": {
       "district": "Sehore",
       "state": "Madhya Pradesh",
-      "exposure": 0.3012983924708057,
-      "sensitivity": 0.9113104742827721,
+      "exposure": 0.30129839247080564,
+      "sensitivity": 0.9113104742827718,
       "lfpr": 0.3781737678417965,
       "heat_days": 99.36363636363636,
       "warm_nights": 59.63636363636363
@@ -526,8 +526,8 @@
     "RAJASTHAN:BHILWARA": {
       "district": "Bhilwara",
       "state": "Rajasthan",
-      "exposure": 0.40945338328241854,
-      "sensitivity": 0.8380675536207872,
+      "exposure": 0.4094533832824186,
+      "sensitivity": 0.838067553620787,
       "lfpr": 0.5990823380732664,
       "heat_days": 128.63636363636363,
       "warm_nights": 77.81818181818181
@@ -535,8 +535,8 @@
     "MADHYAPRADESH:SHAJAPUR": {
       "district": "Shajapur",
       "state": "Madhya Pradesh",
-      "exposure": 0.3173290434143544,
-      "sensitivity": 0.8316078564644003,
+      "exposure": 0.31732904341435453,
+      "sensitivity": 0.8316078564643999,
       "lfpr": 0.5320166700184722,
       "heat_days": 99.0,
       "warm_nights": 58.90909090909091
@@ -544,36 +544,36 @@
     "MADHYAPRADESH:SATNA": {
       "district": "Satna",
       "state": "Madhya Pradesh",
-      "exposure": 0.4326778964354593,
-      "sensitivity": 0.6074106053127246,
-      "lfpr": 0.37907138752539127,
+      "exposure": 0.4326778964354594,
+      "sensitivity": 0.6074106053127247,
+      "lfpr": 0.37907138752539116,
       "heat_days": 133.36363636363637,
       "warm_nights": 91.0
     },
     "CHHATTISGARH:KORBA": {
       "district": "Korba",
       "state": "Chhattisgarh",
-      "exposure": 0.30127982918438906,
-      "sensitivity": 0.8067045732347915,
-      "lfpr": 0.45515314441301685,
+      "exposure": 0.301279829184389,
+      "sensitivity": 0.8067045732347913,
+      "lfpr": 0.4551531444130168,
       "heat_days": 113.81818181818181,
       "warm_nights": 64.0
     },
     "RAJASTHAN:DHOLPUR": {
       "district": "Dholpur",
       "state": "Rajasthan",
-      "exposure": 0.6350558648937917,
-      "sensitivity": 0.5124897098095775,
-      "lfpr": 0.5814673405250432,
+      "exposure": 0.6350558648937916,
+      "sensitivity": 0.5124897098095773,
+      "lfpr": 0.5814673405250435,
       "heat_days": 167.1818181818182,
       "warm_nights": 132.45454545454547
     },
     "MADHYAPRADESH:KHANDWAEASTNIMAR": {
       "district": "Khandwa (East Nimar)",
       "state": "Madhya Pradesh",
-      "exposure": 0.3689983711628707,
-      "sensitivity": 0.6912024105609682,
-      "lfpr": 0.49509997492619284,
+      "exposure": 0.36899837116287076,
+      "sensitivity": 0.691202410560968,
+      "lfpr": 0.4950999749261929,
       "heat_days": 119.45454545454545,
       "warm_nights": 65.72727272727273
     },
@@ -581,7 +581,7 @@
       "district": "Mahasamund",
       "state": "Chhattisgarh",
       "exposure": 0.378152758752665,
-      "sensitivity": 0.6348471674480679,
+      "sensitivity": 0.6348471674480678,
       "lfpr": 0.6061016387699614,
       "heat_days": 129.45454545454547,
       "warm_nights": 73.18181818181819
@@ -589,9 +589,9 @@
     "UTTARPRADESH:AMBEDKARNAGAR": {
       "district": "Ambedkar Nagar",
       "state": "Uttar Pradesh",
-      "exposure": 0.6649576652525591,
-      "sensitivity": 0.43043171811571246,
-      "lfpr": 0.4150631304700542,
+      "exposure": 0.6649576652525592,
+      "sensitivity": 0.4304317181157123,
+      "lfpr": 0.41506313047005416,
       "heat_days": 173.45454545454547,
       "warm_nights": 145.0909090909091
     },
@@ -599,7 +599,7 @@
       "district": "Samastipur",
       "state": "Bihar",
       "exposure": 0.5671647853211891,
-      "sensitivity": 0.5132634399672695,
+      "sensitivity": 0.5132634399672694,
       "lfpr": 0.20189262469245706,
       "heat_days": 185.1818181818182,
       "warm_nights": 153.0
@@ -607,17 +607,17 @@
     "MADHYAPRADESH:MANDLA": {
       "district": "Mandla",
       "state": "Madhya Pradesh",
-      "exposure": 0.24926691398268125,
-      "sensitivity": 0.9920987672067046,
-      "lfpr": 0.6542801303367004,
+      "exposure": 0.24926691398268128,
+      "sensitivity": 0.9920987672067051,
+      "lfpr": 0.6542801303367001,
       "heat_days": 75.18181818181819,
       "warm_nights": 41.27272727272727
     },
     "RAJASTHAN:JHALAWAR": {
       "district": "Jhalawar",
       "state": "Rajasthan",
-      "exposure": 0.4713231058858177,
-      "sensitivity": 0.660966773235273,
+      "exposure": 0.47132310588581766,
+      "sensitivity": 0.6609667732352728,
       "lfpr": 0.6604964057989547,
       "heat_days": 135.0909090909091,
       "warm_nights": 80.63636363636364
@@ -626,8 +626,8 @@
       "district": "Alwar",
       "state": "Rajasthan",
       "exposure": 0.5765673807067395,
-      "sensitivity": 0.532427425343767,
-      "lfpr": 0.4715057770210403,
+      "sensitivity": 0.5324274253437667,
+      "lfpr": 0.47150577702104035,
       "heat_days": 159.63636363636363,
       "warm_nights": 119.0909090909091
     },
@@ -635,7 +635,7 @@
       "district": "Ratlam",
       "state": "Madhya Pradesh",
       "exposure": 0.29017855980451107,
-      "sensitivity": 0.8321096923341472,
+      "sensitivity": 0.8321096923341469,
       "lfpr": 0.5352451974920344,
       "heat_days": 94.63636363636364,
       "warm_nights": 48.72727272727273
@@ -643,18 +643,18 @@
     "RAJASTHAN:SAWAIMADHOPUR": {
       "district": "Sawai Madhopur",
       "state": "Rajasthan",
-      "exposure": 0.5858817789379137,
-      "sensitivity": 0.5172516890508335,
-      "lfpr": 0.491551921985826,
+      "exposure": 0.5858817789379138,
+      "sensitivity": 0.5172516890508337,
+      "lfpr": 0.4915519219858261,
       "heat_days": 160.8181818181818,
       "warm_nights": 113.54545454545455
     },
     "UTTARPRADESH:SONBHADRA": {
       "district": "Sonbhadra",
       "state": "Uttar Pradesh",
-      "exposure": 0.5379615343282579,
+      "exposure": 0.5379615343282578,
       "sensitivity": 0.5017798569009506,
-      "lfpr": 0.5711787699459221,
+      "lfpr": 0.571178769945922,
       "heat_days": 139.9090909090909,
       "warm_nights": 105.18181818181819
     },
@@ -662,8 +662,8 @@
       "district": "Bhagalpur",
       "state": "Bihar",
       "exposure": 0.5120411471336133,
-      "sensitivity": 0.539706021583898,
-      "lfpr": 0.24020175552067874,
+      "sensitivity": 0.5397060215838977,
+      "lfpr": 0.24020175552067877,
       "heat_days": 179.9090909090909,
       "warm_nights": 148.0909090909091
     },
@@ -671,17 +671,17 @@
       "district": "Araria",
       "state": "Bihar",
       "exposure": 0.5348736251598268,
-      "sensitivity": 0.5142809624760408,
-      "lfpr": 0.5567846192673412,
+      "sensitivity": 0.5142809624760405,
+      "lfpr": 0.5567846192673415,
       "heat_days": 156.36363636363637,
       "warm_nights": 126.27272727272727
     },
     "MAHARASHTRA:JALNA": {
       "district": "Jalna",
       "state": "Maharashtra",
-      "exposure": 0.29392946908192175,
-      "sensitivity": 0.7935407343292213,
-      "lfpr": 0.47547165079918874,
+      "exposure": 0.2939294690819217,
+      "sensitivity": 0.793540734329221,
+      "lfpr": 0.4754716507991887,
       "heat_days": 102.0,
       "warm_nights": 39.90909090909091
     },
@@ -689,17 +689,17 @@
       "district": "Purba Medinipur",
       "state": "West Bengal",
       "exposure": 0.5335575379192061,
-      "sensitivity": 0.4050754964506603,
-      "lfpr": 0.31458665208414605,
+      "sensitivity": 0.4050754964506602,
+      "lfpr": 0.3145866520841461,
       "heat_days": 184.54545454545453,
       "warm_nights": 189.54545454545453
     },
     "UTTARPRADESH:ALIGARH": {
       "district": "Aligarh",
       "state": "Uttar Pradesh",
-      "exposure": 0.5302681076018139,
-      "sensitivity": 0.4991308156665838,
-      "lfpr": 0.23949727245883418,
+      "exposure": 0.530268107601814,
+      "sensitivity": 0.49913081566658357,
+      "lfpr": 0.2394972724588342,
       "heat_days": 162.54545454545453,
       "warm_nights": 129.27272727272728
     },
@@ -707,16 +707,16 @@
       "district": "Rayagada",
       "state": "Odisha",
       "exposure": 0.22765549359129703,
-      "sensitivity": 0.9336029131658798,
-      "lfpr": 0.7154996000613302,
+      "sensitivity": 0.9336029131658796,
+      "lfpr": 0.7154996000613303,
       "heat_days": 96.63636363636364,
       "warm_nights": 29.0
     },
     "UTTARPRADESH:PRAYAGRAJ": {
       "district": "Prayagraj",
       "state": "Uttar Pradesh",
-      "exposure": 0.6311902903012441,
-      "sensitivity": 0.41021133424585676,
+      "exposure": 0.631190290301244,
+      "sensitivity": 0.41021133424585654,
       "lfpr": 0.3423070615617432,
       "heat_days": 177.0909090909091,
       "warm_nights": 145.0909090909091
@@ -724,18 +724,18 @@
     "BIHAR:MADHUBANI": {
       "district": "Madhubani",
       "state": "Bihar",
-      "exposure": 0.5628387205066184,
-      "sensitivity": 0.4743267693007823,
-      "lfpr": 0.19128229062551955,
+      "exposure": 0.5628387205066183,
+      "sensitivity": 0.4743267693007821,
+      "lfpr": 0.19128229062551957,
       "heat_days": 163.36363636363637,
       "warm_nights": 138.1818181818182
     },
     "UTTARPRADESH:BULANDSHAHR": {
       "district": "Bulandshahr",
       "state": "Uttar Pradesh",
-      "exposure": 0.4930233657543722,
+      "exposure": 0.4930233657543724,
       "sensitivity": 0.5237672773453546,
-      "lfpr": 0.2534627610032903,
+      "lfpr": 0.25346276100329024,
       "heat_days": 161.0909090909091,
       "warm_nights": 123.72727272727273
     },
@@ -751,17 +751,17 @@
     "MADHYAPRADESH:VIDISHA": {
       "district": "Vidisha",
       "state": "Madhya Pradesh",
-      "exposure": 0.2962387421424673,
+      "exposure": 0.29623874214246737,
       "sensitivity": 0.7563877122908006,
-      "lfpr": 0.3236549213430473,
+      "lfpr": 0.32365492134304724,
       "heat_days": 100.27272727272727,
       "warm_nights": 63.45454545454545
     },
     "BIHAR:NAWADA": {
       "district": "Nawada",
       "state": "Bihar",
-      "exposure": 0.6408255590137413,
-      "sensitivity": 0.4026689336338987,
+      "exposure": 0.6408255590137412,
+      "sensitivity": 0.40266893363389855,
       "lfpr": 0.1810810706365271,
       "heat_days": 178.0,
       "warm_nights": 141.54545454545453
@@ -769,17 +769,17 @@
     "RAJASTHAN:DAUSA": {
       "district": "Dausa",
       "state": "Rajasthan",
-      "exposure": 0.5555781476423277,
-      "sensitivity": 0.4968744009089862,
-      "lfpr": 0.6093617730009786,
+      "exposure": 0.5555781476423278,
+      "sensitivity": 0.4968744009089863,
+      "lfpr": 0.6093617730009785,
       "heat_days": 156.36363636363637,
       "warm_nights": 112.54545454545455
     },
     "TELANGANA:ADILABAD": {
       "district": "Adilabad",
       "state": "Telangana",
-      "exposure": 0.3884315387055577,
-      "sensitivity": 0.5171065570935123,
+      "exposure": 0.38843153870555786,
+      "sensitivity": 0.5171065570935122,
       "lfpr": 0.44074378413150966,
       "heat_days": 126.36363636363636,
       "warm_nights": 72.27272727272727
@@ -787,27 +787,27 @@
     "ODISHA:CUTTACK": {
       "district": "Cuttack",
       "state": "Odisha",
-      "exposure": 0.4372176277112655,
-      "sensitivity": 0.45344037423551065,
-      "lfpr": 0.3760609709505576,
+      "exposure": 0.4372176277112657,
+      "sensitivity": 0.4534403742355105,
+      "lfpr": 0.37606097095055774,
       "heat_days": 196.63636363636363,
       "warm_nights": 162.0909090909091
     },
     "WESTBENGAL:SOUTH24PARGANAS": {
       "district": "South Twenty Four Parganas",
       "state": "West Bengal",
-      "exposure": 0.4249556776068115,
-      "sensitivity": 0.46396761809847537,
-      "lfpr": 0.37330698230539944,
+      "exposure": 0.42495567760681136,
+      "sensitivity": 0.46396761809847503,
+      "lfpr": 0.3733069823053994,
       "heat_days": 192.0909090909091,
       "warm_nights": 186.63636363636363
     },
     "CHHATTISGARH:KONDAGAON": {
       "district": "Kondagaon",
       "state": "Chhattisgarh",
-      "exposure": 0.20118649010260306,
+      "exposure": 0.20118649010260314,
       "sensitivity": 1.0,
-      "lfpr": 0.6462634031316499,
+      "lfpr": 0.6462634031316498,
       "heat_days": 69.45454545454545,
       "warm_nights": 28.727272727272727
     },
@@ -815,16 +815,16 @@
       "district": "Varanasi",
       "state": "Uttar Pradesh",
       "exposure": 0.5650794937630887,
-      "sensitivity": 0.4265265163209076,
-      "lfpr": 0.4106018120905544,
+      "sensitivity": 0.4265265163209075,
+      "lfpr": 0.4106018120905545,
       "heat_days": 182.0,
       "warm_nights": 152.45454545454547
     },
     "RAJASTHAN:BHARATPUR": {
       "district": "Bharatpur",
       "state": "Rajasthan",
-      "exposure": 0.6456862329233305,
-      "sensitivity": 0.4133250177933855,
+      "exposure": 0.6456862329233303,
+      "sensitivity": 0.41332501779338526,
       "lfpr": 0.5607235657063256,
       "heat_days": 167.0909090909091,
       "warm_nights": 129.36363636363637
@@ -833,26 +833,26 @@
       "district": "Dewas",
       "state": "Madhya Pradesh",
       "exposure": 0.2857704922011109,
-      "sensitivity": 0.7328823806609978,
-      "lfpr": 0.4791284202788216,
+      "sensitivity": 0.7328823806609974,
+      "lfpr": 0.47912842027882163,
       "heat_days": 96.54545454545455,
       "warm_nights": 56.63636363636363
     },
     "RAJASTHAN:KARAULI": {
       "district": "Karauli",
       "state": "Rajasthan",
-      "exposure": 0.5884871717409064,
-      "sensitivity": 0.4493635528708485,
-      "lfpr": 0.4960303359784514,
+      "exposure": 0.5884871717409061,
+      "sensitivity": 0.44936355287084817,
+      "lfpr": 0.4960303359784516,
       "heat_days": 159.72727272727272,
       "warm_nights": 117.72727272727273
     },
     "MADHYAPRADESH:TIKAMGARH": {
       "district": "Tikamgarh",
       "state": "Madhya Pradesh",
-      "exposure": 0.5406519284143391,
-      "sensitivity": 0.3850108598714872,
-      "lfpr": 0.544077369208805,
+      "exposure": 0.5406519284143392,
+      "sensitivity": 0.38501085987148714,
+      "lfpr": 0.5440773692088048,
       "heat_days": 144.0,
       "warm_nights": 104.81818181818181
     },
@@ -860,7 +860,7 @@
       "district": "Kushinagar",
       "state": "Uttar Pradesh",
       "exposure": 0.6180602113115136,
-      "sensitivity": 0.3816155853472173,
+      "sensitivity": 0.3816155853472172,
       "lfpr": 0.25974583038317217,
       "heat_days": 170.72727272727272,
       "warm_nights": 141.9090909090909
@@ -869,35 +869,35 @@
       "district": "Fatehpur",
       "state": "Uttar Pradesh",
       "exposure": 0.6483811179303751,
-      "sensitivity": 0.36150353495338183,
-      "lfpr": 0.41456155467983674,
+      "sensitivity": 0.3615035349533817,
+      "lfpr": 0.41456155467983685,
       "heat_days": 173.8181818181818,
       "warm_nights": 145.0
     },
     "MAHARASHTRA:JALGAON": {
       "district": "Jalgaon",
       "state": "Maharashtra",
-      "exposure": 0.3802172480171682,
-      "sensitivity": 0.5408351996309384,
-      "lfpr": 0.4187397644947786,
+      "exposure": 0.3802172480171683,
+      "sensitivity": 0.5408351996309383,
+      "lfpr": 0.4187397644947787,
       "heat_days": 140.8181818181818,
       "warm_nights": 56.45454545454545
     },
     "MADHYAPRADESH:RAISEN": {
       "district": "Raisen",
       "state": "Madhya Pradesh",
-      "exposure": 0.2909918309885339,
-      "sensitivity": 0.7050666466122574,
-      "lfpr": 0.3809942695898502,
+      "exposure": 0.29099183098853393,
+      "sensitivity": 0.7050666466122572,
+      "lfpr": 0.38099426958985017,
       "heat_days": 104.36363636363636,
       "warm_nights": 63.0
     },
     "MADHYAPRADESH:MANDSAUR": {
       "district": "Mandsaur",
       "state": "Madhya Pradesh",
-      "exposure": 0.3343067452580149,
-      "sensitivity": 0.6130466793451084,
-      "lfpr": 0.4719979847092308,
+      "exposure": 0.33430674525801485,
+      "sensitivity": 0.613046679345108,
+      "lfpr": 0.47199798470923093,
       "heat_days": 104.36363636363636,
       "warm_nights": 63.09090909090909
     },
@@ -914,24 +914,24 @@
       "district": "Kurnool",
       "state": "Andhra Pradesh",
       "exposure": 0.39560933494111866,
-      "sensitivity": 0.5243011854238282,
-      "lfpr": 0.5616990221194066,
+      "sensitivity": 0.524301185423828,
+      "lfpr": 0.5616990221194065,
       "heat_days": 195.1818181818182,
       "warm_nights": 53.09090909090909
     },
     "UTTARPRADESH:MAHRAJGANJ": {
       "district": "Mahrajganj",
       "state": "Uttar Pradesh",
-      "exposure": 0.5707331191304642,
-      "sensitivity": 0.3994515711585301,
-      "lfpr": 0.3155775126325516,
+      "exposure": 0.5707331191304641,
+      "sensitivity": 0.39945157115852997,
+      "lfpr": 0.3155775126325517,
       "heat_days": 156.8181818181818,
       "warm_nights": 130.63636363636363
     },
     "RAJASTHAN:CHURU": {
       "district": "Churu",
       "state": "Rajasthan",
-      "exposure": 0.599747361552346,
+      "exposure": 0.5997473615523461,
       "sensitivity": 0.4174630546515455,
       "lfpr": 0.5053363048571361,
       "heat_days": 151.72727272727272,
@@ -941,7 +941,7 @@
       "district": "Mayurbhanj",
       "state": "Odisha",
       "exposure": 0.48224935758024784,
-      "sensitivity": 0.3783593869968662,
+      "sensitivity": 0.37835938699686616,
       "lfpr": 0.718481193999168,
       "heat_days": 169.8181818181818,
       "warm_nights": 106.27272727272727
@@ -949,18 +949,18 @@
     "GUJARAT:PATAN": {
       "district": "Patan",
       "state": "Gujarat",
-      "exposure": 0.547500984775761,
-      "sensitivity": 0.36834224578076397,
-      "lfpr": 0.494602912461782,
+      "exposure": 0.5475009847757611,
+      "sensitivity": 0.36834224578076386,
+      "lfpr": 0.4946029124617821,
       "heat_days": 191.27272727272728,
       "warm_nights": 116.45454545454545
     },
     "ODISHA:JAGATSINGHAPUR": {
       "district": "Jagatsinghapur",
       "state": "Odisha",
-      "exposure": 0.7021303569176779,
-      "sensitivity": 0.25800005176049556,
-      "lfpr": 0.290058954967145,
+      "exposure": 0.702130356917678,
+      "sensitivity": 0.25800005176049534,
+      "lfpr": 0.29005895496714496,
       "heat_days": 164.63636363636363,
       "warm_nights": 201.72727272727272
     },
@@ -968,16 +968,16 @@
       "district": "Dakshin Bastar Dantewada",
       "state": "Chhattisgarh",
       "exposure": 0.22773438473413374,
-      "sensitivity": 0.8054971176331317,
-      "lfpr": 0.6456182949991257,
+      "sensitivity": 0.805497117633131,
+      "lfpr": 0.6456182949991258,
       "heat_days": 103.45454545454545,
       "warm_nights": 35.81818181818182
     },
     "ASSAM:KOKRAJHAR": {
       "district": "Kokrajhar",
       "state": "Assam",
-      "exposure": 0.43799501446123273,
-      "sensitivity": 0.4893462972655721,
+      "exposure": 0.4379950144612327,
+      "sensitivity": 0.4893462972655719,
       "lfpr": 0.2957047257134585,
       "heat_days": 130.72727272727272,
       "warm_nights": 110.36363636363636
@@ -986,8 +986,8 @@
       "district": "Ujjain",
       "state": "Madhya Pradesh",
       "exposure": 0.25818622828583265,
-      "sensitivity": 0.7440873593853964,
-      "lfpr": 0.5286386554800275,
+      "sensitivity": 0.7440873593853962,
+      "lfpr": 0.5286386554800274,
       "heat_days": 87.45454545454545,
       "warm_nights": 45.18181818181818
     },
@@ -995,8 +995,8 @@
       "district": "Jind",
       "state": "Haryana",
       "exposure": 0.47776523322839304,
-      "sensitivity": 0.40613617105615507,
-      "lfpr": 0.3433447640339513,
+      "sensitivity": 0.4061361710561549,
+      "lfpr": 0.34334476403395126,
       "heat_days": 160.1818181818182,
       "warm_nights": 118.45454545454545
     },
@@ -1004,17 +1004,17 @@
       "district": "Kishanganj",
       "state": "Bihar",
       "exposure": 0.4218785204824864,
-      "sensitivity": 0.5228146027770939,
-      "lfpr": 0.4543874453676279,
+      "sensitivity": 0.5228146027770938,
+      "lfpr": 0.45438744536762793,
       "heat_days": 137.0909090909091,
       "warm_nights": 105.0
     },
     "ASSAM:HAILAKANDI": {
       "district": "Hailakandi",
       "state": "Assam",
-      "exposure": 0.5264694231512289,
-      "sensitivity": 0.3922068828622977,
-      "lfpr": 0.3959536217874003,
+      "exposure": 0.5264694231512288,
+      "sensitivity": 0.39220688286229755,
+      "lfpr": 0.39595362178740023,
       "heat_days": 194.72727272727272,
       "warm_nights": 67.63636363636364
     },
@@ -1022,8 +1022,8 @@
       "district": "Sundargarh",
       "state": "Odisha",
       "exposure": 0.28363402910520014,
-      "sensitivity": 0.6021786236468918,
-      "lfpr": 0.5367770467889905,
+      "sensitivity": 0.6021786236468917,
+      "lfpr": 0.5367770467889906,
       "heat_days": 121.0,
       "warm_nights": 58.27272727272727
     },
@@ -1031,7 +1031,7 @@
       "district": "Bhavnagar",
       "state": "Gujarat",
       "exposure": 0.44390914701152373,
-      "sensitivity": 0.42636332028880364,
+      "sensitivity": 0.4263633202888035,
       "lfpr": 0.40219793064333675,
       "heat_days": 189.0909090909091,
       "warm_nights": 136.72727272727272
@@ -1039,8 +1039,8 @@
     "GUJARAT:BANASKANTHA": {
       "district": "Banas Kantha",
       "state": "Gujarat",
-      "exposure": 0.5868907791904355,
-      "sensitivity": 0.3223397644650747,
+      "exposure": 0.5868907791904353,
+      "sensitivity": 0.32233976446507456,
       "lfpr": 0.5256521659622788,
       "heat_days": 177.9090909090909,
       "warm_nights": 106.9090909090909
@@ -1049,7 +1049,7 @@
       "district": "Ballia",
       "state": "Uttar Pradesh",
       "exposure": 0.699252523858153,
-      "sensitivity": 0.2981765693028116,
+      "sensitivity": 0.2981765693028115,
       "lfpr": 0.3175474245509688,
       "heat_days": 182.36363636363637,
       "warm_nights": 153.0
@@ -1057,9 +1057,9 @@
     "RAJASTHAN:PALI": {
       "district": "Pali",
       "state": "Rajasthan",
-      "exposure": 0.406181389823885,
+      "exposure": 0.40618138982388513,
       "sensitivity": 0.5643111530165965,
-      "lfpr": 0.3872656182617373,
+      "lfpr": 0.38726561826173705,
       "heat_days": 155.54545454545453,
       "warm_nights": 90.36363636363636
     },
@@ -1067,7 +1067,7 @@
       "district": "Gwalior",
       "state": "Madhya Pradesh",
       "exposure": 0.40933566646150565,
-      "sensitivity": 0.44188775816700954,
+      "sensitivity": 0.44188775816700926,
       "lfpr": 0.28045434536473274,
       "heat_days": 159.54545454545453,
       "warm_nights": 125.27272727272727
@@ -1075,71 +1075,71 @@
     "MADHYAPRADESH:REWA": {
       "district": "Rewa",
       "state": "Madhya Pradesh",
-      "exposure": 0.48880142918800923,
-      "sensitivity": 0.36889240433361004,
-      "lfpr": 0.34900477682144715,
+      "exposure": 0.4888014291880091,
+      "sensitivity": 0.3688924043336098,
+      "lfpr": 0.3490047768214472,
       "heat_days": 153.0909090909091,
       "warm_nights": 108.81818181818181
     },
     "MAHARASHTRA:BEED": {
       "district": "Beed",
       "state": "Maharashtra",
-      "exposure": 0.29069069211919407,
-      "sensitivity": 0.6183915235935079,
-      "lfpr": 0.4999056774703831,
+      "exposure": 0.2906906921191941,
+      "sensitivity": 0.6183915235935078,
+      "lfpr": 0.49990567747038306,
       "heat_days": 107.72727272727273,
       "warm_nights": 38.54545454545455
     },
     "BIHAR:BEGUSARAI": {
       "district": "Begusarai",
       "state": "Bihar",
-      "exposure": 0.4978210134136704,
-      "sensitivity": 0.42209956768650286,
-      "lfpr": 0.15333525398954803,
+      "exposure": 0.4978210134136702,
+      "sensitivity": 0.4220995676865025,
+      "lfpr": 0.15333525398954806,
       "heat_days": 183.45454545454547,
       "warm_nights": 155.36363636363637
     },
     "BIHAR:SAHARSA": {
       "district": "Saharsa",
       "state": "Bihar",
-      "exposure": 0.5359526978964914,
-      "sensitivity": 0.3907809067744819,
-      "lfpr": 0.5069346198376771,
+      "exposure": 0.5359526978964915,
+      "sensitivity": 0.39078090677448185,
+      "lfpr": 0.506934619837677,
       "heat_days": 179.1818181818182,
       "warm_nights": 146.36363636363637
     },
     "GUJARAT:JAMNAGAR": {
       "district": "Jamnagar",
       "state": "Gujarat",
-      "exposure": 0.4470753051614859,
-      "sensitivity": 0.4102009009954742,
-      "lfpr": 0.16880103008023478,
+      "exposure": 0.4470753051614858,
+      "sensitivity": 0.41020090099547396,
+      "lfpr": 0.1688010300802348,
       "heat_days": 186.0909090909091,
       "warm_nights": 145.72727272727272
     },
     "UTTARPRADESH:MIRZAPUR": {
       "district": "Mirzapur",
       "state": "Uttar Pradesh",
-      "exposure": 0.5181216005168465,
-      "sensitivity": 0.3904758103913944,
-      "lfpr": 0.5582150485089485,
+      "exposure": 0.5181216005168464,
+      "sensitivity": 0.39047581039139434,
+      "lfpr": 0.5582150485089484,
       "heat_days": 168.0909090909091,
       "warm_nights": 136.0909090909091
     },
     "UTTARPRADESH:SHAHJAHANPUR": {
       "district": "Shahjahanpur",
       "state": "Uttar Pradesh",
-      "exposure": 0.5924811758234413,
-      "sensitivity": 0.3370307472850416,
-      "lfpr": 0.33225695732816335,
+      "exposure": 0.5924811758234415,
+      "sensitivity": 0.3370307472850415,
+      "lfpr": 0.3322569573281634,
       "heat_days": 161.1818181818182,
       "warm_nights": 128.63636363636363
     },
     "CHHATTISGARH:BASTAR": {
       "district": "Bastar",
       "state": "Chhattisgarh",
-      "exposure": 0.16933581228539324,
-      "sensitivity": 0.9749213137037726,
+      "exposure": 0.16933581228539327,
+      "sensitivity": 0.9749213137037723,
       "lfpr": 0.6290179326074242,
       "heat_days": 76.18181818181819,
       "warm_nights": 21.0
@@ -1148,17 +1148,17 @@
       "district": "Srikakulam",
       "state": "Andhra Pradesh",
       "exposure": 0.5823774338102342,
-      "sensitivity": 0.29984999526757716,
-      "lfpr": 0.57259882376845,
+      "sensitivity": 0.29984999526757705,
+      "lfpr": 0.5725988237684497,
       "heat_days": 155.36363636363637,
       "warm_nights": 181.45454545454547
     },
     "MADHYAPRADESH:ANUPPUR": {
       "district": "Anuppur",
       "state": "Madhya Pradesh",
-      "exposure": 0.22663534421209489,
-      "sensitivity": 0.753493639214011,
-      "lfpr": 0.35575127877809865,
+      "exposure": 0.22663534421209483,
+      "sensitivity": 0.7534936392140105,
+      "lfpr": 0.3557512787780987,
       "heat_days": 67.9090909090909,
       "warm_nights": 39.81818181818182
     },
@@ -1166,8 +1166,8 @@
       "district": "Ghazipur",
       "state": "Uttar Pradesh",
       "exposure": 0.6654922794100426,
-      "sensitivity": 0.28893062480984827,
-      "lfpr": 0.533714655790606,
+      "sensitivity": 0.28893062480984816,
+      "lfpr": 0.5337146557906058,
       "heat_days": 182.36363636363637,
       "warm_nights": 155.1818181818182
     },
@@ -1175,8 +1175,8 @@
       "district": "Katni",
       "state": "Madhya Pradesh",
       "exposure": 0.3096533325069377,
-      "sensitivity": 0.5451943292107984,
-      "lfpr": 0.455809695768145,
+      "sensitivity": 0.5451943292107982,
+      "lfpr": 0.45580969576814506,
       "heat_days": 110.27272727272727,
       "warm_nights": 65.18181818181819
     },
@@ -1184,8 +1184,8 @@
       "district": "Shahdol",
       "state": "Madhya Pradesh",
       "exposure": 0.2818422522244816,
-      "sensitivity": 0.5978187394910067,
-      "lfpr": 0.41593562371807574,
+      "sensitivity": 0.5978187394910062,
+      "lfpr": 0.4159356237180758,
       "heat_days": 83.63636363636364,
       "warm_nights": 48.90909090909091
     },
@@ -1193,8 +1193,8 @@
       "district": "Seoni",
       "state": "Madhya Pradesh",
       "exposure": 0.23345263240443542,
-      "sensitivity": 0.7151543392363344,
-      "lfpr": 0.6519591118733625,
+      "sensitivity": 0.7151543392363341,
+      "lfpr": 0.6519591118733626,
       "heat_days": 78.81818181818181,
       "warm_nights": 48.45454545454545
     },
@@ -1202,7 +1202,7 @@
       "district": "Kheda",
       "state": "Gujarat",
       "exposure": 0.5936485232228739,
-      "sensitivity": 0.2873437987978673,
+      "sensitivity": 0.28734379879786726,
       "lfpr": 0.5560654077016447,
       "heat_days": 184.1818181818182,
       "warm_nights": 118.45454545454545
@@ -1210,8 +1210,8 @@
     "HIMACHALPRADESH:UNA": {
       "district": "Una",
       "state": "Himachal Pradesh",
-      "exposure": 0.2944545772126625,
-      "sensitivity": 0.5964121866522784,
+      "exposure": 0.2944545772126624,
+      "sensitivity": 0.596412186652278,
       "lfpr": 0.7363336297755163,
       "heat_days": 86.27272727272727,
       "warm_nights": 72.0
@@ -1219,9 +1219,9 @@
     "MADHYAPRADESH:SHIVPURI": {
       "district": "Shivpuri",
       "state": "Madhya Pradesh",
-      "exposure": 0.48136092548477055,
-      "sensitivity": 0.34113966378377414,
-      "lfpr": 0.5046439160950712,
+      "exposure": 0.48136092548477044,
+      "sensitivity": 0.34113966378377397,
+      "lfpr": 0.5046439160950713,
       "heat_days": 131.72727272727272,
       "warm_nights": 95.72727272727273
     },
@@ -1238,7 +1238,7 @@
       "district": "Sambalpur",
       "state": "Odisha",
       "exposure": 0.3639633285086853,
-      "sensitivity": 0.41582193721310723,
+      "sensitivity": 0.41582193721310706,
       "lfpr": 0.5023546943305705,
       "heat_days": 146.8181818181818,
       "warm_nights": 92.27272727272727
@@ -1246,8 +1246,8 @@
     "UTTARPRADESH:GORAKHPUR": {
       "district": "Gorakhpur",
       "state": "Uttar Pradesh",
-      "exposure": 0.5402400203858286,
-      "sensitivity": 0.34372037091887386,
+      "exposure": 0.5402400203858285,
+      "sensitivity": 0.3437203709188738,
       "lfpr": 0.26036346153329,
       "heat_days": 173.8181818181818,
       "warm_nights": 144.45454545454547
@@ -1256,16 +1256,16 @@
       "district": "Anugul",
       "state": "Odisha",
       "exposure": 0.40589318091760596,
-      "sensitivity": 0.37199832601648886,
-      "lfpr": 0.45089350687246565,
+      "sensitivity": 0.3719983260164888,
+      "lfpr": 0.45089350687246554,
       "heat_days": 154.9090909090909,
       "warm_nights": 80.36363636363636
     },
     "RAJASTHAN:UDAIPUR": {
       "district": "Udaipur",
       "state": "Rajasthan",
-      "exposure": 0.2929512904945596,
-      "sensitivity": 0.698004008219461,
+      "exposure": 0.29295129049455965,
+      "sensitivity": 0.6980040082194608,
       "lfpr": 0.5966123332560522,
       "heat_days": 97.45454545454545,
       "warm_nights": 50.54545454545455
@@ -1275,7 +1275,7 @@
       "state": "Bihar",
       "exposure": 0.5902357201749066,
       "sensitivity": 0.3194303915555568,
-      "lfpr": 0.3997779460100015,
+      "lfpr": 0.39977794601000144,
       "heat_days": 177.0,
       "warm_nights": 143.0
     },
@@ -1283,8 +1283,8 @@
       "district": "Nalanda",
       "state": "Bihar",
       "exposure": 0.5428920462109132,
-      "sensitivity": 0.34599198290870686,
-      "lfpr": 0.2312578153913718,
+      "sensitivity": 0.34599198290870664,
+      "lfpr": 0.23125781539137177,
       "heat_days": 183.0909090909091,
       "warm_nights": 151.27272727272728
     },
@@ -1292,8 +1292,8 @@
       "district": "Damoh",
       "state": "Madhya Pradesh",
       "exposure": 0.2958557224510686,
-      "sensitivity": 0.5414255433480202,
-      "lfpr": 0.6087877735145799,
+      "sensitivity": 0.5414255433480198,
+      "lfpr": 0.60878777351458,
       "heat_days": 118.27272727272727,
       "warm_nights": 70.45454545454545
     },
@@ -1301,7 +1301,7 @@
       "district": "Lucknow",
       "state": "Uttar Pradesh",
       "exposure": 0.3561436827003759,
-      "sensitivity": 0.5096827644113426,
+      "sensitivity": 0.5096827644113423,
       "lfpr": 0.33017375988039427,
       "heat_days": 169.0,
       "warm_nights": 138.9090909090909
@@ -1309,9 +1309,9 @@
     "MAHARASHTRA:LATUR": {
       "district": "Latur",
       "state": "Maharashtra",
-      "exposure": 0.27769633712495584,
-      "sensitivity": 0.5695788074477456,
-      "lfpr": 0.41407735996529527,
+      "exposure": 0.2776963371249558,
+      "sensitivity": 0.5695788074477453,
+      "lfpr": 0.4140773599652953,
       "heat_days": 99.45454545454545,
       "warm_nights": 46.90909090909091
     },
@@ -1319,7 +1319,7 @@
       "district": "Unnao",
       "state": "Uttar Pradesh",
       "exposure": 0.5012519173855744,
-      "sensitivity": 0.35046827615552667,
+      "sensitivity": 0.3504682761555264,
       "lfpr": 0.4123586980019644,
       "heat_days": 170.72727272727272,
       "warm_nights": 142.0
@@ -1328,8 +1328,8 @@
       "district": "Koppal",
       "state": "Karnataka",
       "exposure": 0.2705758494134015,
-      "sensitivity": 0.5458071158409296,
-      "lfpr": 0.5533307685323744,
+      "sensitivity": 0.5458071158409294,
+      "lfpr": 0.5533307685323743,
       "heat_days": 123.54545454545455,
       "warm_nights": 24.727272727272727
     },
@@ -1338,16 +1338,16 @@
       "state": "Bihar",
       "exposure": 0.5655981112968442,
       "sensitivity": 0.3076903993479032,
-      "lfpr": 0.3255140970739152,
+      "lfpr": 0.3255140970739151,
       "heat_days": 179.0909090909091,
       "warm_nights": 146.72727272727272
     },
     "KARNATAKA:VIJAYAPURA": {
       "district": "Vijayapura",
       "state": "Karnataka",
-      "exposure": 0.3060248994938856,
-      "sensitivity": 0.47952708499942925,
-      "lfpr": 0.4700738593154619,
+      "exposure": 0.30602489949388567,
+      "sensitivity": 0.4795270849994292,
+      "lfpr": 0.4700738593154618,
       "heat_days": 138.1818181818182,
       "warm_nights": 41.18181818181818
     },
@@ -1355,16 +1355,16 @@
       "district": "Munger",
       "state": "Bihar",
       "exposure": 0.5572271738528636,
-      "sensitivity": 0.3106387346340712,
-      "lfpr": 0.2748316537670635,
+      "sensitivity": 0.3106387346340711,
+      "lfpr": 0.2748316537670634,
       "heat_days": 180.27272727272728,
       "warm_nights": 151.9090909090909
     },
     "MAHARASHTRA:AKOLA": {
       "district": "Akola",
       "state": "Maharashtra",
-      "exposure": 0.2878889267949409,
-      "sensitivity": 0.511336838046329,
+      "exposure": 0.2878889267949408,
+      "sensitivity": 0.5113368380463286,
       "lfpr": 0.36391537713568384,
       "heat_days": 117.63636363636364,
       "warm_nights": 60.63636363636363
@@ -1373,8 +1373,8 @@
       "district": "Morena",
       "state": "Madhya Pradesh",
       "exposure": 0.5875190525413676,
-      "sensitivity": 0.2495872924904796,
-      "lfpr": 0.34542917791841127,
+      "sensitivity": 0.24958729249047956,
+      "lfpr": 0.3454291779184112,
       "heat_days": 164.8181818181818,
       "warm_nights": 129.9090909090909
     },
@@ -1382,7 +1382,7 @@
       "district": "Rajsamand",
       "state": "Rajasthan",
       "exposure": 0.30960023459410957,
-      "sensitivity": 0.5862522523286986,
+      "sensitivity": 0.5862522523286985,
       "lfpr": 0.6227089106246476,
       "heat_days": 97.81818181818181,
       "warm_nights": 50.54545454545455
@@ -1390,17 +1390,17 @@
     "BIHAR:JEHANABAD": {
       "district": "Jehanabad",
       "state": "Bihar",
-      "exposure": 0.6577767726584038,
-      "sensitivity": 0.2481781903126564,
-      "lfpr": 0.22175657417212674,
+      "exposure": 0.6577767726584036,
+      "sensitivity": 0.24817819031265625,
+      "lfpr": 0.2217565741721268,
       "heat_days": 183.36363636363637,
       "warm_nights": 152.8181818181818
     },
     "ODISHA:NABARANGAPUR": {
       "district": "Nabarangapur",
       "state": "Odisha",
-      "exposure": 0.2063596677606399,
-      "sensitivity": 0.6182291079485818,
+      "exposure": 0.20635966776063988,
+      "sensitivity": 0.6182291079485817,
       "lfpr": 0.8035540075004376,
       "heat_days": 81.18181818181819,
       "warm_nights": 31.0
@@ -1408,16 +1408,16 @@
     "GUJARAT:MORBI": {
       "district": "Morbi",
       "state": "Gujarat",
-      "exposure": 0.44175006015984375,
-      "sensitivity": 0.3170946461512678,
-      "lfpr": 0.24887751092843527,
+      "exposure": 0.4417500601598439,
+      "sensitivity": 0.317094646151268,
+      "lfpr": 0.24887751092843516,
       "heat_days": 212.0,
       "warm_nights": 118.27272727272727
     },
     "ODISHA:JHARSUGUDA": {
       "district": "Jharsuguda",
       "state": "Odisha",
-      "exposure": 0.2777205943375627,
+      "exposure": 0.27772059433756274,
       "sensitivity": 0.42848641250845554,
       "lfpr": 0.5119183113513489,
       "heat_days": 133.0909090909091,
@@ -1427,17 +1427,17 @@
       "district": "Siddipet",
       "state": "Telangana",
       "exposure": 0.24224544533644005,
-      "sensitivity": 0.4895521879779257,
-      "lfpr": 0.5686398521261732,
+      "sensitivity": 0.4895521879779258,
+      "lfpr": 0.5686398521261733,
       "heat_days": 113.27272727272727,
       "warm_nights": 52.90909090909091
     },
     "GUJARAT:ANAND": {
       "district": "Anand",
       "state": "Gujarat",
-      "exposure": 0.4618500174886167,
+      "exposure": 0.46185001748861665,
       "sensitivity": 0.2824443718792575,
-      "lfpr": 0.49891881868970483,
+      "lfpr": 0.4989188186897047,
       "heat_days": 187.36363636363637,
       "warm_nights": 124.27272727272727
     },
@@ -1446,24 +1446,24 @@
       "state": "Rajasthan",
       "exposure": 0.49404182062313906,
       "sensitivity": 0.32488302869089375,
-      "lfpr": 0.5980079624580066,
+      "lfpr": 0.5980079624580064,
       "heat_days": 141.36363636363637,
       "warm_nights": 91.81818181818181
     },
     "ANDHRAPRADESH:ANANTHAPURAMU": {
       "district": "Ananthapuramu",
       "state": "Andhra Pradesh",
-      "exposure": 0.29032123179427644,
-      "sensitivity": 0.43198044792327156,
-      "lfpr": 0.5218774511150537,
+      "exposure": 0.29032123179427655,
+      "sensitivity": 0.43198044792327145,
+      "lfpr": 0.5218774511150538,
       "heat_days": 145.9090909090909,
       "warm_nights": 30.363636363636363
     },
     "RAJASTHAN:TONK": {
       "district": "Tonk",
       "state": "Rajasthan",
-      "exposure": 0.47743093339847165,
-      "sensitivity": 0.326236315997644,
+      "exposure": 0.4774309333984716,
+      "sensitivity": 0.3262363159976439,
       "lfpr": 0.5001016752319993,
       "heat_days": 155.0,
       "warm_nights": 103.9090909090909
@@ -1472,17 +1472,17 @@
       "district": "Gaya",
       "state": "Bihar",
       "exposure": 0.5833007055732639,
-      "sensitivity": 0.2463214998577116,
-      "lfpr": 0.17914430431490777,
+      "sensitivity": 0.24632149985771143,
+      "lfpr": 0.1791443043149078,
       "heat_days": 175.54545454545453,
       "warm_nights": 142.27272727272728
     },
     "RAJASTHAN:SIKAR": {
       "district": "Sikar",
       "state": "Rajasthan",
-      "exposure": 0.4540178671165773,
-      "sensitivity": 0.34208570355311985,
-      "lfpr": 0.4695810180775078,
+      "exposure": 0.4540178671165774,
+      "sensitivity": 0.34208570355311974,
+      "lfpr": 0.4695810180775077,
       "heat_days": 140.45454545454547,
       "warm_nights": 104.27272727272727
     },
@@ -1490,34 +1490,34 @@
       "district": "Karimnagar",
       "state": "Telangana",
       "exposure": 0.3329631772702895,
-      "sensitivity": 0.3387025093739937,
-      "lfpr": 0.5182859415906416,
+      "sensitivity": 0.3387025093739935,
+      "lfpr": 0.5182859415906419,
       "heat_days": 153.72727272727272,
       "warm_nights": 80.0909090909091
     },
     "TELANGANA:PEDDAPALLI": {
       "district": "Peddapalli",
       "state": "Telangana",
-      "exposure": 0.43197594412379564,
-      "sensitivity": 0.25941719979619093,
-      "lfpr": 0.4692129065397521,
+      "exposure": 0.43197594412379553,
+      "sensitivity": 0.2594171997961908,
+      "lfpr": 0.469212906539752,
       "heat_days": 159.72727272727272,
       "warm_nights": 84.27272727272727
     },
     "MAHARASHTRA:YAVATMAL": {
       "district": "Yavatmal",
       "state": "Maharashtra",
-      "exposure": 0.39182278128893994,
-      "sensitivity": 0.29855592499777567,
-      "lfpr": 0.4134654568493771,
+      "exposure": 0.39182278128894005,
+      "sensitivity": 0.29855592499777556,
+      "lfpr": 0.413465456849377,
       "heat_days": 128.0909090909091,
       "warm_nights": 71.18181818181819
     },
     "KARNATAKA:CHITRADURGA": {
       "district": "Chitradurga",
       "state": "Karnataka",
-      "exposure": 0.16354840017863717,
-      "sensitivity": 0.7057586188112578,
+      "exposure": 0.1635484001786372,
+      "sensitivity": 0.7057586188112572,
       "lfpr": 0.5827825743844679,
       "heat_days": 89.54545454545455,
       "warm_nights": 5.7272727272727275
@@ -1525,9 +1525,9 @@
     "TELANGANA:SANGAREDDY": {
       "district": "Sangareddy",
       "state": "Telangana",
-      "exposure": 0.1874470556726946,
-      "sensitivity": 0.5675530727694896,
-      "lfpr": 0.4193741011534991,
+      "exposure": 0.18744705567269465,
+      "sensitivity": 0.5675530727694894,
+      "lfpr": 0.4193741011534992,
       "heat_days": 100.18181818181819,
       "warm_nights": 44.63636363636363
     },
@@ -1535,7 +1535,7 @@
       "district": "Dhenkanal",
       "state": "Odisha",
       "exposure": 0.5670773035363851,
-      "sensitivity": 0.18436323580502437,
+      "sensitivity": 0.18436323580502428,
       "lfpr": 0.34800534840494335,
       "heat_days": 187.45454545454547,
       "warm_nights": 123.0909090909091
@@ -1543,7 +1543,7 @@
     "UTTARAKHAND:UDHAMSINGHNAGAR": {
       "district": "Udham Singh Nagar",
       "state": "Uttarakhand",
-      "exposure": 0.29342518027785724,
+      "exposure": 0.2934251802778572,
       "sensitivity": 0.4489067171465816,
       "lfpr": 0.3204765113678803,
       "heat_days": 127.27272727272727,
@@ -1553,7 +1553,7 @@
       "district": "Rajkot",
       "state": "Gujarat",
       "exposure": 0.3869543487584238,
-      "sensitivity": 0.29759801787744206,
+      "sensitivity": 0.29759801787744183,
       "lfpr": 0.2680001914632632,
       "heat_days": 204.72727272727272,
       "warm_nights": 94.72727272727273
@@ -1562,7 +1562,7 @@
       "district": "Hooghly",
       "state": "West Bengal",
       "exposure": 0.45603404946757786,
-      "sensitivity": 0.22692606438152252,
+      "sensitivity": 0.22692606438152246,
       "lfpr": 0.3755255121661718,
       "heat_days": 200.63636363636363,
       "warm_nights": 162.0
@@ -1570,8 +1570,8 @@
     "MADHYAPRADESH:ASHOKNAGAR": {
       "district": "Ashoknagar",
       "state": "Madhya Pradesh",
-      "exposure": 0.38424523645571107,
-      "sensitivity": 0.28850793581633827,
+      "exposure": 0.38424523645571096,
+      "sensitivity": 0.2885079358163381,
       "lfpr": 0.4996679291723077,
       "heat_days": 114.0,
       "warm_nights": 74.63636363636364
@@ -1579,9 +1579,9 @@
     "MAHARASHTRA:SOLAPUR": {
       "district": "Solapur",
       "state": "Maharashtra",
-      "exposure": 0.26588208821639,
-      "sensitivity": 0.4160041103575379,
-      "lfpr": 0.4163667947858642,
+      "exposure": 0.26588208821639003,
+      "sensitivity": 0.4160041103575378,
+      "lfpr": 0.4163667947858641,
       "heat_days": 131.9090909090909,
       "warm_nights": 38.63636363636363
     },
@@ -1589,7 +1589,7 @@
       "district": "Chhatarpur",
       "state": "Madhya Pradesh",
       "exposure": 0.50735504808907,
-      "sensitivity": 0.2174535596882701,
+      "sensitivity": 0.21745355968827002,
       "lfpr": 0.4552396300666511,
       "heat_days": 152.72727272727272,
       "warm_nights": 111.27272727272727
@@ -1598,8 +1598,8 @@
       "district": "Kamareddy",
       "state": "Telangana",
       "exposure": 0.2207294494792133,
-      "sensitivity": 0.46355070168085244,
-      "lfpr": 0.4597595519633985,
+      "sensitivity": 0.46355070168085216,
+      "lfpr": 0.4597595519633987,
       "heat_days": 115.27272727272727,
       "warm_nights": 57.0
     },
@@ -1607,7 +1607,7 @@
       "district": "Junagadh",
       "state": "Gujarat",
       "exposure": 0.4088715650117991,
-      "sensitivity": 0.26814292340841495,
+      "sensitivity": 0.2681429234084149,
       "lfpr": 0.2566136705425813,
       "heat_days": 153.27272727272728,
       "warm_nights": 124.54545454545455
@@ -1616,7 +1616,7 @@
       "district": "Sagar",
       "state": "Madhya Pradesh",
       "exposure": 0.24485198825329182,
-      "sensitivity": 0.4258409522081385,
+      "sensitivity": 0.4258409522081384,
       "lfpr": 0.49580871772653545,
       "heat_days": 105.72727272727273,
       "warm_nights": 64.72727272727273
@@ -1624,9 +1624,9 @@
     "RAJASTHAN:AJMER": {
       "district": "Ajmer",
       "state": "Rajasthan",
-      "exposure": 0.34329637238778943,
-      "sensitivity": 0.37749289756707793,
-      "lfpr": 0.440078983866405,
+      "exposure": 0.34329637238778954,
+      "sensitivity": 0.3774928975670779,
+      "lfpr": 0.44007898386640504,
       "heat_days": 142.8181818181818,
       "warm_nights": 88.9090909090909
     },
@@ -1634,17 +1634,17 @@
       "district": "Mau",
       "state": "Uttar Pradesh",
       "exposure": 0.5872530557791484,
-      "sensitivity": 0.1946810262628277,
-      "lfpr": 0.3803020905856055,
+      "sensitivity": 0.19468102626282766,
+      "lfpr": 0.38030209058560555,
       "heat_days": 178.54545454545453,
       "warm_nights": 151.1818181818182
     },
     "ODISHA:JAJAPUR": {
       "district": "Jajapur",
       "state": "Odisha",
-      "exposure": 0.5547939165537183,
-      "sensitivity": 0.15851995162297342,
-      "lfpr": 0.24923624679205625,
+      "exposure": 0.5547939165537185,
+      "sensitivity": 0.15851995162297325,
+      "lfpr": 0.24923624679205617,
       "heat_days": 198.36363636363637,
       "warm_nights": 141.54545454545453
     },
@@ -1652,7 +1652,7 @@
       "district": "Guna",
       "state": "Madhya Pradesh",
       "exposure": 0.34969453561855135,
-      "sensitivity": 0.27085411877140475,
+      "sensitivity": 0.2708541187714047,
       "lfpr": 0.5124639018115765,
       "heat_days": 113.36363636363636,
       "warm_nights": 70.54545454545455
@@ -1660,9 +1660,9 @@
     "UTTARPRADESH:DEORIA": {
       "district": "Deoria",
       "state": "Uttar Pradesh",
-      "exposure": 0.6657298016617987,
+      "exposure": 0.6657298016617986,
       "sensitivity": 0.16073714904891317,
-      "lfpr": 0.25697843361889167,
+      "lfpr": 0.2569784336188917,
       "heat_days": 177.0909090909091,
       "warm_nights": 146.72727272727272
     },
@@ -1670,7 +1670,7 @@
       "district": "Prakasam",
       "state": "Andhra Pradesh",
       "exposure": 0.6124495240909775,
-      "sensitivity": 0.15674990106487846,
+      "sensitivity": 0.1567499010648784,
       "lfpr": 0.5090119938292128,
       "heat_days": 223.0909090909091,
       "warm_nights": 148.8181818181818
@@ -1679,26 +1679,26 @@
       "district": "Ballari",
       "state": "Karnataka",
       "exposure": 0.224579513666994,
-      "sensitivity": 0.40650222935948266,
-      "lfpr": 0.46358635265501147,
+      "sensitivity": 0.40650222935948255,
+      "lfpr": 0.4635863526550116,
       "heat_days": 123.63636363636364,
       "warm_nights": 27.454545454545453
     },
     "KARNATAKA:GADAG": {
       "district": "Gadag",
       "state": "Karnataka",
-      "exposure": 0.18066779290146068,
-      "sensitivity": 0.5006380651007488,
-      "lfpr": 0.44751640981107094,
+      "exposure": 0.18066779290146062,
+      "sensitivity": 0.5006380651007485,
+      "lfpr": 0.44751640981107105,
       "heat_days": 92.9090909090909,
       "warm_nights": 8.545454545454545
     },
     "GUJARAT:NAVSARI": {
       "district": "Navsari",
       "state": "Gujarat",
-      "exposure": 0.4141080525711538,
-      "sensitivity": 0.22630817815369575,
-      "lfpr": 0.6321320971326925,
+      "exposure": 0.41410805257115363,
+      "sensitivity": 0.22630817815369553,
+      "lfpr": 0.6321320971326926,
       "heat_days": 159.1818181818182,
       "warm_nights": 117.9090909090909
     },
@@ -1706,16 +1706,16 @@
       "district": "Sivaganga",
       "state": "Tamil Nadu",
       "exposure": 0.45939675268139724,
-      "sensitivity": 0.18716266609450666,
-      "lfpr": 0.4481602461274571,
+      "sensitivity": 0.1871626660945066,
+      "lfpr": 0.44816024612745714,
       "heat_days": 252.27272727272728,
       "warm_nights": 151.63636363636363
     },
     "CHHATTISGARH:JANJGIRCHAMPA": {
       "district": "Janjgir-Champa",
       "state": "Chhattisgarh",
-      "exposure": 0.350319558396804,
-      "sensitivity": 0.2433098661543288,
+      "exposure": 0.3503195583968038,
+      "sensitivity": 0.2433098661543287,
       "lfpr": 0.5162845002339833,
       "heat_days": 138.72727272727272,
       "warm_nights": 82.27272727272727
@@ -1724,8 +1724,8 @@
       "district": "Rae Bareli",
       "state": "Uttar Pradesh",
       "exposure": 0.5641540309643214,
-      "sensitivity": 0.18092926869878523,
-      "lfpr": 0.44225442936701254,
+      "sensitivity": 0.18092926869878517,
+      "lfpr": 0.4422544293670126,
       "heat_days": 172.27272727272728,
       "warm_nights": 142.8181818181818
     },
@@ -1733,16 +1733,16 @@
       "district": "Lakhisarai",
       "state": "Bihar",
       "exposure": 0.5908567093067746,
-      "sensitivity": 0.17789302852444938,
-      "lfpr": 0.30093627386695004,
+      "sensitivity": 0.17789302852444933,
+      "lfpr": 0.30093627386695015,
       "heat_days": 174.72727272727272,
       "warm_nights": 145.54545454545453
     },
     "ANDHRAPRADESH:VIZIANAGARAM": {
       "district": "Vizianagaram",
       "state": "Andhra Pradesh",
-      "exposure": 0.27740206320267785,
-      "sensitivity": 0.32923942968311704,
+      "exposure": 0.2774020632026778,
+      "sensitivity": 0.3292394296831167,
       "lfpr": 0.5060748944104263,
       "heat_days": 116.54545454545455,
       "warm_nights": 63.18181818181818
@@ -1751,16 +1751,16 @@
       "district": "Hanumangarh",
       "state": "Rajasthan",
       "exposure": 0.6135621677279908,
-      "sensitivity": 0.17787259500242247,
-      "lfpr": 0.5561104828430578,
+      "sensitivity": 0.17787259500242242,
+      "lfpr": 0.5561104828430574,
       "heat_days": 161.1818181818182,
       "warm_nights": 138.27272727272728
     },
     "MADHYAPRADESH:BETUL": {
       "district": "Betul",
       "state": "Madhya Pradesh",
-      "exposure": 0.23895827711237447,
-      "sensitivity": 0.3590579828384507,
+      "exposure": 0.23895827711237438,
+      "sensitivity": 0.3590579828384506,
       "lfpr": 0.39935351372655487,
       "heat_days": 66.9090909090909,
       "warm_nights": 43.63636363636363
@@ -1768,16 +1768,16 @@
     "GUJARAT:GANDHINAGAR": {
       "district": "Gandhinagar",
       "state": "Gujarat",
-      "exposure": 0.3985533122346,
+      "exposure": 0.39855331223460005,
       "sensitivity": 0.21994030339885698,
-      "lfpr": 0.3312995721794136,
+      "lfpr": 0.3312995721794135,
       "heat_days": 184.36363636363637,
       "warm_nights": 115.45454545454545
     },
     "MAHARASHTRA:CHANDRAPUR": {
       "district": "Chandrapur",
       "state": "Maharashtra",
-      "exposure": 0.43872278758609345,
+      "exposure": 0.43872278758609357,
       "sensitivity": 0.19394679537692794,
       "lfpr": 0.40393179532646434,
       "heat_days": 147.1818181818182,
@@ -1786,9 +1786,9 @@
     "ODISHA:KORAPUT": {
       "district": "Koraput",
       "state": "Odisha",
-      "exposure": 0.14564534282374345,
-      "sensitivity": 0.5341431482120796,
-      "lfpr": 0.7261317416164471,
+      "exposure": 0.14564534282374347,
+      "sensitivity": 0.5341431482120799,
+      "lfpr": 0.726131741616447,
       "heat_days": 70.63636363636364,
       "warm_nights": 11.727272727272727
     },
@@ -1796,7 +1796,7 @@
       "district": "Narmadapuram",
       "state": "Madhya Pradesh",
       "exposure": 0.22814579704162632,
-      "sensitivity": 0.36628119571184375,
+      "sensitivity": 0.36628119571184353,
       "lfpr": 0.3591968587531953,
       "heat_days": 95.45454545454545,
       "warm_nights": 60.09090909090909
@@ -1805,34 +1805,34 @@
       "district": "Mancherial",
       "state": "Telangana",
       "exposure": 0.3764055654040536,
-      "sensitivity": 0.20427807522929964,
-      "lfpr": 0.42428606810173614,
+      "sensitivity": 0.20427807522929947,
+      "lfpr": 0.424286068101736,
       "heat_days": 160.1818181818182,
       "warm_nights": 86.72727272727273
     },
     "UTTARPRADESH:MUZAFFARNAGAR": {
       "district": "Muzaffarnagar",
       "state": "Uttar Pradesh",
-      "exposure": 0.46789294635150785,
-      "sensitivity": 0.1973346995067871,
-      "lfpr": 0.33686643007001343,
+      "exposure": 0.46789294635150774,
+      "sensitivity": 0.19733469950678692,
+      "lfpr": 0.3368664300700135,
       "heat_days": 152.36363636363637,
       "warm_nights": 110.9090909090909
     },
     "ANDHRAPRADESH:WESTGODAVARI": {
       "district": "West Godavari",
       "state": "Andhra Pradesh",
-      "exposure": 0.39096969337001647,
-      "sensitivity": 0.21182115039289626,
-      "lfpr": 0.30774588963288724,
+      "exposure": 0.39096969337001625,
+      "sensitivity": 0.21182115039289603,
+      "lfpr": 0.3077458896328873,
       "heat_days": 201.1818181818182,
       "warm_nights": 162.8181818181818
     },
     "UTTARPRADESH:PILIBHIT": {
       "district": "Pilibhit",
       "state": "Uttar Pradesh",
-      "exposure": 0.4358544102684506,
-      "sensitivity": 0.21125022534636018,
+      "exposure": 0.43585441026845057,
+      "sensitivity": 0.21125022534636007,
       "lfpr": 0.3152462826606387,
       "heat_days": 148.63636363636363,
       "warm_nights": 115.9090909090909
@@ -1842,15 +1842,15 @@
       "state": "Maharashtra",
       "exposure": 0.26814911405214653,
       "sensitivity": 0.30173406572192935,
-      "lfpr": 0.40923282087219964,
+      "lfpr": 0.4092328208721996,
       "heat_days": 104.36363636363636,
       "warm_nights": 154.36363636363637
     },
     "UTTARPRADESH:CHANDAULI": {
       "district": "Chandauli",
       "state": "Uttar Pradesh",
-      "exposure": 0.6198090149998251,
-      "sensitivity": 0.14733428473835503,
+      "exposure": 0.6198090149998252,
+      "sensitivity": 0.14733428473835497,
       "lfpr": 0.467410654436102,
       "heat_days": 177.45454545454547,
       "warm_nights": 148.9090909090909
@@ -1858,8 +1858,8 @@
     "CHHATTISGARH:DURG": {
       "district": "Durg",
       "state": "Chhattisgarh",
-      "exposure": 0.26478465379049276,
-      "sensitivity": 0.28649951973005783,
+      "exposure": 0.2647846537904928,
+      "sensitivity": 0.2864995197300576,
       "lfpr": 0.4635206420027211,
       "heat_days": 123.18181818181819,
       "warm_nights": 71.36363636363636
@@ -1868,7 +1868,7 @@
       "district": "Purba Bardhaman",
       "state": "West Bengal",
       "exposure": 0.5796374310235634,
-      "sensitivity": 0.12744927905235068,
+      "sensitivity": 0.12744927905235062,
       "lfpr": 0.4144870476112889,
       "heat_days": 199.27272727272728,
       "warm_nights": 156.0
@@ -1877,7 +1877,7 @@
       "district": "Jabalpur",
       "state": "Madhya Pradesh",
       "exposure": 0.20636511250118297,
-      "sensitivity": 0.38428994769118135,
+      "sensitivity": 0.38428994769118124,
       "lfpr": 0.4008765768322313,
       "heat_days": 96.18181818181819,
       "warm_nights": 55.09090909090909
@@ -1885,17 +1885,17 @@
     "RAJASTHAN:BIKANER": {
       "district": "Bikaner",
       "state": "Rajasthan",
-      "exposure": 0.5342240627316933,
-      "sensitivity": 0.1869518152102391,
-      "lfpr": 0.44027145303767573,
+      "exposure": 0.5342240627316934,
+      "sensitivity": 0.18695181521023913,
+      "lfpr": 0.4402714530376759,
       "heat_days": 155.36363636363637,
       "warm_nights": 149.54545454545453
     },
     "TAMILNADU:VILUPPURAM": {
       "district": "Viluppuram",
       "state": "Tamil Nadu",
-      "exposure": 0.7024431248894785,
-      "sensitivity": 0.10560230148663692,
+      "exposure": 0.7024431248894784,
+      "sensitivity": 0.10560230148663677,
       "lfpr": 0.5875567042230648,
       "heat_days": 228.1818181818182,
       "warm_nights": 148.63636363636363
@@ -1912,7 +1912,7 @@
     "MAHARASHTRA:NASHIK": {
       "district": "Nashik",
       "state": "Maharashtra",
-      "exposure": 0.12337449068350134,
+      "exposure": 0.12337449068350131,
       "sensitivity": 0.6184841138573037,
       "lfpr": 0.4303906106099652,
       "heat_days": 74.36363636363636,
@@ -1921,17 +1921,17 @@
     "HARYANA:SIRSA": {
       "district": "Sirsa",
       "state": "Haryana",
-      "exposure": 0.5539016398243509,
-      "sensitivity": 0.13863467823236406,
-      "lfpr": 0.4236821248832904,
+      "exposure": 0.5539016398243511,
+      "sensitivity": 0.13863467823236403,
+      "lfpr": 0.4236821248832903,
       "heat_days": 164.9090909090909,
       "warm_nights": 132.9090909090909
     },
     "TELANGANA:MAHABUBNAGAR": {
       "district": "Mahabubnagar",
       "state": "Telangana",
-      "exposure": 0.26222410565214965,
-      "sensitivity": 0.25385106270741065,
+      "exposure": 0.2622241056521497,
+      "sensitivity": 0.2538510627074106,
       "lfpr": 0.5648137742942997,
       "heat_days": 118.81818181818181,
       "warm_nights": 41.72727272727273
@@ -1940,26 +1940,26 @@
       "district": "Belagavi",
       "state": "Karnataka",
       "exposure": 0.12637672988690396,
-      "sensitivity": 0.5584608639453383,
-      "lfpr": 0.41583300445133003,
+      "sensitivity": 0.5584608639453382,
+      "lfpr": 0.4158330044513301,
       "heat_days": 85.0909090909091,
       "warm_nights": 2.8181818181818183
     },
     "CHHATTISGARH:RAIPUR": {
       "district": "Raipur",
       "state": "Chhattisgarh",
-      "exposure": 0.25928251680975367,
-      "sensitivity": 0.2558497443083699,
-      "lfpr": 0.4286292478703423,
+      "exposure": 0.2592825168097536,
+      "sensitivity": 0.25584974430836965,
+      "lfpr": 0.4286292478703421,
       "heat_days": 134.8181818181818,
       "warm_nights": 76.36363636363636
     },
     "TAMILNADU:NAMAKKAL": {
       "district": "Namakkal",
       "state": "Tamil Nadu",
-      "exposure": 0.34765352093340995,
-      "sensitivity": 0.19107550043770383,
-      "lfpr": 0.5966794626726242,
+      "exposure": 0.3476535209334101,
+      "sensitivity": 0.19107550043770385,
+      "lfpr": 0.5966794626726243,
       "heat_days": 244.63636363636363,
       "warm_nights": 33.0
     },
@@ -1976,7 +1976,7 @@
       "district": "Khammam",
       "state": "Telangana",
       "exposure": 0.5969595922484785,
-      "sensitivity": 0.10383577038884549,
+      "sensitivity": 0.1038357703888454,
       "lfpr": 0.4448640774016303,
       "heat_days": 217.1818181818182,
       "warm_nights": 96.54545454545455
@@ -1986,32 +1986,32 @@
       "state": "Telangana",
       "exposure": 0.1952259497310931,
       "sensitivity": 0.3149493993129308,
-      "lfpr": 0.5693887280633714,
+      "lfpr": 0.5693887280633713,
       "heat_days": 103.9090909090909,
       "warm_nights": 51.18181818181818
     },
     "UTTARAKHAND:NAINITAL": {
       "district": "Nainital",
       "state": "Uttarakhand",
-      "exposure": 0.1375386108255796,
-      "sensitivity": 0.5538137742745725,
-      "lfpr": 0.4212461489624923,
+      "exposure": 0.13753861082557958,
+      "sensitivity": 0.5538137742745722,
+      "lfpr": 0.42124614896249224,
       "heat_days": 62.09090909090909,
       "warm_nights": 32.45454545454545
     },
     "ANDHRAPRADESH:CHITTOOR": {
       "district": "Chittoor",
       "state": "Andhra Pradesh",
-      "exposure": 0.3258609178110421,
-      "sensitivity": 0.20433495576259836,
-      "lfpr": 0.43796290397398524,
+      "exposure": 0.32586091781104204,
+      "sensitivity": 0.20433495576259822,
+      "lfpr": 0.4379629039739853,
       "heat_days": 169.63636363636363,
       "warm_nights": 22.0
     },
     "UTTARPRADESH:KANPURNAGAR": {
       "district": "Kanpur Nagar",
       "state": "Uttar Pradesh",
-      "exposure": 0.4452540081124021,
+      "exposure": 0.4452540081124022,
       "sensitivity": 0.1622737059685737,
       "lfpr": 0.2808840938991579,
       "heat_days": 171.9090909090909,
@@ -2020,9 +2020,9 @@
     "GUJARAT:MAHESANA": {
       "district": "Mahesana",
       "state": "Gujarat",
-      "exposure": 0.4679998964125141,
+      "exposure": 0.46799989641251427,
       "sensitivity": 0.13231533807565823,
-      "lfpr": 0.42791137391586165,
+      "lfpr": 0.42791137391586176,
       "heat_days": 176.36363636363637,
       "warm_nights": 110.45454545454545
     },
@@ -2038,8 +2038,8 @@
     "TAMILNADU:SALEM": {
       "district": "Salem",
       "state": "Tamil Nadu",
-      "exposure": 0.3032448213212191,
-      "sensitivity": 0.18218323024576447,
+      "exposure": 0.30324482132121916,
+      "sensitivity": 0.18218323024576452,
       "lfpr": 0.5352078273050992,
       "heat_days": 229.8181818181818,
       "warm_nights": 24.454545454545453
@@ -2048,7 +2048,7 @@
       "district": "Haveri",
       "state": "Karnataka",
       "exposure": 0.13412422185259165,
-      "sensitivity": 0.4247146213686458,
+      "sensitivity": 0.4247146213686457,
       "lfpr": 0.4088777232277181,
       "heat_days": 90.54545454545455,
       "warm_nights": 1.8181818181818181
@@ -2057,8 +2057,8 @@
       "district": "Balaghat",
       "state": "Madhya Pradesh",
       "exposure": 0.2944205745204181,
-      "sensitivity": 0.18841224901848766,
-      "lfpr": 0.47357593830254496,
+      "sensitivity": 0.18841224901848758,
+      "lfpr": 0.473575938302545,
       "heat_days": 93.0,
       "warm_nights": 53.90909090909091
     },
@@ -2066,16 +2066,16 @@
       "district": "Sirmaur",
       "state": "Himachal Pradesh",
       "exposure": 0.07074781861006127,
-      "sensitivity": 0.8305195037282608,
-      "lfpr": 0.6185006723929011,
+      "sensitivity": 0.8305195037282602,
+      "lfpr": 0.6185006723929012,
       "heat_days": 29.09090909090909,
       "warm_nights": 12.0
     },
     "TAMILNADU:DINDIGUL": {
       "district": "Dindigul",
       "state": "Tamil Nadu",
-      "exposure": 0.2863639617271123,
-      "sensitivity": 0.1789701737123234,
+      "exposure": 0.28636396172711237,
+      "sensitivity": 0.17897017371232343,
       "lfpr": 0.4080587834825914,
       "heat_days": 195.27272727272728,
       "warm_nights": 20.272727272727273
@@ -2084,7 +2084,7 @@
       "district": "Bareilly",
       "state": "Uttar Pradesh",
       "exposure": 0.3760458625520831,
-      "sensitivity": 0.1570975705721782,
+      "sensitivity": 0.15709757057217816,
       "lfpr": 0.3370832880896362,
       "heat_days": 155.0909090909091,
       "warm_nights": 119.63636363636364
@@ -2092,9 +2092,9 @@
     "TAMILNADU:KRISHNAGIRI": {
       "district": "Krishnagiri",
       "state": "Tamil Nadu",
-      "exposure": 0.15085505891089726,
-      "sensitivity": 0.3095853178732656,
-      "lfpr": 0.5080756543043303,
+      "exposure": 0.15085505891089723,
+      "sensitivity": 0.3095853178732654,
+      "lfpr": 0.5080756543043304,
       "heat_days": 114.36363636363636,
       "warm_nights": 2.727272727272727
     },
@@ -2102,8 +2102,8 @@
       "district": "Uttar Dinajpur",
       "state": "West Bengal",
       "exposure": 0.5820551565415922,
-      "sensitivity": 0.07791789317318386,
-      "lfpr": 0.5072728229006022,
+      "sensitivity": 0.07791789317318391,
+      "lfpr": 0.5072728229006024,
       "heat_days": 171.9090909090909,
       "warm_nights": 134.45454545454547
     },
@@ -2111,8 +2111,8 @@
       "district": "Rajanna Sircilla",
       "state": "Telangana",
       "exposure": 0.1935513651435413,
-      "sensitivity": 0.2300136806999938,
-      "lfpr": 0.5581579130496092,
+      "sensitivity": 0.23001368069999373,
+      "lfpr": 0.558157913049609,
       "heat_days": 122.63636363636364,
       "warm_nights": 63.27272727272727
     },
@@ -2120,17 +2120,17 @@
       "district": "Karur",
       "state": "Tamil Nadu",
       "exposure": 0.3272594822821113,
-      "sensitivity": 0.13778852176019288,
-      "lfpr": 0.5623165330883413,
+      "sensitivity": 0.13778852176019282,
+      "lfpr": 0.5623165330883414,
       "heat_days": 264.54545454545456,
       "warm_nights": 50.90909090909091
     },
     "UTTARPRADESH:BUDAUN": {
       "district": "Budaun",
       "state": "Uttar Pradesh",
-      "exposure": 0.5684616059722261,
-      "sensitivity": 0.09348325257811278,
-      "lfpr": 0.37994450159220117,
+      "exposure": 0.568461605972226,
+      "sensitivity": 0.09348325257811274,
+      "lfpr": 0.3799445015922013,
       "heat_days": 161.0909090909091,
       "warm_nights": 127.0
     },
@@ -2138,17 +2138,17 @@
       "district": "Saharanpur",
       "state": "Uttar Pradesh",
       "exposure": 0.32672410582409717,
-      "sensitivity": 0.15888994124654995,
-      "lfpr": 0.26149146238521986,
+      "sensitivity": 0.15888994124654982,
+      "lfpr": 0.2614914623852199,
       "heat_days": 131.8181818181818,
       "warm_nights": 95.27272727272727
     },
     "UTTARPRADESH:FIROZABAD": {
       "district": "Firozabad",
       "state": "Uttar Pradesh",
-      "exposure": 0.2951339011759696,
-      "sensitivity": 0.16516121953787075,
-      "lfpr": 0.22773778550730125,
+      "exposure": 0.29513390117596955,
+      "sensitivity": 0.16516121953787063,
+      "lfpr": 0.22773778550730128,
       "heat_days": 168.45454545454547,
       "warm_nights": 136.8181818181818
     },
@@ -2156,8 +2156,8 @@
       "district": "Kolar",
       "state": "Karnataka",
       "exposure": 0.10544724184581322,
-      "sensitivity": 0.39848988298035976,
-      "lfpr": 0.3880532147776154,
+      "sensitivity": 0.3984898829803596,
+      "lfpr": 0.38805321477761556,
       "heat_days": 71.18181818181819,
       "warm_nights": 1.0909090909090908
     },
@@ -2165,8 +2165,8 @@
       "district": "Chhindwara",
       "state": "Madhya Pradesh",
       "exposure": 0.20176230862554626,
-      "sensitivity": 0.2093284446272873,
-      "lfpr": 0.3168082489314766,
+      "sensitivity": 0.20932844462728725,
+      "lfpr": 0.3168082489314765,
       "heat_days": 70.18181818181819,
       "warm_nights": 45.45454545454545
     },
@@ -2174,8 +2174,8 @@
       "district": "Sangli",
       "state": "Maharashtra",
       "exposure": 0.13868855706361705,
-      "sensitivity": 0.2958790741195139,
-      "lfpr": 0.4621797466036644,
+      "sensitivity": 0.2958790741195138,
+      "lfpr": 0.4621797466036646,
       "heat_days": 81.63636363636364,
       "warm_nights": 8.454545454545455
     },
@@ -2183,8 +2183,8 @@
       "district": "Kota",
       "state": "Rajasthan",
       "exposure": 0.32526477229497386,
-      "sensitivity": 0.15987965611073032,
-      "lfpr": 0.3544475970461946,
+      "sensitivity": 0.15987965611073024,
+      "lfpr": 0.3544475970461945,
       "heat_days": 141.0,
       "warm_nights": 94.72727272727273
     },
@@ -2192,7 +2192,7 @@
       "district": "Khordha",
       "state": "Odisha",
       "exposure": 0.46608567493786485,
-      "sensitivity": 0.0807327338511538,
+      "sensitivity": 0.08073273385115376,
       "lfpr": 0.30945375502544686,
       "heat_days": 184.72727272727272,
       "warm_nights": 183.63636363636363
@@ -2200,9 +2200,9 @@
     "KARNATAKA:DAVANAGERE": {
       "district": "Davanagere",
       "state": "Karnataka",
-      "exposure": 0.10928301611419561,
-      "sensitivity": 0.3411533858781991,
-      "lfpr": 0.4058343452126781,
+      "exposure": 0.1092830161141956,
+      "sensitivity": 0.341153385878199,
+      "lfpr": 0.405834345212678,
       "heat_days": 87.18181818181819,
       "warm_nights": 2.090909090909091
     },
@@ -2210,7 +2210,7 @@
       "district": "Sri Potti Sriramulu Nellore",
       "state": "Andhra Pradesh",
       "exposure": 0.5181507616028502,
-      "sensitivity": 0.07369702433179044,
+      "sensitivity": 0.0736970243317904,
       "lfpr": 0.503300924405659,
       "heat_days": 208.27272727272728,
       "warm_nights": 200.63636363636363
@@ -2219,8 +2219,8 @@
       "district": "Nagpur",
       "state": "Maharashtra",
       "exposure": 0.20207813080194234,
-      "sensitivity": 0.18229282621436965,
-      "lfpr": 0.3463450822495531,
+      "sensitivity": 0.18229282621436957,
+      "lfpr": 0.3463450822495533,
       "heat_days": 129.36363636363637,
       "warm_nights": 78.0
     },
@@ -2228,34 +2228,34 @@
       "district": "Jalpaiguri",
       "state": "West Bengal",
       "exposure": 0.17094656979626466,
-      "sensitivity": 0.18965662853509774,
-      "lfpr": 0.43826923239791177,
+      "sensitivity": 0.18965662853509768,
+      "lfpr": 0.4382692323979119,
       "heat_days": 60.81818181818182,
       "warm_nights": 31.818181818181817
     },
     "WESTBENGAL:NORTH24PARGANAS": {
       "district": "North Twenty Four Parganas",
       "state": "West Bengal",
-      "exposure": 0.2387976257489761,
-      "sensitivity": 0.13511925634336555,
-      "lfpr": 0.3545844378260029,
+      "exposure": 0.23879762574897603,
+      "sensitivity": 0.13511925634336544,
+      "lfpr": 0.35458443782600285,
       "heat_days": 201.36363636363637,
       "warm_nights": 169.63636363636363
     },
     "WESTBENGAL:NADIA": {
       "district": "Nadia",
       "state": "West Bengal",
-      "exposure": 0.4020689127683924,
-      "sensitivity": 0.07728773007938687,
-      "lfpr": 0.37227475719542896,
+      "exposure": 0.40206891276839235,
+      "sensitivity": 0.07728773007938683,
+      "lfpr": 0.3722747571954292,
       "heat_days": 200.8181818181818,
       "warm_nights": 159.36363636363637
     },
     "HARYANA:HISAR": {
       "district": "Hisar",
       "state": "Haryana",
-      "exposure": 0.49064782067059615,
-      "sensitivity": 0.0645058091050176,
+      "exposure": 0.4906478206705961,
+      "sensitivity": 0.06450580910501758,
       "lfpr": 0.325794475543421,
       "heat_days": 164.0,
       "warm_nights": 129.1818181818182
@@ -2263,9 +2263,9 @@
     "KARNATAKA:CHIKKABALLAPURA": {
       "district": "Chikkaballapura",
       "state": "Karnataka",
-      "exposure": 0.07788717462689031,
+      "exposure": 0.07788717462689032,
       "sensitivity": 0.3793567445521235,
-      "lfpr": 0.45558722876750796,
+      "lfpr": 0.45558722876750785,
       "heat_days": 63.36363636363637,
       "warm_nights": 1.8181818181818181
     },
@@ -2273,8 +2273,8 @@
       "district": "Panchkula",
       "state": "Haryana",
       "exposure": 0.10992731890619281,
-      "sensitivity": 0.2751809895277791,
-      "lfpr": 0.35634128880090166,
+      "sensitivity": 0.27518098952777903,
+      "lfpr": 0.3563412888009015,
       "heat_days": 85.72727272727273,
       "warm_nights": 60.18181818181818
     },
@@ -2282,8 +2282,8 @@
       "district": "Cuddalore",
       "state": "Tamil Nadu",
       "exposure": 0.7133184146195694,
-      "sensitivity": 0.038367907595571855,
-      "lfpr": 0.5488986075279405,
+      "sensitivity": 0.03836790759557182,
+      "lfpr": 0.5488986075279403,
       "heat_days": 224.63636363636363,
       "warm_nights": 188.63636363636363
     },
@@ -2291,17 +2291,17 @@
       "district": "Indore",
       "state": "Madhya Pradesh",
       "exposure": 0.10780323644565792,
-      "sensitivity": 0.2674002849949916,
-      "lfpr": 0.3457480122366752,
+      "sensitivity": 0.2674002849949915,
+      "lfpr": 0.3457480122366751,
       "heat_days": 97.81818181818181,
       "warm_nights": 50.54545454545455
     },
     "KARNATAKA:HASSAN": {
       "district": "Hassan",
       "state": "Karnataka",
-      "exposure": 0.0689369888390044,
-      "sensitivity": 0.39700870503420604,
-      "lfpr": 0.3588549489367676,
+      "exposure": 0.06893698883900441,
+      "sensitivity": 0.397008705034206,
+      "lfpr": 0.35885494893676767,
       "heat_days": 47.0,
       "warm_nights": 0.09090909090909091
     },
@@ -2309,7 +2309,7 @@
       "district": "Erode",
       "state": "Tamil Nadu",
       "exposure": 0.22158272332898477,
-      "sensitivity": 0.11737073937676758,
+      "sensitivity": 0.11737073937676754,
       "lfpr": 0.5438125031209596,
       "heat_days": 187.8181818181818,
       "warm_nights": 20.727272727272727
@@ -2317,36 +2317,36 @@
     "KARNATAKA:DHARWAD": {
       "district": "Dharwad",
       "state": "Karnataka",
-      "exposure": 0.08187104640103754,
-      "sensitivity": 0.32287188750448537,
-      "lfpr": 0.327079766789635,
+      "exposure": 0.08187104640103755,
+      "sensitivity": 0.32287188750448526,
+      "lfpr": 0.32707976678963496,
       "heat_days": 83.72727272727273,
       "warm_nights": 1.8181818181818181
     },
     "MAHARASHTRA:KOLHAPUR": {
       "district": "Kolhapur",
       "state": "Maharashtra",
-      "exposure": 0.11574492609318014,
-      "sensitivity": 0.23017220383532835,
-      "lfpr": 0.4609446353149775,
+      "exposure": 0.11574492609318011,
+      "sensitivity": 0.2301722038353283,
+      "lfpr": 0.4609446353149776,
       "heat_days": 86.63636363636364,
       "warm_nights": 2.6363636363636362
     },
     "TAMILNADU:TIRUPPUR": {
       "district": "Tiruppur",
       "state": "Tamil Nadu",
-      "exposure": 0.22672595004543278,
-      "sensitivity": 0.11007090927755499,
-      "lfpr": 0.5726596611091187,
+      "exposure": 0.2267259500454328,
+      "sensitivity": 0.11007090927755495,
+      "lfpr": 0.5726596611091188,
       "heat_days": 190.54545454545453,
       "warm_nights": 27.363636363636363
     },
     "TAMILNADU:TIRUVANNAMALAI": {
       "district": "Tiruvannamalai",
       "state": "Tamil Nadu",
-      "exposure": 0.48652452685825975,
-      "sensitivity": 0.04889838711035167,
-      "lfpr": 0.5817921667574497,
+      "exposure": 0.4865245268582597,
+      "sensitivity": 0.048898387110351556,
+      "lfpr": 0.58179216675745,
       "heat_days": 226.36363636363637,
       "warm_nights": 56.81818181818182
     },
@@ -2355,14 +2355,14 @@
       "state": "Gujarat",
       "exposure": 0.1474844417233018,
       "sensitivity": 0.16191056486707484,
-      "lfpr": 0.45060356242541816,
+      "lfpr": 0.45060356242541805,
       "heat_days": 102.36363636363636,
       "warm_nights": 188.45454545454547
     },
     "ASSAM:LAKHIMPUR": {
       "district": "Lakhimpur",
       "state": "Assam",
-      "exposure": 0.1718653717380694,
+      "exposure": 0.17186537173806946,
       "sensitivity": 0.13940382306547489,
       "lfpr": 0.5582069787222287,
       "heat_days": 67.81818181818181,
@@ -2372,7 +2372,7 @@
       "district": "Tumakuru",
       "state": "Karnataka",
       "exposure": 0.06857467560894046,
-      "sensitivity": 0.29586907815896474,
+      "sensitivity": 0.2958690781589646,
       "lfpr": 0.43032760036676926,
       "heat_days": 58.90909090909091,
       "warm_nights": 2.6363636363636362
@@ -2380,8 +2380,8 @@
     "GUJARAT:BHARUCH": {
       "district": "Bharuch",
       "state": "Gujarat",
-      "exposure": 0.3578935418891803,
-      "sensitivity": 0.05841316183730578,
+      "exposure": 0.3578935418891804,
+      "sensitivity": 0.05841316183730574,
       "lfpr": 0.4761960360929836,
       "heat_days": 174.63636363636363,
       "warm_nights": 135.54545454545453
@@ -2390,17 +2390,17 @@
       "district": "Kalaburagi",
       "state": "Karnataka",
       "exposure": 0.30432118819249226,
-      "sensitivity": 0.06417965015953077,
-      "lfpr": 0.22425976444110035,
+      "sensitivity": 0.06417965015953074,
+      "lfpr": 0.22425976444110032,
       "heat_days": 127.18181818181819,
       "warm_nights": 51.63636363636363
     },
     "KARNATAKA:MANDYA": {
       "district": "Mandya",
       "state": "Karnataka",
-      "exposure": 0.10748829668887168,
-      "sensitivity": 0.17899362309218075,
-      "lfpr": 0.4606841619186526,
+      "exposure": 0.10748829668887169,
+      "sensitivity": 0.1789936230921807,
+      "lfpr": 0.4606841619186527,
       "heat_days": 68.45454545454545,
       "warm_nights": 2.272727272727273
     },
@@ -2408,7 +2408,7 @@
       "district": "Dima Hasao",
       "state": "Assam",
       "exposure": 0.10251288587100815,
-      "sensitivity": 0.19893466631245588,
+      "sensitivity": 0.1989346663124559,
       "lfpr": 0.48127114432847823,
       "heat_days": 72.45454545454545,
       "warm_nights": 0.8181818181818182
@@ -2417,15 +2417,15 @@
       "district": "Kanniyakumari",
       "state": "Tamil Nadu",
       "exposure": 0.22750658145991987,
-      "sensitivity": 0.0732079602573635,
-      "lfpr": 0.3421713565990744,
+      "sensitivity": 0.07320796025736345,
+      "lfpr": 0.34217135659907433,
       "heat_days": 78.0909090909091,
       "warm_nights": 181.36363636363637
     },
     "TELANGANA:NIZAMABAD": {
       "district": "Nizamabad",
       "state": "Telangana",
-      "exposure": 0.12795144398951916,
+      "exposure": 0.12795144398951913,
       "sensitivity": 0.12418979360241703,
       "lfpr": 0.4851045170684433,
       "heat_days": 121.54545454545455,
@@ -2435,8 +2435,8 @@
       "district": "Madurai",
       "state": "Tamil Nadu",
       "exposure": 0.2629036011006673,
-      "sensitivity": 0.060451903439797394,
-      "lfpr": 0.4414716202062024,
+      "sensitivity": 0.06045190343979735,
+      "lfpr": 0.4414716202062025,
       "heat_days": 241.9090909090909,
       "warm_nights": 42.27272727272727
     },
@@ -2444,25 +2444,25 @@
       "district": "Vadodara",
       "state": "Gujarat",
       "exposure": 0.3248975538931078,
-      "sensitivity": 0.04211349457213822,
-      "lfpr": 0.4414206296318336,
+      "sensitivity": 0.04211349457213821,
+      "lfpr": 0.44142062963183365,
       "heat_days": 184.54545454545453,
       "warm_nights": 121.18181818181819
     },
     "KARNATAKA:UTTARAKANNADA": {
       "district": "Uttara Kannada",
       "state": "Karnataka",
-      "exposure": 0.11071141594573414,
-      "sensitivity": 0.10970552744560826,
-      "lfpr": 0.38735508519341694,
+      "exposure": 0.11071141594573418,
+      "sensitivity": 0.10970552744560821,
+      "lfpr": 0.387355085193417,
       "heat_days": 83.54545454545455,
       "warm_nights": 29.90909090909091
     },
     "ODISHA:BALESHWAR": {
       "district": "Baleshwar",
       "state": "Odisha",
-      "exposure": 0.620000060757219,
-      "sensitivity": 0.0161828329108647,
+      "exposure": 0.6200000607572191,
+      "sensitivity": 0.016182832910864697,
       "lfpr": 0.44115674888962253,
       "heat_days": 177.0,
       "warm_nights": 184.1818181818182
@@ -2471,7 +2471,7 @@
       "district": "The Nilgiris",
       "state": "Tamil Nadu",
       "exposure": 0.07846165006448223,
-      "sensitivity": 0.13000022264013622,
+      "sensitivity": 0.1300002226401361,
       "lfpr": 0.530169440666495,
       "heat_days": 54.18181818181818,
       "warm_nights": 0.0
@@ -2479,27 +2479,27 @@
     "TELANGANA:RANGAREDDY": {
       "district": "Rangareddy",
       "state": "Telangana",
-      "exposure": 0.08237112993447863,
-      "sensitivity": 0.1138627195462772,
-      "lfpr": 0.3505162440603261,
+      "exposure": 0.08237112993447865,
+      "sensitivity": 0.1138627195462771,
+      "lfpr": 0.35051624406032617,
       "heat_days": 106.72727272727273,
       "warm_nights": 43.09090909090909
     },
     "MAHARASHTRA:PUNE": {
       "district": "Pune",
       "state": "Maharashtra",
-      "exposure": 0.052859131572125115,
-      "sensitivity": 0.1805158506988266,
-      "lfpr": 0.40984182063784225,
+      "exposure": 0.05285913157212511,
+      "sensitivity": 0.18051585069882645,
+      "lfpr": 0.4098418206378423,
       "heat_days": 71.81818181818181,
       "warm_nights": 1.9090909090909092
     },
     "GUJARAT:KACHCHH": {
       "district": "Kachchh",
       "state": "Gujarat",
-      "exposure": 0.29325355388682167,
-      "sensitivity": 0.03206821760354352,
-      "lfpr": 0.21624953642021066,
+      "exposure": 0.29325355388682156,
+      "sensitivity": 0.03206821760354351,
+      "lfpr": 0.2162495364202107,
       "heat_days": 213.1818181818182,
       "warm_nights": 134.45454545454547
     },
@@ -2507,26 +2507,26 @@
       "district": "Theni",
       "state": "Tamil Nadu",
       "exposure": 0.08826059117274303,
-      "sensitivity": 0.097944523519164,
-      "lfpr": 0.5376571815529629,
+      "sensitivity": 0.09794452351916401,
+      "lfpr": 0.5376571815529628,
       "heat_days": 73.27272727272727,
       "warm_nights": 0.9090909090909091
     },
     "HIMACHALPRADESH:SOLAN": {
       "district": "Solan",
       "state": "Himachal Pradesh",
-      "exposure": 0.028156910081615368,
-      "sensitivity": 0.3433536425452451,
-      "lfpr": 0.5665355076022055,
+      "exposure": 0.028156910081615364,
+      "sensitivity": 0.343353642545245,
+      "lfpr": 0.5665355076022054,
       "heat_days": 16.363636363636363,
       "warm_nights": 10.636363636363637
     },
     "KERALA:THIRUVANANTHAPURAM": {
       "district": "Thiruvananthapuram",
       "state": "Kerala",
-      "exposure": 0.20790104603796156,
-      "sensitivity": 0.04188893639346143,
-      "lfpr": 0.5199425301302795,
+      "exposure": 0.2079010460379616,
+      "sensitivity": 0.041888936393461494,
+      "lfpr": 0.5199425301302794,
       "heat_days": 72.54545454545455,
       "warm_nights": 191.27272727272728
     },
@@ -2534,25 +2534,25 @@
       "district": "Kullu",
       "state": "Himachal Pradesh",
       "exposure": 0.0,
-      "sensitivity": 0.9432792579968521,
-      "lfpr": 0.675821082041257,
+      "sensitivity": 0.9432792579968514,
+      "lfpr": 0.6758210820412571,
       "heat_days": 0.0,
       "warm_nights": 0.0
     },
     "TAMILNADU:VELLORE": {
       "district": "Vellore",
       "state": "Tamil Nadu",
-      "exposure": 0.19293620436472014,
-      "sensitivity": 0.04117796639949889,
-      "lfpr": 0.3932470185839051,
+      "exposure": 0.19293620436472017,
+      "sensitivity": 0.041177966399498854,
+      "lfpr": 0.39324701858390504,
       "heat_days": 188.0,
       "warm_nights": 23.09090909090909
     },
     "KARNATAKA:BENGALURURURAL": {
       "district": "Bengaluru (Rural)",
       "state": "Karnataka",
-      "exposure": 0.04844305972299681,
-      "sensitivity": 0.1658416018906106,
+      "exposure": 0.04844305972299682,
+      "sensitivity": 0.16584160189061065,
       "lfpr": 0.30476821059669484,
       "heat_days": 57.36363636363637,
       "warm_nights": 1.5454545454545454
@@ -2561,7 +2561,7 @@
       "district": "Kollam",
       "state": "Kerala",
       "exposure": 0.1889120225540475,
-      "sensitivity": 0.0387515793222273,
+      "sensitivity": 0.03875157932222727,
       "lfpr": 0.46734969125364606,
       "heat_days": 76.0,
       "warm_nights": 74.27272727272727
@@ -2569,9 +2569,9 @@
     "KARNATAKA:MYSURU": {
       "district": "Mysuru",
       "state": "Karnataka",
-      "exposure": 0.06757909328012433,
-      "sensitivity": 0.10909122542074022,
-      "lfpr": 0.4582954253073159,
+      "exposure": 0.06757909328012435,
+      "sensitivity": 0.10909122542074012,
+      "lfpr": 0.4582954253073158,
       "heat_days": 57.36363636363637,
       "warm_nights": 1.0
     },
@@ -2579,7 +2579,7 @@
       "district": "Mandi",
       "state": "Himachal Pradesh",
       "exposure": 0.0,
-      "sensitivity": 0.7662368939090833,
+      "sensitivity": 0.7662368939090827,
       "lfpr": 0.6960526350022616,
       "heat_days": 0.0,
       "warm_nights": 0.0
@@ -2587,9 +2587,9 @@
     "JHARKHAND:JAMTARA": {
       "district": "Jamtara",
       "state": "Jharkhand",
-      "exposure": 0.6226486494325268,
+      "exposure": 0.6226486494325271,
       "sensitivity": 1.0,
-      "lfpr": 0.38937515823059393,
+      "lfpr": 0.38937515823059404,
       "heat_days": 167.9090909090909,
       "warm_nights": 116.81818181818181
     },
@@ -2597,8 +2597,8 @@
       "district": "Chamoli",
       "state": "Uttarakhand",
       "exposure": 0.0,
-      "sensitivity": 0.658913500749839,
-      "lfpr": 0.5532088723903416,
+      "sensitivity": 0.6589135007498389,
+      "lfpr": 0.5532088723903417,
       "heat_days": 0.0,
       "warm_nights": 0.0
     },
@@ -2606,8 +2606,8 @@
       "district": "Shimla",
       "state": "Himachal Pradesh",
       "exposure": 0.0,
-      "sensitivity": 0.552309015946969,
-      "lfpr": 0.5775129086056658,
+      "sensitivity": 0.5523090159469685,
+      "lfpr": 0.577512908605666,
       "heat_days": 0.0,
       "warm_nights": 0.0
     },
@@ -2615,7 +2615,7 @@
       "district": "Palamu",
       "state": "Jharkhand",
       "exposure": 0.5475612919988703,
-      "sensitivity": 0.8172352041413697,
+      "sensitivity": 0.81723520414137,
       "lfpr": 0.4985779384068688,
       "heat_days": 140.0909090909091,
       "warm_nights": 99.63636363636364
@@ -2624,8 +2624,8 @@
       "district": "Krishna",
       "state": "Andhra Pradesh",
       "exposure": 0.488927596463695,
-      "sensitivity": 0.0058768282880998545,
-      "lfpr": 0.4296646646642786,
+      "sensitivity": 0.0058768282880998024,
+      "lfpr": 0.4296646646642787,
       "heat_days": 224.8181818181818,
       "warm_nights": 157.27272727272728
     },
@@ -2633,16 +2633,16 @@
       "district": "Pithoragarh",
       "state": "Uttarakhand",
       "exposure": 0.0,
-      "sensitivity": 0.5285808254427581,
-      "lfpr": 0.532210748198723,
+      "sensitivity": 0.5285808254427579,
+      "lfpr": 0.5322107481987232,
       "heat_days": 0.0,
       "warm_nights": 0.0
     },
     "JHARKHAND:DUMKA": {
       "district": "Dumka",
       "state": "Jharkhand",
-      "exposure": 0.6579739508724762,
-      "sensitivity": 0.6333296053843269,
+      "exposure": 0.6579739508724763,
+      "sensitivity": 0.6333296053843266,
       "lfpr": 0.47947914960170107,
       "heat_days": 174.27272727272728,
       "warm_nights": 129.45454545454547
@@ -2650,8 +2650,8 @@
     "JHARKHAND:GARHWA": {
       "district": "Garhwa",
       "state": "Jharkhand",
-      "exposure": 0.4697740612587906,
-      "sensitivity": 0.880786234484376,
+      "exposure": 0.4697740612587907,
+      "sensitivity": 0.8807862344843758,
       "lfpr": 0.5344039160253274,
       "heat_days": 120.72727272727273,
       "warm_nights": 83.54545454545455
@@ -2669,7 +2669,7 @@
       "district": "Saraikela-Kharsawan",
       "state": "Jharkhand",
       "exposure": 0.44666732599788267,
-      "sensitivity": 0.8393009710400583,
+      "sensitivity": 0.8393009710400581,
       "lfpr": 0.3741584942448672,
       "heat_days": 157.0909090909091,
       "warm_nights": 77.0
@@ -2677,8 +2677,8 @@
     "JHARKHAND:DHANBAD": {
       "district": "Dhanbad",
       "state": "Jharkhand",
-      "exposure": 0.42237992586340334,
-      "sensitivity": 0.8323835770984412,
+      "exposure": 0.4223799258634034,
+      "sensitivity": 0.8323835770984409,
       "lfpr": 0.2500885421586415,
       "heat_days": 156.0909090909091,
       "warm_nights": 91.72727272727273
@@ -2686,9 +2686,9 @@
     "TAMILNADU:TIRUCHIRAPPALLI": {
       "district": "Tiruchirappalli",
       "state": "Tamil Nadu",
-      "exposure": 0.35742176571479084,
+      "exposure": 0.35742176571479095,
       "sensitivity": 0.0,
-      "lfpr": 0.4833484617487719,
+      "lfpr": 0.4833484617487718,
       "heat_days": 259.45454545454544,
       "warm_nights": 69.9090909090909
     },
@@ -2696,7 +2696,7 @@
       "district": "West Tripura",
       "state": "Tripura",
       "exposure": 0.3322056707426282,
-      "sensitivity": 0.0041466408129041095,
+      "sensitivity": 0.0041466408129040835,
       "lfpr": 0.33759159618357093,
       "heat_days": 181.0909090909091,
       "warm_nights": 133.36363636363637
@@ -2705,7 +2705,7 @@
       "district": "Giridih",
       "state": "Jharkhand",
       "exposure": 0.4777494279882133,
-      "sensitivity": 0.674390059343764,
+      "sensitivity": 0.6743900593437636,
       "lfpr": 0.5470205405801138,
       "heat_days": 148.54545454545453,
       "warm_nights": 91.18181818181819
@@ -2714,7 +2714,7 @@
       "district": "Tehri Garhwal",
       "state": "Uttarakhand",
       "exposure": 0.0,
-      "sensitivity": 0.40464104088461483,
+      "sensitivity": 0.4046410408846147,
       "lfpr": 0.5633314263620065,
       "heat_days": 0.0,
       "warm_nights": 0.0
@@ -2723,7 +2723,7 @@
       "district": "Tenkasi",
       "state": "Tamil Nadu",
       "exposure": 0.18689536962574485,
-      "sensitivity": 0.017602149011376376,
+      "sensitivity": 0.01760214901137635,
       "lfpr": 0.5659276301689445,
       "heat_days": 171.9090909090909,
       "warm_nights": 16.09090909090909
@@ -2731,8 +2731,8 @@
     "KERALA:THRISSUR": {
       "district": "Thrissur",
       "state": "Kerala",
-      "exposure": 0.15669839677041517,
-      "sensitivity": 0.02131023689372526,
+      "exposure": 0.15669839677041514,
+      "sensitivity": 0.021310236893725205,
       "lfpr": 0.4546372328740196,
       "heat_days": 122.27272727272727,
       "warm_nights": 119.81818181818181
@@ -2741,8 +2741,8 @@
       "district": "Koderma",
       "state": "Jharkhand",
       "exposure": 0.4940391638816046,
-      "sensitivity": 0.6324049174133006,
-      "lfpr": 0.5346253210831461,
+      "sensitivity": 0.6324049174133003,
+      "lfpr": 0.5346253210831462,
       "heat_days": 153.72727272727272,
       "warm_nights": 99.0909090909091
     },
@@ -2750,8 +2750,8 @@
       "district": "Chamba",
       "state": "Himachal Pradesh",
       "exposure": 0.0,
-      "sensitivity": 0.35411380309559365,
-      "lfpr": 0.70651567606036,
+      "sensitivity": 0.3541138030955936,
+      "lfpr": 0.7065156760603601,
       "heat_days": 0.0,
       "warm_nights": 0.0
     },
@@ -2759,7 +2759,7 @@
       "district": "Thane",
       "state": "Maharashtra",
       "exposure": 0.0792662551258456,
-      "sensitivity": 0.04153061286389085,
+      "sensitivity": 0.04153061286389084,
       "lfpr": 0.2843356073986456,
       "heat_days": 137.36363636363637,
       "warm_nights": 93.18181818181819
@@ -2767,8 +2767,8 @@
     "UTTARAKHAND:DEHRADUN": {
       "district": "Dehradun",
       "state": "Uttarakhand",
-      "exposure": 0.0007642806116833761,
-      "sensitivity": 0.3434435483529131,
+      "exposure": 0.0007642806116833763,
+      "sensitivity": 0.34344354835291296,
       "lfpr": 0.30520400196127756,
       "heat_days": 1.9090909090909092,
       "warm_nights": 0.36363636363636365
@@ -2776,9 +2776,9 @@
     "JHARKHAND:WESTSINGHBHUM": {
       "district": "Pashchimi Singhbhum",
       "state": "Jharkhand",
-      "exposure": 0.3127832784680469,
-      "sensitivity": 0.849539044940975,
-      "lfpr": 0.5573465491174578,
+      "exposure": 0.3127832784680468,
+      "sensitivity": 0.8495390449409747,
+      "lfpr": 0.5573465491174577,
       "heat_days": 123.27272727272727,
       "warm_nights": 40.36363636363637
     },
@@ -2786,8 +2786,8 @@
       "district": "Purbi Singhbhum",
       "state": "Jharkhand",
       "exposure": 0.43583184914994244,
-      "sensitivity": 0.5939762413448163,
-      "lfpr": 0.296424917201629,
+      "sensitivity": 0.5939762413448162,
+      "lfpr": 0.2964249172016291,
       "heat_days": 170.63636363636363,
       "warm_nights": 92.27272727272727
     },
@@ -2796,16 +2796,16 @@
       "state": "Mizoram",
       "exposure": 0.012361308449307334,
       "sensitivity": 0.2350752499394805,
-      "lfpr": 0.3596314894563717,
+      "lfpr": 0.3596314894563716,
       "heat_days": 23.0,
       "warm_nights": 0.0
     },
     "JHARKHAND:HAZARIBAGH": {
       "district": "Hazaribagh",
       "state": "Jharkhand",
-      "exposure": 0.3400982390270431,
-      "sensitivity": 0.753598789836508,
-      "lfpr": 0.5403381913519621,
+      "exposure": 0.34009823902704317,
+      "sensitivity": 0.7535987898365077,
+      "lfpr": 0.540338191351962,
       "heat_days": 121.27272727272727,
       "warm_nights": 59.0
     },
@@ -2813,25 +2813,25 @@
       "district": "Kangra",
       "state": "Himachal Pradesh",
       "exposure": 0.008350491529209438,
-      "sensitivity": 0.28708781357220675,
-      "lfpr": 0.5808143617983722,
+      "sensitivity": 0.28708781357220664,
+      "lfpr": 0.5808143617983721,
       "heat_days": 3.272727272727273,
       "warm_nights": 2.090909090909091
     },
     "TAMILNADU:VIRUDHUNAGAR": {
       "district": "Virudhunagar",
       "state": "Tamil Nadu",
-      "exposure": 0.22604307998484777,
+      "exposure": 0.22604307998484774,
       "sensitivity": 0.0,
-      "lfpr": 0.5970349438569712,
+      "lfpr": 0.5970349438569711,
       "heat_days": 216.8181818181818,
       "warm_nights": 25.454545454545453
     },
     "KERALA:ALAPPUZHA": {
       "district": "Alappuzha",
       "state": "Kerala",
-      "exposure": 0.22369202695917287,
-      "sensitivity": 0.0023525099471413385,
+      "exposure": 0.2236920269591728,
+      "sensitivity": 0.002352509947141338,
       "lfpr": 0.4504604088756055,
       "heat_days": 32.45454545454545,
       "warm_nights": 330.8181818181818
@@ -2839,9 +2839,9 @@
     "JHARKHAND:RANCHI": {
       "district": "Ranchi",
       "state": "Jharkhand",
-      "exposure": 0.21203355193776968,
-      "sensitivity": 0.9648005674070349,
-      "lfpr": 0.3679069364007955,
+      "exposure": 0.21203355193776965,
+      "sensitivity": 0.9648005674070348,
+      "lfpr": 0.36790693640079547,
       "heat_days": 93.27272727272727,
       "warm_nights": 33.90909090909091
     },
@@ -2849,26 +2849,26 @@
       "district": "Tirunelveli",
       "state": "Tamil Nadu",
       "exposure": 0.14421732194505774,
-      "sensitivity": 0.01322895574676771,
-      "lfpr": 0.4299323955532813,
+      "sensitivity": 0.013228955746767709,
+      "lfpr": 0.4299323955532812,
       "heat_days": 145.63636363636363,
       "warm_nights": 41.81818181818182
     },
     "JHARKHAND:RAMGARH": {
       "district": "Ramgarh",
       "state": "Jharkhand",
-      "exposure": 0.2625325992925901,
-      "sensitivity": 0.6875747121520177,
-      "lfpr": 0.43792194664322365,
+      "exposure": 0.26253259929259004,
+      "sensitivity": 0.6875747121520173,
+      "lfpr": 0.4379219466432238,
       "heat_days": 112.0909090909091,
       "warm_nights": 45.63636363636363
     },
     "TELANGANA:JAGTIAL": {
       "district": "Jagtial",
       "state": "Telangana",
-      "exposure": 0.12765928491315748,
-      "sensitivity": 0.010501403557340265,
-      "lfpr": 0.6320017087741395,
+      "exposure": 0.12765928491315742,
+      "sensitivity": 0.010501403557340187,
+      "lfpr": 0.6320017087741394,
       "heat_days": 129.0909090909091,
       "warm_nights": 69.72727272727273
     },
@@ -2876,7 +2876,7 @@
       "district": "Papum Pare",
       "state": "Arunachal Pradesh",
       "exposure": 0.0038807492145217603,
-      "sensitivity": 0.1628366292516933,
+      "sensitivity": 0.16283662925169334,
       "lfpr": 0.5144341039780205,
       "heat_days": 5.0,
       "warm_nights": 0.09090909090909091
@@ -2886,7 +2886,7 @@
       "state": "Punjab",
       "exposure": 0.11649244361355618,
       "sensitivity": 0.0,
-      "lfpr": 0.29135306539442474,
+      "lfpr": 0.2913530653944248,
       "heat_days": 155.0,
       "warm_nights": 115.72727272727273
     },
@@ -2895,7 +2895,7 @@
       "state": "Andhra Pradesh",
       "exposure": 0.10670729925081843,
       "sensitivity": 0.0,
-      "lfpr": 0.3645589917700197,
+      "lfpr": 0.36455899177001966,
       "heat_days": 110.72727272727273,
       "warm_nights": 172.45454545454547
     },
@@ -2904,7 +2904,7 @@
       "state": "Kerala",
       "exposure": 0.09051948590000725,
       "sensitivity": 0.0,
-      "lfpr": 0.4336729368425825,
+      "lfpr": 0.43367293684258235,
       "heat_days": 76.45454545454545,
       "warm_nights": 130.72727272727272
     },
@@ -2913,7 +2913,7 @@
       "state": "Assam",
       "exposure": 0.0782181723088767,
       "sensitivity": 0.0,
-      "lfpr": 0.35375429316526974,
+      "lfpr": 0.35375429316526963,
       "heat_days": 144.45454545454547,
       "warm_nights": 24.363636363636363
     },
@@ -2921,17 +2921,17 @@
       "district": "Imphal West",
       "state": "Manipur",
       "exposure": 0.0012709095224785587,
-      "sensitivity": 0.019738152059232444,
-      "lfpr": 0.5986625255990989,
+      "sensitivity": 0.019738152059232416,
+      "lfpr": 0.5986625255990988,
       "heat_days": 6.181818181818182,
       "warm_nights": 0.0
     },
     "KARNATAKA:BENGALURUURBAN": {
       "district": "Bengaluru (Urban)",
       "state": "Karnataka",
-      "exposure": 0.009527050116846679,
+      "exposure": 0.009527050116846677,
       "sensitivity": 0.0,
-      "lfpr": 0.3387014873554622,
+      "lfpr": 0.33870148735546224,
       "heat_days": 56.09090909090909,
       "warm_nights": 1.1818181818181819
     }

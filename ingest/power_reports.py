@@ -761,14 +761,14 @@ def consolidate_power_reports(
             "select count(*) from information_schema.tables "
             "where table_schema='raw' and table_name=?",
             [table_name],
-        ).fetchone()[0]
+        ).fetchall()[0][0]
         if existing:
             con.register("_candidate", frame)
             mismatch = con.execute(
                 f"select count(*) from ((select * from raw.{table_name} "
                 "except all select * from _candidate) "
                 f"union all (select * from _candidate except all select * from raw.{table_name}))"
-            ).fetchone()[0]
+            ).fetchall()[0][0]
             con.unregister("_candidate")
             if mismatch:
                 raise FileExistsError(

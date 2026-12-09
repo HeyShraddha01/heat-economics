@@ -31,7 +31,7 @@ limitations and approval status. Status: **APPROVED** (in authoritative docs) / 
 - **Transformation:** `adaptive_capacity = 1 − normalized_energy_shortfall`; the capacity-related vulnerability term is `1 − adaptive_capacity`.
 - **Alternatives:** household cooling access / appliance ownership (NFHS); measured service duration and reliability; other capacity indicators.
 - **Supporting evidence:** World Bank climate guidance treats electricity adequate to operate cooling and ability to pay for cooling energy as relevant to heat adaptive capacity. India research links heat burden with household cooling ownership and electricity service quality. These support the concept, not the local CEA file.
-- **Limitations:** the local state CSV’s exact source, units and actual-versus-anticipated basis remain unconfirmed. State grid adequacy is not household electricity access, reliability, affordability, cooling ownership or occupational heat protection.
+- **Limitations:** the local state CSV’s exact source, units and actual-versus-anticipated basis remain unconfirmed. The CSV header has no such metadata; the exact source report, unit/scaling note and definition must be provided. State grid adequacy is not household electricity access, reliability, affordability, cooling ownership or occupational heat protection.
 - **Status:** USER-APPROVED TO RETAIN AS A PROVISIONAL ASSUMPTION; source provenance and construct validation remain open. Full rationale and citations: `indicator_decisions_and_sources_2026-11-24.md`.
 
 ## D5. Outdoor-work indicator placement and labour indicators
@@ -65,8 +65,8 @@ limitations and approval status. Status: **APPROVED** (in authoritative docs) / 
 
 ## D10. CEA state-level CSV provenance
 - **Decision:** retain `data/raw/cea/energy_requirement_availability_2019_2023.csv` in the data pipeline and use its normalized shortfall only as the explicit provisional proxy recorded in D4.
-- **Rationale:** the local series covers 2020-01..2023-06, but its exact original file, units and actual-versus-anticipated definition are not confirmed in the repository. The CEA LGBR report supports requirement/availability as a system-level concept but does not authenticate this local CSV.
-- **Status:** integrated; local source provenance and units remain `to_be_confirmed`. This is a transparent assumption, not a verified source claim. See `indicator_decisions_and_sources_2026-11-24.md`.
+- **Rationale:** the local series covers 2020-01..2023-06, but its exact original file, units and actual-versus-scheduled/anticipated definition are not confirmed in the repository. The CSV itself has no publisher, unit, or basis information. The CEA LGBR report supports requirement/availability as a system-level concept but does not authenticate this local CSV.
+- **Status:** integrated as an unverified mirror and retained only as an explicitly provisional proxy. This is a transparent assumption, not a verified source claim. See `indicator_decisions_and_sources_2026-11-24.md` and `electricity_validation_report.md`.
 
 ## D11. Provisional composite index (working specification)
 - **Decision:** compute a state-level provisional index `HVI = (E × S × (1−AC))^(1/3)` with:
@@ -91,8 +91,8 @@ limitations and approval status. Status: **APPROVED** (in authoritative docs) / 
 - **Status:** ALTERNATIVE SPECIFICATION retained for sensitivity comparison; the user's decision in D5 is to keep both current indicators. The demonstrated overlap remains a limitation.
 
 ## D13. Electricity as an adaptive-capacity proxy — two constructs
-- **Finding (2026-11-11):** the state-level CEA CSV (anticipated requirement−availability,
-  0–25%) and the region-level PSP (actual energy-not-supplied, 0.04–1.07%) are
+- **Finding (2026-11-11):** the state-level CEA CSV (requirement−availability,
+  reported 0–25%; actual/anticipated basis unverified) and the region-level PSP (actual energy-not-supplied, 0.04–1.07%) are
   **uncorrelated (ρ=0.142)** — they measure different things, and neither discriminates
   state-level reliability. Reinforces D4: electricity is a weak AC proxy; cooling access
   (NFHS) is the preferred alternative.

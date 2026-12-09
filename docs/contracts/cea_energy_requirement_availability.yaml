@@ -4,10 +4,11 @@ table:
   name: raw.cea_energy_requirement_availability
   layer: raw
   description: >-
-    State-level monthly CEA energy requirement vs availability, 2020-01..2023-06.
-    Source-faithful; state_name/state_code retained verbatim, with NaN state_code for
-    non-state entities (DVC, UTs of J&K and Ladakh). Units are MU (million units),
-    inferred from magnitude and to be confirmed against the source report.
+    State-level monthly requirement vs availability series, 2020-01..2023-06.
+    state_name/state_code are retained verbatim, with NaN state_code for non-state
+    entities (DVC, UTs of J&K and Ladakh). The local mirror CSV does not identify the
+    original CEA publication, units, or whether values are actual or anticipated.
+    Do not interpret as verified CEA statistics; retain only as a provisional proxy.
   key:
     columns: [period_month, state_name, state_code]
     kind: logical
@@ -18,14 +19,19 @@ columns:
   period_month: {type: date, units: first_day_of_month, nullable: false}
   state_name: {type: string, nullable: false}
   state_code: {type: float64, nullable: true, description: CEA state code; null for non-state entities}
-  energy_requirement_mu: {type: float64, units: MU, nullable: true}
-  energy_availability_mu: {type: float64, units: MU, nullable: true}
+  energy_requirement_mu: {type: float64, units: provisional_source_unit_unconfirmed, nullable: true}
+  energy_availability_mu: {type: float64, units: provisional_source_unit_unconfirmed, nullable: true}
 
 provenance:
   raw_files_preserved: true
   source_file: data/raw/cea/energy_requirement_availability_2019_2023.csv
-  provenance_status: to_be_confirmed
+  provenance_status: unverified_mirror
   note: >-
-    Exact source report/URL and the requirement-vs-availability definition
-    (anticipated vs actual) are not yet recorded in the repository. Do not use
-    this table for an analytical claim until provenance and units are confirmed.
+    The CSV file itself contains only id, month, state_name, state_code,
+    energy_requirement and energy_availability columns. The loader retains legacy
+    `_mu` names for compatibility, but MU is not source-confirmed. It has no publisher,
+    source URL, unit label, or actual/anticipated definition. Its matching digest
+    and reported lineage identify a public India Data Portal mirror, but do not
+    establish the original CEA report or definitions. Required evidence: exact
+    original CEA report/table and URL, its unit and scaling note, and a definition
+    establishing whether values are actual, scheduled, or anticipated.

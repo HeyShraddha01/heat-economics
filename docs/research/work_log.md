@@ -4,6 +4,18 @@ Chronological record of implementation sessions. Each entry: what changed, what 
 tested, what remains. This is the live log; the Nov-7 `chatgpt_handoff/project_audit/`
 reports are a stale snapshot superseded by `docs/research/` and this log.
 
+## 2026-12-07 — public source checks and local verification limits
+
+**Sources and evidence**
+- Followed the India Data Portal CEA energy resource to its listed endpoint (`https://cea.nic.in/api/psp_energy.php`, HTTP 404), downloaded its current datastore snapshot, and recovered the original endpoint schema from a Wayback capture dated 2025-03-20. The archived source response is saved in ignored raw storage with URL, capture/retrieval dates, and SHA-256 recorded in `data/raw/cea/source_metadata.json`. All 1,579 local state-month requirement/availability pairs match the historical capture to 0.01 MU after DNH+Daman merger and J&K/Ladakh label reconciliation. The archived response contains repeated/conflicting state-month rows, and the local CSV has 67 duplicate month/state/code groups (68 excess rows); June 2022 J&K has a match among conflicting source entries. CEA PSP reports label the measures Energy Requirement/Energy Supplied and state MU net; report revisions mean vintage/duplicate choice and a formal API field definition remain unresolved. The series and proxy remain provisional.
+- Downloaded the public MoSPI PLFS 2025 Appendix B Table (1RSE) workbook from `https://www.mospi.gov.in/uploads/documents/publicationsReports/APPENDIX-B/Table%20(1RSE).xlsx` into ignored `data/raw/plfs/`. It identifies usual status (ps+ss), State/UT, age 15+ and has female LFPR RSEs of 0.45% rural, 0.68% urban and 0.38% rural+urban for all India. State-by-state comparison remains pending an aggregate export from `mart_plfs_estimates_2025`; no restricted unit records were read.
+- Downloaded and visually inspected Survey of India’s English Political Map, 13th Edition/2026, 1:4,000,000, from `https://surveyofindia.gov.in/UserFiles/files/POL_MAP_4M_ENGLISH_13thEdn2026%281%29.pdf`. A georeferenced overlay against the geoBoundaries GeoJSON was not completed; see `geographic_coverage_report.md`. NWIC geometry remains excluded; geoBoundaries ADM2 2021 and ODbL attribution remain in use.
+
+**Local checks**
+- No project `.venv`, DuckDB-capable Python environment, dbt CLI, or frontend `node_modules` is present; dependencies were not installed. `make build` stopped because `.venv/bin/python` is missing. Standard and slow `pytest` invocations both stopped during collection with `ModuleNotFoundError: duckdb`; no tests ran. `make transpile-check` stopped because `.venv/bin/dbt` is missing; direct `tools.transpile_check` stopped because `sqlglot` is missing. Frontend lint stopped because `eslint` is missing, and frontend build stopped in its prebuild hook because `maplibre-gl` is missing.
+- Claims/copy gate passed. `npm run test --prefix web` passed the snapshot contract (33 states, 17 claims, 326 districts). Did not run the manifest generator: its raw-input specs hash the restricted PLFS person CSV, which would access unit-level microdata. A static privacy check found zero staged paths, zero tracked PLFS raw/database paths, `plfs_2025` marked `excluded_from_archive` in the manifest, and no tracked database artifact. No restricted PLFS unit file was opened or inspected.
+- Rendered the brief through installed headless Chromium to `/tmp` with external font requests blocked; confirmed exactly two A4 pages and visually inspected both with no clipping. `[Author Name]` and `[Live dashboard URL]` placeholders remain.
+
 ## 2026-11-24 — local handoff cleanup and current-strategy alignment
 
 **Changed**
@@ -107,7 +119,7 @@ reports are a stale snapshot superseded by `docs/research/` and this log.
 - District-level female labour is statistically viable for most design-valid districts.
 - Exposure dominates because outdoor_share spans 0.8–84% and doubles-counts unpaid-helper
   (r=0.70); AC proxy is near-orthogonal to the ranking.
-- CEA state CSV is anticipated shortfall, region PSP is actual — uncorrelated (ρ=0.142).
+- The region PSP is actual energy-not-supplied; the state-mirror CSV's actual/anticipated basis is unverified. Their recorded values were uncorrelated (ρ=0.142), but this must not be described as a confirmed comparison of actual versus anticipated constructs.
 
 **Remains**
 - District-level climate/electricity aggregation (cell→district weights) for a district index.

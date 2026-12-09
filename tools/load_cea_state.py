@@ -45,12 +45,11 @@ def load(csv: Path | None = None, db: Path | None = None) -> int:
         con.execute(
             "create or replace table raw.cea_energy_requirement_availability as "
             "select * from _cea_state"
-        )
+        ).fetchall()
         n = con.execute("select count(*) from raw.cea_energy_requirement_availability").fetchone()[
             0
         ]
     finally:
-        con.unregister("_cea_state")
         con.close()
     return int(n)
 

@@ -252,15 +252,37 @@ The following describes the planned verification framework. Items marked as pari
   - The 2025 PLFS design break makes comparisons with earlier years uncertain.
   - The quoted 1,696,741 PLFS records match no published file.
 
-### 8.2 Empirical findings **[PENDING]** (structure to fill in)
-1. Index ranking and uncertainty: top states, rank intervals, robustness checks, and H1 verdict.
-2. Composition of women's work: usual vs weekly status gap by state; "distress" vs "not distress" evidence (unpaid-helper share against earnings).
-3. Heat trends: heat days and warm nights per decade, by state.
-4. Grid: thresholds τ, slopes above τ, day vs night sensitivity, and H3 verdict.
-5. MGNREGA seasonality: H2 verdict, or "not testable" if no monthly gender data exists.
-6. Modelled lost hours for women workers (illustrative).
+### 8.2 Empirical findings (local submission status, 7 December 2026)
 
-For each finding write: the number, its uncertainty, its basis (ps+ss or CWS) and geography level, a comparison with the benchmark, and one sentence on what it doesn't show.
+1. **PLFS benchmark reproduction (verified within published rounding):** the streaming
+   weighted estimator produces female LFPR 15+ usual status of 40.017% all-India,
+   45.879% rural, and 27.671% urban, compared with published 40.0%, 45.9%, and 27.7%.
+   This verifies point-estimate reproduction only. The official Appendix B RSE workbook
+   was not present in the local source folder; comparison is blocked pending the linked
+   MoSPI Table 1RSE workbook(s). The variance method is documented as the project's
+   SRSWR/NSC ratio-MSE approximation, not a full complex-survey estimator.
+2. **Labour-structure overlap (descriptive, project-derived):** across the 33 joined
+   states in the provisional index inputs, outdoor-work and unpaid-family-helper shares
+   correlate at Pearson `r = 0.70` and Spearman `ρ = 0.74`. This supports retaining the
+   overlap caveat; it does not establish that either measure causes heat exposure or
+   worker vulnerability.
+3. **Index ranks:** the project has a calculated 33-state provisional composite and a
+   1,000-draw weight-uncertainty report. These are internal outputs conditional on the
+   current indicators and the unverified CEA proxy, and are not externally validated.
+   Do not treat the rank ordering or quartile stability as a validated empirical result
+   or policy score. The local brief may state this limitation but should not lead with
+   provisional ranks.
+4. **Other requested findings remain open:** usual-status versus weekly-status state
+   gaps, heat trends per decade, grid threshold/slope models, and modelled lost hours
+   have not been established in the current verified project outputs. MGNREGA remains
+   descriptive only; the current evidence does not support the proposed causal or
+   seasonal hypothesis tests.
+
+**External inputs still required:** official MoSPI Appendix B Table 1RSE Excel workbook
+for the RSE comparison; original CEA source report/table and unit/basis notes; IMD daily
+1991–2020 gridded baseline for a local warm-night anomaly measure; unit-level TUS data
+only if a future gated analysis is authorized and terms permit it. Restricted PLFS unit
+microdata are not included in deliverables.
 
 ---
 

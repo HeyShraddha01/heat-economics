@@ -5,7 +5,7 @@
 
 ## Decisions for this version
 
-1. **Retain adaptive capacity.** Treat state electricity adequacy as a provisional indicator of the resources that may help people cope with heat. The current measure is only a proxy; the local CEA-distributed state CSV still has unconfirmed provenance, units, and actual-versus-anticipated basis.
+1. **Retain adaptive capacity.** Treat state electricity adequacy as a provisional indicator of the resources that may help people cope with heat. The current measure is only a proxy; the local portal-mirror state CSV has an unconfirmed original source, units, and reporting basis (including whether values are actual or anticipated).
 2. **Retain both labour indicators.** Keep outdoor-work share and unpaid-helper share as separate project measures. Their observed correlation is high, so the index may give additional weight to related agriculture and unpaid-family work patterns. This is an accepted limitation, not evidence that the two measures are identical.
 3. **Retain the fixed 25°C night threshold as a sensitivity measure.** The threshold has support as a plausible heat/sleep stress marker, but it is not a universal health threshold, a locally calibrated anomaly, or a standard percentile-based warm-night index.
 4. **Use the Survey of India Political Map as a visual reference.** Both the state and district dashboard map layers currently use the ODbL geoBoundaries India ADM2 2021 geometry (`india_district_states.json` dissolved from `india_districts.json`); the separate NWIC shapefile is excluded from Git pending reuse-term confirmation. The official political-map PDF is a visual reference, not vector source geometry.
@@ -40,7 +40,7 @@ Sources:
 
 ### Limits and data decisions still open
 
-- The CEA state CSV used by the project is not yet tied to a verified original CEA file, unit definition, or a confirmed actual/anticipated series. The references above support the *concept*; they do not validate that local CSV.
+- The CEA state CSV is a local portal mirror and is not yet tied to a verified original CEA file, unit definition, or reporting basis; it is not confirmed as an actual or anticipated series. The references above support the *concept*; they do not validate that local CSV. Retain its indicator only as a provisional assumption.
 - State-level energy adequacy does not directly tell us whether households have electricity at the hours they need it, can afford it, own cooling equipment, or have a cool place to rest.
 - Grid-India daily reports are not substituted into the index: their coverage and geography do not currently supply a validated, state-matched household-relevant series.
 - Keep the displayed name “Adaptive capacity” with the short visible definition: **“Assumes stronger grid adequacy supports coping with heat.”** The detail icon opens this full explanation and source list.

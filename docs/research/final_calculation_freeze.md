@@ -20,7 +20,7 @@ exception that supersedes this version transparently.
 | geoBoundaries ADM2 | `data/raw/geoboundaries/IND_ADM2_2021/` | 2021 | 735 district features |
 | LGD districts | `data/raw/lgd/ogd_districts_accessed_2026-11-08/lgd_districts.csv` | — | 785 rows, 36 states |
 | CEA PSP (region) | `raw.cea_power_supply_monthly` | Apr 2019–Dec 2025 | actual energy-not-supplied |
-| CEA state CSV | `data/raw/cea/energy_requirement_availability_2019_2023.csv` | 2020-01–2023-06 | anticipated; provenance to-be-confirmed |
+| CEA state CSV | `data/raw/cea/energy_requirement_availability_2019_2023.csv` | 2020-01–2023-06 | requirement/availability labels in an unverified mirror; source, units and actual/anticipated basis unconfirmed; proxy only |
 | Grid-India | `raw.grid_india_psp_daily` | 2025 | 19 dates missing |
 | TUS 2024 (published) | `dbt/seeds/tus_2024_published.csv` | 2024 | tables 6.1/7.1; unit microdata gated |
 
@@ -34,7 +34,7 @@ exception that supersedes this version transparently.
 - **unpaid_helper_share**: employed women with status 21 (unpaid family helper) / employed.
 - **heat_day**: population-weighted daily heat index ≥ 41 °C (NWS "danger").
 - **warm_night**: Tmin ≥ 25 °C (sensitivity variant; not the 1991–2020 baseline).
-- **energy_shortfall**: (requirement − availability)/requirement, CEA state CSV.
+- **energy_shortfall**: (requirement − availability)/requirement, local CEA-mirror fields; units and actual/anticipated basis unconfirmed, proxy only.
 - **adaptive_capacity**: 1 − scaled energy shortfall (0–1, higher = better).
 
 ## 3. Formulas
@@ -96,7 +96,7 @@ variance estimator (void-stratum merging is not applied; 0 singleton cells obser
 
 ## 10. Known limitations
 
-- AC proxy = anticipated electricity shortfall (ρ=0.14 vs actual region shortfall); not
+- AC proxy = unverified state-mirror shortfall (ρ=0.14 vs actual region shortfall); not
   cooling access; NFHS cooling data gated.
 - Warm nights = 25 °C sensitivity, not the 1991–2020 baseline (IMD absent).
 - Supporting evidence and the user's decision to retain the AC proxy, both labour indicators,

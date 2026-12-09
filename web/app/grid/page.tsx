@@ -160,9 +160,9 @@ export default function HeatAndGrid() {
             <span className="story-beat-kicker">03 · What state grid data can &amp; can’t show</span>
             <h3>Macro adequacy ≠ household cooling (ρ = 0.142)</h3>
             <p>
-              State anticipated energy shortfall (CEA 2020–2023) barely correlates with
-              actual regional energy-not-supplied (ρ = 0.142). We retain it transparently
-              as a provisional macro proxy—never as a measure of household AC or fan access.
+              The CEA state-series basis is unverified. Its provisional comparison with
+              actual regional energy-not-supplied gives ρ = 0.142; this does not establish
+              household AC or fan access.
             </p>
           </article>
         </section>

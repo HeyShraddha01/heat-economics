@@ -70,7 +70,7 @@ MGNREGA_DISTRICT_MONTH_TABLE = "mgnrega_district_month"
 def connect(path: str | Path) -> duckdb.DuckDBPyConnection:
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(str(path))
-    con.execute("create schema if not exists raw")
+    con.execute("create schema if not exists raw").fetchall()
     return con
 
 
@@ -126,7 +126,7 @@ def load_plfs_person_csv(
     total = 0
     con.execute("begin transaction")
     try:
-        con.execute("create schema if not exists raw")
+        con.execute("create schema if not exists raw").fetchall()
         existing = con.execute(
             "select count(*) from information_schema.tables "
             "where table_schema = 'raw' and table_name = ?",
@@ -277,7 +277,7 @@ def load_nasa_power_json(con: duckdb.DuckDBPyConnection, source_dir: str | Path)
     def sql_literal(value: str) -> str:
         return "'" + value.replace("'", "''") + "'"
 
-    con.execute("create schema if not exists raw")
+    con.execute("create schema if not exists raw").fetchall()
     con.execute("begin transaction")
     try:
         for year in range(next_year_to_process, last_year + 1):

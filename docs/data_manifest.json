@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-25",
+  "generated_on": "2026-11-30",
   "tracked_artifacts": [
     {
       "path": "web/public/data/snapshot.json",
       "status": "present",
-      "bytes": 67707,
-      "sha256": "9a7d32c3697a4a488db43ce1b0c60c9a3aea0cd299b73e6feb7852db4be421a6"
+      "bytes": 564304,
+      "sha256": "1047657e2005abc7f4cbf37ed2ab9675a59517d6cf3018cdb7ed0d90c0493079"
     },
     {
       "path": "web/public/data/district_snapshot.json",
       "status": "present",
-      "bytes": 92484,
-      "sha256": "28cb172150d8717b9e7ef3d09c53ca5a8c5f0d658c2785b3f57b244c40670164"
+      "bytes": 92500,
+      "sha256": "1d3d5186a4d031ad047b78bcabaa307dbf7b5de15ab2b4d6b80b88c291c7432a"
     },
     {
       "path": "web/public/data/india_districts.json",
       "status": "present",
       "bytes": 6187254,
-      "sha256": "67cabce8e49f5e7e7a8945a9090cb00045104a0e9a04f525b8642d6602a316a4"
+      "sha256": "5fcb1fc9bba8b2ac06c35185b44945bfcb051c51b468d0a18fc49619f599be83"
     },
     {
       "path": "web/public/data/india_district_states.json",
@@ -76,10 +76,8 @@
       "path": "data/raw/plfs/Data_in_CSV/cperv12025.csv",
       "period": "Calendar 2025 (national)",
       "redistribution_policy": "no_redistribution_microdata",
-      "retrieval_note": "MoSPI NADA catalog 284 (free registration required). Official weight MULT/100; 1,148,634 person rows and 270,472 household rows.",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "retrieval_note": "MoSPI NADA catalog 284 (free registration required). Restricted unit-level files are excluded from the project archive; derived aggregate results only.",
+      "status": "excluded_from_archive"
     },
     {
       "id": "nasa_power_daily",
@@ -88,9 +86,10 @@
       "period": "Daily 2010-01-01 to 2026-03-31",
       "redistribution_policy": "open_reproducible_api",
       "retrieval_note": "NASA POWER regional daily API (AG community, LST, 935 JSON tiles, 3,651 unique grid cells, 21.67M cell-days).",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "file_count": 940,
+      "bytes": 1990210315,
+      "sha256": "0decf2da07b8cbdb76df5bb4da372e8477909a3c5bc2761c6d3b9202edfaa6db"
     },
     {
       "id": "worldpop_2020",
@@ -99,9 +98,9 @@
       "period": "2020 (EPSG:4326, 3 arc-sec)",
       "redistribution_policy": "open_cc_by_4",
       "retrieval_note": "WorldPop constrained 100 m people-per-pixel counts (hub.worldpop.org id=49804; area-weighted state total 1.408B).",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "bytes": 531062384,
+      "sha256": "00756ec6d2b5b1107975e78b6de9f0159b81198b2b267e47dea5032ebdeffa03"
     },
     {
       "id": "geoboundaries_adm2_2021",
@@ -110,9 +109,9 @@
       "period": "2021 boundary vintage (build 2023-12-12)",
       "redistribution_policy": "odbl_1_0_share_alike",
       "retrieval_note": "geoBoundaries IND-ADM2-76128533 (735 source features including 1 unlabeled Ladakh polygon); retain ODbL 1.0 attribution.",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "bytes": 48317735,
+      "sha256": "8bef6929fd65432e7dc775e7c44473e84efff064ebddbfd6b834e6291546db40"
     },
     {
       "id": "lgd_districts",
@@ -121,9 +120,9 @@
       "period": "Accessed 2026-11-08",
       "redistribution_policy": "open_govt_data_india",
       "retrieval_note": "Local Government Directory district master (785 rows, 36 states/UTs) used for district-to-state resolution.",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "bytes": 89622,
+      "sha256": "b8901c98350a4057d3371ce14228181e4bb12cc447f847490efee599a0e38b59"
     },
     {
       "id": "mgnrega_fy2025_26",
@@ -132,9 +131,10 @@
       "period": "FY 2025-26 (Apr 2025 to Mar 2026)",
       "redistribution_policy": "open_govt_data_india_partial",
       "retrieval_note": "Per-state CSVs from data.gov.in; partial coverage of 30 states/UTs and 555 districts (AP excluded as FY 2019-20; CG, MP, UP absent).",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "file_count": 2,
+      "bytes": 27160823,
+      "sha256": "cb0456be1d4b3b0c92a8776cfd67b7eecfc4cc6a8475861626756763857f8d94"
     },
     {
       "id": "cea_psp_monthly_pdfs",
@@ -143,9 +143,10 @@
       "period": "Monthly Apr 2019 to Dec 2025",
       "redistribution_policy": "public_cea_reports",
       "retrieval_note": "162 Energy/Peak regional PDFs (13,142 extracted records); Power_Supply_Position_Peak_2021-04.pdf is wrong_report_type and excluded.",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "file_count": 165,
+      "bytes": 74222643,
+      "sha256": "4997f37359901c149cb04da61832e5c12213a3c14be4bbe01a626155326ecf48"
     },
     {
       "id": "cea_state_energy_csv",
@@ -155,9 +156,9 @@
       "redistribution_policy": "public_mirror_provenance_tbc",
       "retrieval_note": "India Data Portal CEA mirror (1,579 rows); units and actual-vs-anticipated basis remain to be confirmed.",
       "reference_sha256_prefix": "9b99f405",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "bytes": 69899,
+      "sha256": "9b99f40530e1ec057e0c21aba2a1f32e546337ae94aefaba7b97f0ce2b6e9697"
     },
     {
       "id": "grid_india_psp_daily",
@@ -166,9 +167,10 @@
       "period": "Daily calendar 2025 (19 dates missing)",
       "redistribution_policy": "public_grid_india_reports",
       "retrieval_note": "345 XLS workbooks + 3 readable PDFs from grid-india.in (25,875 XLS + 225 PDF rows).",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "file_count": 354,
+      "bytes": 108021068,
+      "sha256": "0dbc881bc9a1bfd9faaec1136a22ebe94b4db5ff9113a27d9d79601a7b9fbf95"
     },
     {
       "id": "tus_2024_published",
@@ -177,9 +179,10 @@
       "period": "Jan to Dec 2024 (age 6+ published tables)",
       "redistribution_policy": "public_mospi_tables",
       "retrieval_note": "Published Statements 6.1 and 7.1 (666 rows transcribed to dbt/seeds/tus_2024_published.csv); unit microdata require catalog 236 access.",
-      "status": "excluded_from_archive",
-      "bytes": null,
-      "sha256": null
+      "status": "present_locally",
+      "file_count": 12,
+      "bytes": 33849977,
+      "sha256": "59b4000be6b6718e989a969d2461a36d76c2f8fb878ce42f61af2019c4e9bb55"
     }
   ]
 }

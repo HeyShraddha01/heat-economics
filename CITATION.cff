@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata from this file."
+type: software
+title: "Where Heat Meets Women's Work: Initial Research Release"
+abstract: >-
+  An applied research and data-analytics project examining the intersection of
+  extreme heat exposure, women's employment, and adaptive capacity in India.
+  It combines climate-data processing, survey-based labour indicators, and a
+  provisional composite vulnerability index into a reproducible DuckDB + dbt
+  pipeline and an interactive Next.js dashboard.
+authors:
+  - given-names: Shraddha
+doi: 10.5281/zenodo.25023299
+version: v1.0-public
+date-released: "2026-12-09"
+url: "https://github.com/HeyShraddha01/heat-economics"
+repository-code: "https://github.com/HeyShraddha01/heat-economics"
+license: MIT
+keywords:
+  - heat exposure
+  - women's employment
+  - climate vulnerability
+  - India
+  - composite index
+  - reproducible research

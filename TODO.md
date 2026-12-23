@@ -39,9 +39,8 @@ Actionable checklist for **Where Heat Meets Women's Work** — covering local ra
 
 ## 3. Finalize & Export the 2-Page Policy Brief
 
-- [ ] Review [docs/brief/policy_brief.md](docs/brief/policy_brief.md) and add your name, affiliation, and live dashboard URL.
-- [ ] Open [docs/brief/policy_brief.html](docs/brief/policy_brief.html) in Chrome → **Print (`Cmd+P`) → Save as PDF** (`A4`, Background graphics ON, Margins: None) to generate `docs/brief/Where_Heat_Meets_Womens_Work_Policy_Brief.pdf`.
-- [ ] Double-check that it fits cleanly onto **2 pages** with zero clipped tables or orphan lines.
+- [x] Add the user-provided final brief at `docs/brief/Where_Heat_Meets_Womens_Work_Policy_Brief.pdf`; remove superseded Markdown, HTML, and PDF brief files.
+- [x] Confirm the final PDF is **2 pages**, A4, and visually check for clipping.
 
 ---
 
@@ -49,7 +48,8 @@ Actionable checklist for **Where Heat Meets Women's Work** — covering local ra
 
 ### Academic & Open-Science Archiving
 - [ ] Tag a public release on GitHub (`git tag v1.0-public && git push --tags`) after running the final hygiene scan (`.venv/bin/pre-commit run --all-files`).
-- [ ] Connect GitHub to **Zenodo** (`zenodo.org`) to mint a **free permanent DOI** for the code, aggregate snapshot, and 2-page policy brief PDF. Add the DOI badge to `README.md`, CV, and LinkedIn.
+- [x] Mint the Zenodo concept DOI and add its badge/citation to `README.md` (DOI: `10.5281/zenodo.25023298`; linked version DOIs are listed on Zenodo).
+- [ ] Add the DOI to the CV and LinkedIn profile.
 
 ### Indian Policy & Data-Journalism Venues (Pitch 1,000–1,500 Word Companion Essay)
 - [ ] **Ideas for India** (`ideasforindia.in`) — Best fit for economics & policy rigor.
@@ -111,7 +111,8 @@ Actionable checklist for **Where Heat Meets Women's Work** — covering local ra
 ### Rollout Cadence
 - [ ] **Day 1:** Deploy live site + record 30-second video clip or export 6-slide PDF carousel.
 - [ ] **Day 2 (Tue–Thu morning IST):** Publish LinkedIn post (put live link + GitHub link in first comment or end of post) + post a concise 4-post thread on X/Twitter.
-- [ ] **Day 4–5:** Cut GitHub `v1.0-public` release → mint Zenodo DOI → pin both live site and DOI to LinkedIn Featured section.
+- [x] Mint Zenodo DOI and add its badge/citation to the README (per user confirmation).
+- [ ] Pin the live site and DOI to LinkedIn Featured section.
 - [ ] **Week 2:** Email pitch + 2-page brief to **Ideas for India** or **IDR**.
 
 ---

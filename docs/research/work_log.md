@@ -4,6 +4,25 @@ Chronological record of implementation sessions. Each entry: what changed, what 
 tested, what remains. This is the live log; the Nov-7 `chatgpt_handoff/project_audit/`
 reports are a stale snapshot superseded by `docs/research/` and this log.
 
+## 2026-12-23 — local pipeline refresh and safe validation
+
+**Changed and refreshed**
+- Added the missing `openpyxl` ingestion dependency and updated the grid snapshot-loader test fixture to match the current mart columns.
+- Changed manifest generation to mark restricted PLFS unit data as excluded without checking, sizing, or hashing its path. Regenerated the manifest after the aggregate snapshot refresh; the PLFS entry contains no size, checksum, or row counts.
+- Refreshed the aggregate snapshot from existing aggregates plus rebuilt grid and MGNREGA marts. The raw-rebuild path was not used because it can process PLFS microdata.
+- Updated the README with the observed live Netlify URL and corrected the brief, thesis, and backlog RSE wording.
+- Replaced the generated brief with the user's final visual brief PDF at `docs/brief/Where_Heat_Meets_Womens_Work_Policy_Brief.pdf` and removed the superseded Markdown, HTML, and PDF versions. PDF metadata confirms two A4 pages; both pages were visually checked for clipping.
+
+**Verified locally**
+- `make grid-build`: passed; 33 geography models.
+- `make mgnrega-seasonality`: passed; 524 paired districts, 417 excluded rows, verdict `lower_in_peak`.
+- `make snapshot-refresh`: passed; 33 states, 17 claims.
+- `make manifest` and `make check-claims`: passed; explicit manifest privacy assertions passed.
+- `make test-slow`: 128 passed, 4 skipped. Opt-in PLFS microdata validation remained disabled.
+- `make lint`: passed. `make transpile-check`: 56 compiled models, 0 issues.
+- Frontend snapshot contract and build passed. ESLint exited successfully with 1,135 warnings and 0 errors, mainly from the generated MapLibre worker.
+- State-level PLFS aggregate mart inspection found only state codes `01` and `02`; this is insufficient for the requested statewide RSE comparison. No unit-level PLFS file was opened.
+
 ## 2026-12-07 — public source checks and local verification limits
 
 **Sources and evidence**

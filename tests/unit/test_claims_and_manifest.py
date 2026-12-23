@@ -148,6 +148,11 @@ def test_build_manifest_produces_valid_sha256_digests(tmp_path):
     cea_bytes = b"state,shortfall\nRJ,1.2\n"
     cea_raw.write_bytes(cea_bytes)
 
+    # The manifest must exclude restricted PLFS data even when it exists locally.
+    restricted_plfs = tmp_path / "data" / "raw" / "plfs" / "Data_in_CSV" / "cperv12025.csv"
+    restricted_plfs.parent.mkdir(parents=True, exist_ok=True)
+    restricted_plfs.write_bytes(b"restricted test sentinel")
+
     manifest = build_manifest(root=tmp_path)
     assert manifest["schema_version"] == 1
     assert len(manifest["tracked_artifacts"]) == len(TRACKED_ARTIFACT_PATHS)
@@ -167,4 +172,5 @@ def test_build_manifest_produces_valid_sha256_digests(tmp_path):
     assert raw_by_id["cea_state_energy_csv"]["sha256"] == hashlib.sha256(cea_bytes).hexdigest()
     assert raw_by_id["cea_state_energy_csv"]["reference_sha256_prefix"] == "9b99f405"
     assert raw_by_id["plfs_2025"]["status"] == "excluded_from_archive"
+    assert raw_by_id["plfs_2025"]["bytes"] is None
     assert raw_by_id["plfs_2025"]["sha256"] is None

@@ -39,9 +39,11 @@ RAW_INPUT_SPECS: tuple[dict[str, Any], ...] = (
         "path": "data/raw/plfs/Data_in_CSV/cperv12025.csv",
         "period": "Calendar 2025 (national)",
         "redistribution_policy": "no_redistribution_microdata",
+        # Do not even inspect this path: the presence, size, and digest of
+        # restricted unit records must not enter the distributable manifest.
+        "manifest_status": "excluded_from_archive",
         "retrieval_note": (
-            "MoSPI NADA catalog 284 (free registration required). Official weight MULT/100; "
-            "1,148,634 person rows and 270,472 household rows."
+            "Restricted unit-level microdata; excluded from archive and manifest metadata."
         ),
     },
     {
@@ -206,6 +208,13 @@ def build_manifest(root: Path = ROOT) -> dict[str, Any]:
         }
         if "reference_sha256_prefix" in spec:
             entry["reference_sha256_prefix"] = spec["reference_sha256_prefix"]
+
+        if spec.get("manifest_status") == "excluded_from_archive":
+            entry["status"] = "excluded_from_archive"
+            entry["bytes"] = None
+            entry["sha256"] = None
+            raw_inputs.append(entry)
+            continue
 
         target = root / spec["path"]
         if target.is_file():

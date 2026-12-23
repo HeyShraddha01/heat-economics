@@ -1,6 +1,6 @@
 # Where heat meets women's work
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25023299.svg)](https://doi.org/10.5281/zenodo.25023299)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25023298.svg)](https://doi.org/10.5281/zenodo.25023298)
 
 **Where Heat Meets Women's Work** is an applied research project that maps the intersection of
 extreme heat, women's employment, and adaptive capacity across India's states and districts. It
@@ -21,7 +21,7 @@ DuckDB + dbt pipeline.
 
 ## Live site
 
-Deployed on Netlify (auto-deploys from `main`): **<!-- TODO: add live URL -->**
+Deployed on Netlify (auto-deploys from `main`): [heateconomics.netlify.app](https://heateconomics.netlify.app/)
 
 ## Repository layout
 
@@ -69,7 +69,7 @@ distributed here. See [LICENSE](LICENSE).
 
 ## Citing this work
 
-> Shraddha. (2026). *Where Heat Meets Women's Work: Initial Research Release* (Version
-> v1.0-public) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25023299
+> Dangwal, S. (2026). *Where Heat Meets Women's Work* (Version v1.2.0) [Software].
+> Zenodo. https://doi.org/10.5281/zenodo.25023298
 
 Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).

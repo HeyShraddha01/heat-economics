@@ -154,7 +154,10 @@ def test_optional_duckdb_loaders(tmp_path: Path) -> None:
         con.execute(
             """
             create table mart.grid_demand_threshold as
-            select 'WR' as region, 28.5 as hinge_temp_c, 0.84 as r2
+            select 'WR' as geo, 'tmax_c' as temp_col, 'demand_mw' as demand_col,
+                   28.5 as tau_c, 12.0 as slope_mw_per_c, 100.0 as intercept_mw,
+                   0.84 as r_squared, 4 as n_days,
+                   '[{"temp_c": 30.0, "demand_mw": 140.0}]' as points_json
             """
         )
         con.execute(
@@ -170,7 +173,8 @@ def test_optional_duckdb_loaders(tmp_path: Path) -> None:
     assert grid is not None
     assert grid["status"] == "computed"
     assert len(grid["models"]) == 1
-    assert grid["models"][0]["region"] == "WR"
+    assert grid["models"][0]["geo"] == "WR"
+    assert grid["models"][0]["points"] == [{"temp_c": 30.0, "demand_mw": 140.0}]
 
     mgnrega = load_mgnrega_seasonality(db_path)
     assert mgnrega is not None

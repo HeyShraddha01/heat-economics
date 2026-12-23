@@ -257,10 +257,12 @@ The following describes the planned verification framework. Items marked as pari
 1. **PLFS benchmark reproduction (verified within published rounding):** the streaming
    weighted estimator produces female LFPR 15+ usual status of 40.017% all-India,
    45.879% rural, and 27.671% urban, compared with published 40.0%, 45.9%, and 27.7%.
-   This verifies point-estimate reproduction only. The official Appendix B RSE workbook
-   was not present in the local source folder; comparison is blocked pending the linked
-   MoSPI Table 1RSE workbook(s). The variance method is documented as the project's
-   SRSWR/NSC ratio-MSE approximation, not a full complex-survey estimator.
+   This verifies point-estimate reproduction only. The official MoSPI Appendix B
+   Table (1RSE) workbook is now available locally; its all-India female LFPR RSEs are
+   0.45% rural, 0.68% urban, and 0.38% rural+urban. State-by-state comparison remains
+   blocked until matching aggregate rows from `mart_plfs_estimates_2025` are exported.
+   The variance method is documented as the project's SRSWR/NSC ratio-MSE
+   approximation, not a full complex-survey estimator.
 2. **Labour-structure overlap (descriptive, project-derived):** across the 33 joined
    states in the provisional index inputs, outdoor-work and unpaid-family-helper shares
    correlate at Pearson `r = 0.70` and Spearman `ρ = 0.74`. This supports retaining the
@@ -278,7 +280,7 @@ The following describes the planned verification framework. Items marked as pari
    descriptive only; the current evidence does not support the proposed causal or
    seasonal hypothesis tests.
 
-**External inputs still required:** official MoSPI Appendix B Table 1RSE Excel workbook
+**External inputs still required:** aggregate state rows from `mart_plfs_estimates_2025`
 for the RSE comparison; original CEA source report/table and unit/basis notes; IMD daily
 1991–2020 gridded baseline for a local warm-night anomaly measure; unit-level TUS data
 only if a future gated analysis is authorized and terms permit it. Restricted PLFS unit

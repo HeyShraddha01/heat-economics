@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-23",
   "tracked_artifacts": [
     {
       "path": "web/public/data/snapshot.json",
       "status": "present",
-      "bytes": 564304,
-      "sha256": "1047657e2005abc7f4cbf37ed2ab9675a59517d6cf3018cdb7ed0d90c0493079"
+      "bytes": 649538,
+      "sha256": "1d76e7880d84c073bd4de99d3bc535f1e39d5998dd18db30155793a75c94a1d5"
     },
     {
       "path": "web/public/data/district_snapshot.json",
@@ -76,8 +76,10 @@
       "path": "data/raw/plfs/Data_in_CSV/cperv12025.csv",
       "period": "Calendar 2025 (national)",
       "redistribution_policy": "no_redistribution_microdata",
-      "retrieval_note": "MoSPI NADA catalog 284 (free registration required). Restricted unit-level files are excluded from the project archive; derived aggregate results only.",
-      "status": "excluded_from_archive"
+      "retrieval_note": "Restricted unit-level microdata; excluded from archive and manifest metadata.",
+      "status": "excluded_from_archive",
+      "bytes": null,
+      "sha256": null
     },
     {
       "id": "nasa_power_daily",
@@ -144,9 +146,9 @@
       "redistribution_policy": "public_cea_reports",
       "retrieval_note": "162 Energy/Peak regional PDFs (13,142 extracted records); Power_Supply_Position_Peak_2021-04.pdf is wrong_report_type and excluded.",
       "status": "present_locally",
-      "file_count": 165,
-      "bytes": 74222643,
-      "sha256": "4997f37359901c149cb04da61832e5c12213a3c14be4bbe01a626155326ecf48"
+      "file_count": 167,
+      "bytes": 77128106,
+      "sha256": "d2474ec073e154cb1b28e16a0afaf8974fad06aba0c499a8bf6ee7d75da2ea34"
     },
     {
       "id": "cea_state_energy_csv",

@@ -121,6 +121,41 @@ export interface Snapshot {
   mgnrega_seasonality?: MgnregaSeasonality;
 }
 
+function normalizeGridAnalysis(value: unknown): GridAnalysis | undefined {
+  if (!value || typeof value !== "object") return undefined;
+  const analysis = value as Partial<GridAnalysis> & { models?: unknown };
+  if (!Array.isArray(analysis.models)) {
+    return { ...(analysis as GridAnalysis), models: [] };
+  }
+
+  const models = analysis.models.flatMap((entry): GridThresholdModel[] => {
+    if (!entry || typeof entry !== "object") return [];
+    const model = entry as Partial<GridThresholdModel> & {
+      points?: unknown;
+      points_json?: unknown;
+      temp_col?: unknown;
+    };
+    let points: unknown = model.points;
+    if (!Array.isArray(points) && typeof model.points_json === "string") {
+      try {
+        points = JSON.parse(model.points_json);
+      } catch (error) {
+        console.warn(`Ignoring malformed threshold points for ${String(model.geo ?? "unknown")}.`, error);
+      }
+    }
+    if (!Array.isArray(points)) {
+      console.warn(`No threshold points available for ${String(model.geo ?? "unknown")}; using an empty list.`);
+      points = [];
+    }
+
+    const basis = model.basis ?? (model.temp_col === "tmin_c" ? "night_evening_peak" : "day_max");
+    const geoLevel = model.geo_level ?? (String(model.geo ?? "").length <= 3 ? "region" : "state");
+    return [{ ...model, basis, geo_level: geoLevel, points } as GridThresholdModel];
+  });
+
+  return { ...(analysis as GridAnalysis), models };
+}
+
 export type CompositeSpec = "spec_a" | "spec_b" | "no_ac";
 
 export type DistrictMetric = "exposure" | "sensitivity" | "lfpr" | "heat_days" | "warm_nights";
@@ -412,7 +447,11 @@ export function formatRankInterval(s: StateRecord): string {
 export async function loadSnapshot(): Promise<Snapshot> {
   const res = await fetch("/data/snapshot.json", { cache: "no-store" });
   if (!res.ok) throw new Error(`snapshot fetch failed: ${res.status}`);
-  return (await res.json()) as Snapshot;
+  const snapshot = (await res.json()) as Snapshot;
+  if (snapshot.grid_analysis) {
+    snapshot.grid_analysis = normalizeGridAnalysis(snapshot.grid_analysis);
+  }
+  return snapshot;
 }
 
 export async function loadDistrictSnapshot(): Promise<DistrictSnapshot> {

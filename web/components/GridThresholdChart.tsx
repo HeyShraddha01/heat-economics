@@ -30,7 +30,20 @@ export default function GridThresholdChart({
   gridAnalysis,
   selectedStateName,
 }: GridThresholdChartProps) {
-  const models = useMemo(() => gridAnalysis?.models ?? [], [gridAnalysis]);
+  const models = useMemo(
+    () => (Array.isArray(gridAnalysis?.models) ? gridAnalysis.models : []).filter(
+      (model): model is GridThresholdModel => Boolean(
+        model &&
+        typeof model.geo === "string" &&
+        typeof model.basis === "string" &&
+        Number.isFinite(model.tau_c) &&
+        Number.isFinite(model.slope_mw_per_c) &&
+        Number.isFinite(model.intercept_mw) &&
+        Array.isArray(model.points)
+      ),
+    ),
+    [gridAnalysis],
+  );
   const [chosenKey, setChosenKey] = useState<string>("");
 
   const activeModel = useMemo(() => {
@@ -48,7 +61,16 @@ export default function GridThresholdChart({
     return models[0];
   }, [models, chosenKey, selectedStateName]);
 
-  if (gridAnalysis?.status !== "computed" || !activeModel || !activeModel.points.length) {
+  const points = Array.isArray(activeModel?.points)
+    ? activeModel.points.filter(
+        (point) =>
+          point != null &&
+          Number.isFinite(point.temp_c) &&
+          Number.isFinite(point.demand_mw),
+      )
+    : [];
+
+  if (gridAnalysis?.status !== "computed") {
     const recon = gridAnalysis?.cea_reconciliation;
     return (
       <article className="grid-reconciliation-card">
@@ -112,7 +134,17 @@ export default function GridThresholdChart({
     );
   }
 
-  const pts = activeModel.points;
+  if (!activeModel || points.length === 0) {
+    return (
+      <article className="grid-reconciliation-card" role="status">
+        <div className="eyebrow">Demand–temperature sensitivity · Module A</div>
+        <h3 className="compact-section-title">Electricity demand sensitivity to heat</h3>
+        <p className="kpi-context">No threshold points available for this model.</p>
+      </article>
+    );
+  }
+
+  const pts = points;
   const temps = pts.map((p) => p.temp_c);
   const demands = pts.map((p) => p.demand_mw);
   const minT = Math.floor(Math.min(...temps, activeModel.tau_c) - 1);

@@ -55,6 +55,31 @@ assert.equal(
 );
 
 assert.ok(snapshot.grid_analysis && typeof snapshot.grid_analysis.status === "string");
+if (snapshot.grid_analysis.status === "computed") {
+  assert.ok(Array.isArray(snapshot.grid_analysis.models), "computed grid models missing");
+  for (const model of snapshot.grid_analysis.models) {
+    assert.ok(model && typeof model === "object", "grid model must be an object");
+    for (const field of ["geo", "geo_level", "basis", "tau_c", "slope_mw_per_c", "intercept_mw", "r_squared", "n_days", "points"]) {
+      assert.notEqual(model[field], null, `grid model ${model.geo ?? "<unknown>"}: ${field} must not be null`);
+      assert.notEqual(model[field], undefined, `grid model ${model.geo ?? "<unknown>"}: ${field} is required`);
+    }
+    assert.equal(typeof model.geo, "string", "grid model geo must be a string");
+    assert.ok(model.geo_level === "state" || model.geo_level === "region", `grid model ${model.geo}: invalid geo_level`);
+    assert.ok(model.basis === "day_max" || model.basis === "night_evening_peak", `grid model ${model.geo}: invalid basis`);
+    for (const field of ["tau_c", "slope_mw_per_c", "intercept_mw", "r_squared", "n_days"]) {
+      assert.ok(Number.isFinite(model[field]), `grid model ${model.geo}: ${field} must be finite`);
+    }
+    assert.ok(Array.isArray(model.points), `grid model ${model.geo}: points must be an array`);
+    assert.ok(model.points.length > 0, `grid model ${model.geo}: points must not be empty`);
+    for (const point of model.points) {
+      assert.ok(point && typeof point === "object", `grid model ${model.geo}: point must be an object`);
+      assert.notEqual(point.temp_c, null, `grid model ${model.geo}: temp_c must not be null`);
+      assert.notEqual(point.demand_mw, null, `grid model ${model.geo}: demand_mw must not be null`);
+      assert.ok(Number.isFinite(point.temp_c), `grid model ${model.geo}: invalid temp_c`);
+      assert.ok(Number.isFinite(point.demand_mw), `grid model ${model.geo}: invalid demand_mw`);
+    }
+  }
+}
 assert.ok(snapshot.mgnrega_seasonality && typeof snapshot.mgnrega_seasonality.status === "string");
 
 const districtSnap = JSON.parse(fs.readFileSync(districtPath, "utf8"));

@@ -175,6 +175,30 @@ def load_grid_analysis(power_db: Path | None) -> dict[str, Any] | None:
     models = _read_duckdb_table(power_db, "mart", "grid_demand_threshold")
     if models is None:
         return None
+    # DuckDB stores scatter points as JSON text to keep the mart table flat.
+    # The browser contract uses an array so the chart can safely inspect/render it.
+    for model in models:
+        points_json = model.pop("points_json", None)
+        if isinstance(points_json, str):
+            try:
+                points = json.loads(points_json)
+            except json.JSONDecodeError as exc:
+                raise ValueError(
+                    f"invalid points_json for grid model {model.get('geo', '<unknown>')}"
+                ) from exc
+        else:
+            points = points_json
+        if not isinstance(points, list):
+            raise ValueError(
+                f"grid model {model.get('geo', '<unknown>')} points must decode to an array"
+            )
+        model["points"] = points
+        if "basis" not in model:
+            model["basis"] = (
+                "night_evening_peak" if model.get("temp_col") == "tmin_c" else "day_max"
+            )
+        if "geo_level" not in model:
+            model["geo_level"] = "region" if len(str(model.get("geo", ""))) <= 3 else "state"
     return {
         "status": "computed",
         "note": (

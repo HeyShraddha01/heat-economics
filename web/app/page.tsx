@@ -607,41 +607,6 @@ export default function Overview() {
           />
         </section>
 
-        {/* ACT V: PROGRESSIVE DISCLOSURE METHODOLOGY & FOOTER */}
-        <details className="editorial-method-drawer">
-          <summary>
-            How this index is constructed &amp; key caveats (read before citing)
-          </summary>
-          <div className="editorial-method-grid">
-            <div>
-              <h4>Provisional formula</h4>
-              <p>
-                Geometric mean of Heat × Outdoor-Work Exposure, Unpaid-Helper
-                Sensitivity, and Inverse Grid Adequacy across 33 joined states/UTs
-                (Jammu &amp; Kashmir, Ladakh, and Andaman &amp; Nicobar Islands lack
-                matched CEA state series and are excluded, not imputed).
-              </p>
-            </div>
-            <div>
-              <h4>Descriptive, not causal</h4>
-              <p>
-                This atlas documents where extreme heat and women’s vulnerable work
-                co-occur. Input years differ (climate 2015–2025, PLFS 2025, CEA
-                2020–2023), and results do not establish causal impacts on health,
-                hours worked, or earnings.
-              </p>
-            </div>
-            <div>
-              <h4>Known proxy limits</h4>
-              <p>
-                Heat-index days pair daily Tmax with daily-mean humidity (upper-bound
-                proxy); warm nights use a fixed 25°C sensitivity threshold; CEA state
-                shortfall measures grid adequacy, not household cooling ownership.
-              </p>
-            </div>
-          </div>
-        </details>
-
         <section className="overview-footnote">
           <span>
             Snapshot · {snapshot?.meta.generated_on ?? "—"} · Climate 2015–2025 · PLFS
